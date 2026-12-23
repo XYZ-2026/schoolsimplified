@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>school.collegesimplified — Academic Portal &amp; Study Platform</title>
+  <meta
+    name="description"
+    content="A minimalistic, structured academic platform bringing notes, exam schedules, notices, and school resources together in one place."
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal top announcement bar -->
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span class="top-strip__label">
+        <span class="top-strip__dot" aria-hidden="true"></span>
+        Term 2 mock assessment timetable and revision packs are now published.
+      </span>
+      <a class="top-strip__link" href="/academics#schedule">View schedule &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Sticky white header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="/" aria-label="school.collegesimplified home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        data-nav-toggle
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary" data-site-nav>
+        <ul class="nav-links">
+          <li><a class="nav-link" href="/" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="/academics">Academics</a></li>
+          <li><a class="nav-link" href="/about">About &amp; Contact</a></li>
+        </ul>
+        <a class="btn btn--dark btn--sm" href="/academics#resources">Resource Library</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="eyebrow">Academic Portal &bull; Grades 6&ndash;12</p>
+          <h1 class="display-title">
+            School learning,<br />
+            clearly <span class="text-red">structured.</span>
+          </h1>
+          <p class="lead">
+            A distraction-free academic hub built for students, educators, and parents.
+            Access organized revision notes, exam timelines, department updates, and direct faculty support&mdash;without the clutter.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="/academics#resources">Explore Resources</a>
+            <a class="btn btn--outline" href="/about#contact">Contact Academic Desk</a>
+          </div>
+          <div class="hero__meta">
+            <span><strong>Clean</strong> HTML, CSS &amp; Node.js</span>
+            <span><strong>Updated</strong> Term 2 &bull; 2026</span>
+            <span><strong>Open</strong> Curriculum Ready</span>
+          </div>
+        </div>
+
+        <!-- Upcoming Key Dates Panel -->
+        <aside class="hero-panel" aria-label="Upcoming academic dates">
+          <div class="hero-panel__header">
+            <h2 class="hero-panel__title">Upcoming Dates</h2>
+            <span class="status-pill">Term 2</span>
+          </div>
+          <ul class="schedule-list" data-events-list>
+            <li class="schedule-item">
+              <div class="schedule-date">Jan 10<small>Sat</small></div>
+              <div>
+                <p class="schedule-title">Robotics Showcase Abstract Deadline</p>
+                <span class="schedule-tag">Competition</span>
+              </div>
+            </li>
+            <li class="schedule-item">
+              <div class="schedule-date">Jan 14<small>Wed</small></div>
+              <div>
+                <p class="schedule-title">Parent&ndash;Teacher Academic Review Opens</p>
+                <span class="schedule-tag">Community</span>
+              </div>
+            </li>
+            <li class="schedule-item">
+              <div class="schedule-date">Jan 18<small>Sun</small></div>
+              <div>
+                <p class="schedule-title">Term 2 Mock Assessments Begin</p>
+                <span class="schedule-tag">Exams</span>
+              </div>
+            </li>
+            <li class="schedule-item">
+              <div class="schedule-date">Feb 02<small>Mon</small></div>
+              <div>
+                <p class="schedule-title">College Pathways &amp; Stream Counseling Day</p>
+                <span class="schedule-tag">Guidance</span>
+              </div>
+            </li>
+          </ul>
+          <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e5e5e5;">
+            <a class="arrow-link" href="/academics#schedule">Full academic calendar <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Key Metrics Strip -->
+    <section class="stats-band" aria-label="Platform highlights">
+      <div class="container stats-grid">
+        <div class="stat">
+          <p class="stat__value">07<span>+</span></p>
+          <p class="stat__label">Structured grade levels (6&ndash;12)</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value">120<span>+</span></p>
+          <p class="stat__label">Curated notes, guides &amp; formula sheets</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value">06</p>
+          <p class="stat__label">Core subject departments</p>
+        </div>
+        <div class="stat">
+          <p class="stat__value">24<span>h</span></p>
+          <p class="stat__label">Typical faculty desk response time</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Platform Features -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Platform Features</p>
+            <h2 class="section-title">Everything a modern school portal needs</h2>
+            <p class="section-header__desc">
+              Designed as a clean, extensible foundation you can expand with authentication, dashboards, and grading modules over time.
+            </p>
+          </div>
+          <a class="arrow-link" href="/academics">See academics <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--accent-top">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+              </svg>
+            </div>
+            <h3 class="card__title">Searchable Resource Library</h3>
+            <p class="card__body">
+              Filter chapter notes, formula sheets, worksheets, and past papers by grade, subject, or keyword in real time.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <h3 class="card__title">Exam &amp; Event Timelines</h3>
+            <p class="card__body">
+              Keep assessments, deadlines, project showcases, and parent&ndash;teacher reviews visible on a single clear schedule.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </div>
+            <h3 class="card__title">Pinned Notice Board</h3>
+            <p class="card__body">
+              Broadcast verified academic notices and circulars via a dedicated Node.js API endpoint with category tags.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <h3 class="card__title">Direct Inquiry Desk</h3>
+            <p class="card__body">
+              Students and parents can submit validated questions directly to the server with instant reference IDs.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3 class="card__title">Weekly Study Briefings</h3>
+            <p class="card__body">
+              Collect newsletter subscriptions for concise weekly summaries of exam alerts, new PDFs, and study tips.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3 class="card__title">Zero-Bloat Architecture</h3>
+            <p class="card__body">
+              Built purely with native Node.js, semantic HTML5, and modular CSS&mdash;fast to deploy, simple to read, easy to scale.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Tracks -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Academic Pathways</p>
+            <h2 class="section-title">Structured by stage of learning</h2>
+          </div>
+          <a class="arrow-link" href="/academics#programs">Explore pathways <span aria-hidden="true">&rarr;</span></a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card__index">01 / MIDDLE SCHOOL</span>
+            <h3 class="card__title">Grades 6&ndash;8 Foundations</h3>
+            <p class="card__body">
+              Core literacy, mathematical reasoning, introductory sciences, digital fluency, and disciplined study habits.
+            </p>
+            <div class="card__footer">
+              <span class="badge">Core Track</span>
+              <a class="arrow-link" href="/academics">View syllabus <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card__index">02 / HIGH SCHOOL</span>
+            <h3 class="card__title">Grades 9&ndash;10 Board Prep</h3>
+            <p class="card__body">
+              Structured concept reinforcement, lab documentation, timed mock papers, and analytical writing practice.
+            </p>
+            <div class="card__footer">
+              <span class="badge badge--red">Exam Focus</span>
+              <a class="arrow-link" href="/academics#resources">Open notes <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="card__index">03 / SENIOR SECONDARY</span>
+            <h3 class="card__title">Grades 11&ndash;12 Streams</h3>
+            <p class="card__body">
+              Specialized tracks in Science, Commerce, Humanities, and Computer Science aligned with university readiness.
+            </p>
+            <div class="card__footer">
+              <span class="badge badge--black">College Ready</span>
+              <a class="arrow-link" href="/academics#resources">Open guides <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Announcements Feed -->
+    <section class="section" id="announcements">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Notice Board</p>
+            <h2 class="section-title">Latest academic announcements</h2>
+            <p class="section-header__desc">
+              Served live from <code>/api/announcements</code> so updates appear across the site instantly.
+            </p>
+          </div>
+          <a class="btn btn--outline btn--sm" href="/academics#schedule">View timetable</a>
+        </div>
+
+        <div class="notice-list" data-announcements-list>
+          <article class="notice-row">
+            <div class="notice-date">Dec 20, 2026</div>
+            <div>
+              <span class="badge badge--red">Pinned &middot; Academics</span>
+              <h3 class="notice-title">Term 2 Revision Notes &amp; Sample Papers Released</h3>
+              <p class="notice-summary">
+                Structured chapter summaries, formula sheets, and past-paper walkthroughs for Grades 9&ndash;12 are now available in the Resource Library.
+              </p>
+            </div>
+            <a class="arrow-link" href="/academics#resources">Details <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="notice-row">
+            <div class="notice-date">Dec 16, 2026</div>
+            <div>
+              <span class="badge">Exams</span>
+              <h3 class="notice-title">Annual Mock Assessment Schedule Published</h3>
+              <p class="notice-summary">
+                Pre-board and term-end mock assessments begin January 18. Download the subject-wise timetable and reporting guidelines.
+              </p>
+            </div>
+            <a class="arrow-link" href="/academics#schedule">Details <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Voices / Testimonials -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Community</p>
+            <h2 class="section-title">Trusted for clarity and calm focus</h2>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <blockquote class="quote-block" style="margin:0;">
+            <p class="quote-block__text">
+              &ldquo;Having every formula sheet, past paper, and exam date on one clean white page completely removes the chaos during finals week.&rdquo;
+            </p>
+            <p class="quote-block__author">&mdash; Ananya S., Grade 12 Science Student</p>
+          </blockquote>
+          <blockquote class="quote-block" style="margin:0;">
+            <p class="quote-block__text">
+              &ldquo;It is refreshing to use a school portal that loads instantly on any phone, stays readable, and puts essential notices right at the top.&rdquo;
+            </p>
+            <p class="quote-block__author">&mdash; Rajesh M., Parent &amp; Academic Committee Member</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px;">Weekly Briefing</p>
+            <h2 class="section-title" style="font-size:1.55rem;">Stay ahead of every deadline</h2>
+            <p class="text-muted" style="margin:6px 0 0;font-size:14px;">
+              One concise email every Sunday covering newly added notes, circulars, and exam reminders.
+            </p>
+          </div>
+          <div style="width:100%;max-width:420px;">
+            <form class="cta-form" data-newsletter-form>
+              <label class="sr-only" for="newsletter-email">Email address</label>
+              <input
+                class="input"
+                id="newsletter-email"
+                name="email"
+                type="email"
+                placeholder="student@example.edu"
+                required
+              />
+              <button class="btn btn--primary" type="submit">Subscribe</button>
+            </form>
+            <p class="form-status" style="margin:10px 0 0;" data-newsletter-status hidden role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Crisp Black Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/">
+            <span class="brand__mark" aria-hidden="true"></span>
+            <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
+          </a>
+          <p class="footer-desc">
+            A minimalistic school portal and academic resource foundation built with Node.js, HTML5, and CSS3.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/academics">Academics &amp; Resources</a></li>
+            <li><a href="/about">About &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="/academics#resources">Resource Library</a></li>
+            <li><a href="/academics#schedule">Exam Schedule</a></li>
+            <li><a href="/about#faq">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">API Endpoints</h3>
+          <ul class="footer-links">
+            <li><a href="/api/health">/api/health</a></li>
+            <li><a href="/api/announcements">/api/announcements</a></li>
+            <li><a href="/api/resources">/api/resources</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-current-year>2026</span> school.collegesimplified. Built with Node.js, HTML &amp; CSS.</span>
+        <span>Minimalistic &bull; Accessible &bull; Responsive</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
+

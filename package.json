@@ -1,0 +1,23 @@
+{
+  "name": "school.collegesimplified",
+  "version": "1.0.0",
+  "description": "Minimalistic, professional school portal and academic resource platform powered by Node.js, HTML, and CSS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "school",
+    "education",
+    "collegesimplified",
+    "nodejs",
+    "html",
+    "css"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

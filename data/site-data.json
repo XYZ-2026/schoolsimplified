@@ -1,0 +1,145 @@
+{
+  "announcements": [
+    {
+      "id": "ann-01",
+      "category": "Academics",
+      "date": "2026-12-20",
+      "title": "Term 2 Revision Notes & Sample Papers Released",
+      "summary": "Structured chapter summaries, formula sheets, and past-paper walkthroughs for Grades 9–12 are now available in the Resource Library.",
+      "pinned": true
+    },
+    {
+      "id": "ann-02",
+      "category": "Exams",
+      "date": "2026-12-16",
+      "title": "Annual Mock Assessment Schedule Published",
+      "summary": "Pre-board and term-end mock assessments begin January 18. Download the subject-wise timetable and reporting guidelines.",
+      "pinned": false
+    },
+    {
+      "id": "ann-03",
+      "category": "Campus",
+      "date": "2026-12-12",
+      "title": "Winter Science & Robotics Showcase Registration",
+      "summary": "Teams of up to three students can submit project abstracts through the faculty portal before January 10.",
+      "pinned": false
+    },
+    {
+      "id": "ann-04",
+      "category": "Community",
+      "date": "2026-12-05",
+      "title": "Parent–Teacher Academic Review Week",
+      "summary": "Individual progress consultations are scheduled for the second week of January. Book a 20-minute slot with class mentors.",
+      "pinned": false
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-01",
+      "title": "Quadratic Equations & Polynomials Handbook",
+      "subject": "Mathematics",
+      "grade": "Grade 10",
+      "type": "Notes",
+      "format": "PDF • 18 pages",
+      "updated": "Dec 2026",
+      "summary": "Step-by-step derivations, discriminant rules, and 30 graded practice problems with complete solutions."
+    },
+    {
+      "id": "res-02",
+      "title": "Laws of Motion & Kinematics Quick Sheet",
+      "subject": "Physics",
+      "grade": "Grade 11",
+      "type": "Formula Sheet",
+      "format": "PDF • 6 pages",
+      "updated": "Dec 2026",
+      "summary": "Vector decomposition, free-body diagram conventions, projectile formulas, and common exam traps."
+    },
+    {
+      "id": "res-03",
+      "title": "Organic Chemistry Reaction Mechanisms Map",
+      "subject": "Chemistry",
+      "grade": "Grade 12",
+      "type": "Study Guide",
+      "format": "PDF • 14 pages",
+      "updated": "Nov 2026",
+      "summary": "Visual conversion pathways covering substitution, elimination, oxidation, and named reactions."
+    },
+    {
+      "id": "res-04",
+      "title": "Cell Structure & Genetics Revision Deck",
+      "subject": "Biology",
+      "grade": "Grade 9",
+      "type": "Notes",
+      "format": "PDF • 12 pages",
+      "updated": "Dec 2026",
+      "summary": "Clean labeled diagrams, organelle functions, mitosis vs meiosis comparison tables, and key definitions."
+    },
+    {
+      "id": "res-05",
+      "title": "Analytical Essay & Comprehension Framework",
+      "subject": "English",
+      "grade": "Grade 10",
+      "type": "Worksheet",
+      "format": "PDF • 9 pages",
+      "updated": "Nov 2026",
+      "summary": "Structured thesis templates, evidence integration guides, and annotated model responses."
+    },
+    {
+      "id": "res-06",
+      "title": "Python & Algorithmic Thinking Primer",
+      "subject": "Computer Science",
+      "grade": "Grade 11",
+      "type": "Study Guide",
+      "format": "PDF • 22 pages",
+      "updated": "Dec 2026",
+      "summary": "Loops, functions, recursion basics, sorting algorithms, and dry-run tracing exercises."
+    },
+    {
+      "id": "res-07",
+      "title": "Calculus & Differential Equations Past Paper Pack",
+      "subject": "Mathematics",
+      "grade": "Grade 12",
+      "type": "Past Papers",
+      "format": "PDF • 28 pages",
+      "updated": "Dec 2026",
+      "summary": "Five curated board-style mock papers with official marking schemes and time-allocation tips."
+    },
+    {
+      "id": "res-08",
+      "title": "Modern World History Timeline Compendium",
+      "subject": "Humanities",
+      "grade": "Grade 9",
+      "type": "Study Guide",
+      "format": "PDF • 15 pages",
+      "updated": "Nov 2026",
+      "summary": "Chronological milestones, cause-and-effect matrices, and concise primary source excerpts."
+    }
+  ],
+  "events": [
+    {
+      "date": "Jan 10",
+      "day": "Sat",
+      "title": "Robotics Showcase Abstract Deadline",
+      "category": "Competition"
+    },
+    {
+      "date": "Jan 14",
+      "day": "Wed",
+      "title": "Parent–Teacher Academic Review Opens",
+      "category": "Community"
+    },
+    {
+      "date": "Jan 18",
+      "day": "Sun",
+      "title": "Term 2 Mock Assessments Begin",
+      "category": "Exams"
+    },
+    {
+      "date": "Feb 02",
+      "day": "Mon",
+      "title": "College Pathways & Stream Counseling Day",
+      "category": "Guidance"
+    }
+  ]
+}
+
