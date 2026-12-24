@@ -1,46 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>school.collegesimplified — Academic Portal &amp; Study Platform</title>
-  <meta
-    name="description"
-    content="A minimalistic, structured academic platform bringing notes, exam schedules, notices, and school resources together in one place."
-  />
+  <meta name="description"
+    content="A modern, structured academic platform bringing revision notes, exam schedules, notices, and school resources together in one place." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/home.css" />
 </head>
-<body>
+
+<body class="home-page" id="top">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Minimal top announcement bar -->
+  <!-- 1. Announcement Strip -->
   <div class="top-strip">
     <div class="container top-strip__inner">
       <span class="top-strip__label">
-        <span class="top-strip__dot" aria-hidden="true"></span>
-        Term 2 mock assessment timetable and revision packs are now published.
+        <span class="home-pulse-dot" aria-hidden="true"></span>
+        <span class="top-strip__badge">New</span>
+        Term 2 revision notes and sample papers are now available in the Resource Library.
       </span>
-      <a class="top-strip__link" href="/academics#schedule">View schedule &rarr;</a>
+      <a class="top-strip__link" href="/academics#resources">Browse library <span aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 
-  <!-- Sticky white header -->
-  <header class="site-header">
+  <!-- Navigation Header -->
+  <header class="site-header" data-site-header>
     <div class="container site-header__inner">
       <a class="brand" href="/" aria-label="school.collegesimplified home">
         <span class="brand__mark" aria-hidden="true"></span>
         <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
       </a>
 
-      <button
-        class="nav-toggle"
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        aria-controls="primary-navigation"
-        data-nav-toggle
-      >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="primary-navigation" data-nav-toggle>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
           <line x1="3" y1="7" x2="21" y2="7"></line>
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="17" x2="21" y2="17"></line>
@@ -51,353 +53,971 @@
         <ul class="nav-links">
           <li><a class="nav-link" href="/" aria-current="page">Home</a></li>
           <li><a class="nav-link" href="/academics">Academics</a></li>
+          <li><a class="nav-link" href="#pathways">Pathways</a></li>
+          <li><a class="nav-link" href="#announcements">Notices</a></li>
           <li><a class="nav-link" href="/about">About &amp; Contact</a></li>
         </ul>
-        <a class="btn btn--dark btn--sm" href="/academics#resources">Resource Library</a>
+        <a class="btn btn--dark btn--sm nav-cta-btn" href="/academics#resources">
+          <span>Resource Library</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero__grid">
-        <div>
-          <p class="eyebrow">Academic Portal &bull; Grades 6&ndash;12</p>
-          <h1 class="display-title">
-            School learning,<br />
-            clearly <span class="text-red">structured.</span>
-          </h1>
-          <p class="lead">
-            A distraction-free academic hub built for students, educators, and parents.
-            Access organized revision notes, exam timelines, department updates, and direct faculty support&mdash;without the clutter.
+    <!-- 2. Hero Section -->
+    <section class="home-hero" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-backdrop__grid"></div>
+        <div class="hero-backdrop__glow"></div>
+      </div>
+
+      <div class="container home-hero__grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow-tag">
+            <span class="hero-eyebrow-tag__dot" aria-hidden="true"></span>
+            <span>Academic Portal &bull; Term 2</span>
           </p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="/academics#resources">Explore Resources</a>
-            <a class="btn btn--outline" href="/about#contact">Contact Academic Desk</a>
+
+          <h1 class="home-hero__title" id="hero-heading">
+            School learning,<br />
+            clearly <span class="hero-accent-word">structured</span>.
+          </h1>
+
+          <p class="home-hero__lead">
+            Organized revision notes, exam timelines, and verified academic notices for Grades
+            9&ndash;12&mdash;engineered for calm focus across every study session.
+          </p>
+
+          <div class="home-hero__actions">
+            <a class="btn btn--primary" href="/academics#resources">
+              <span>Explore Resources</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn--outline" href="#boards">Select Class &amp; Board</a>
+            <a class="btn btn--outline" href="#classes">Choose Class &amp; Board</a>
           </div>
-          <div class="hero__meta">
-            <span><strong>Clean</strong> HTML, CSS &amp; Node.js</span>
-            <span><strong>Updated</strong> Term 2 &bull; 2026</span>
-            <span><strong>Open</strong> Curriculum Ready</span>
+
+          <dl class="hero-facts" aria-label="Portal highlights">
+            <div class="hero-fact">
+              <dt>Classes</dt>
+              <dd>Grades 9&ndash;12</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Boards</dt>
+              <dd>SSC &bull; CBSE &bull; ICSE</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Library</dt>
+              <dd><span data-hero-resources>08</span> Live PDFs</dd>
+            </div>
+            <div class="hero-fact">
+              <dt>Schedule</dt>
+              <dd>Term 2 Active</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- 3D Academic Visual Stage -->
+        <div class="hero-visual">
+          <div class="hero-visual__layer-back" aria-hidden="true"></div>
+          <div class="hero-visual__stage">
+            <div class="hero-visual__ring" aria-hidden="true"></div>
+            <div class="hero-visual__halo" aria-hidden="true"></div>
+
+            <div class="hero-stage-tag hero-stage-tag--top" aria-hidden="true">
+              <span class="hero-stage-tag__rule"></span>
+              <span>SSC &bull; CBSE &bull; ICSE</span>
+              <span>Term 2 &bull; Academic Hub</span>
+            </div>
+
+            <img class="hero-cap-img" src="/images/hero-academic-cap.jpg"
+              alt="Matte black graduation cap with a crimson red tassel resting above flowing layered white pages and a curved red ribbon"
+              width="1152" height="864" loading="eager" decoding="async" />
+
+            <div class="hero-stage-tag hero-stage-tag--bottom" aria-hidden="true">
+              <span class="home-pulse-dot"></span>
+              <span><strong data-hero-resources>08</strong> Study Resources &bull; Live API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Upcoming Dates & Events Panel -->
+    <section class="home-events" id="upcoming-dates" aria-labelledby="events-heading">
+      <div class="container home-events__grid">
+        <div data-reveal>
+          <p class="home-eyebrow">Academic Calendar</p>
+          <h2 class="home-section-title" id="events-heading">Stay synced with every key date</h2>
+          <p class="home-section-desc">
+            Deadlines, review weeks, mock assessments, and counseling sessions&mdash;pulled directly from the live
+            portal schedule so students and parents never miss a milestone.
+          </p>
+
+          <div class="events-intro__card">
+            <svg class="events-intro__calendar-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect x="6" y="10" width="52" height="48" rx="10" fill="#ffffff" stroke="#0a0a0a" stroke-width="2.5">
+              </rect>
+              <path d="M6 20C6 14.477 10.477 10 16 10H48C53.523 10 58 14.477 58 20V25H6V20Z" fill="#c8102e"></path>
+              <rect x="19" y="5" width="4" height="10" rx="2" fill="#0a0a0a"></rect>
+              <rect x="41" y="5" width="4" height="10" rx="2" fill="#0a0a0a"></rect>
+              <path d="M23 41L29 47L41 34" stroke="#0a0a0a" stroke-width="3.2" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+            <div>
+              <strong>Calendar Date Verification</strong>
+              <span>Events appear below only when they are upcoming and their weekday matches the real calendar.</span>
+              <strong>Live Term 2 Schedule</strong>
+              <span>Key dates are synced directly from <code>/api/events</code> and updated automatically whenever the
+                calendar changes.</span>
+            </div>
+          </div>
+
+          <div class="events-intro__action">
+            <a class="btn btn--dark btn--sm" href="/academics#schedule">
+              <span>Full academic calendar</span>
+              <span>Full Academic Calendar</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
         </div>
 
-        <!-- Upcoming Key Dates Panel -->
-        <aside class="hero-panel" aria-label="Upcoming academic dates">
-          <div class="hero-panel__header">
-            <h2 class="hero-panel__title">Upcoming Dates</h2>
-            <span class="status-pill">Term 2</span>
+        <aside class="events-panel" aria-label="Upcoming academic dates" data-reveal>
+          <div class="events-panel__header">
+            <h3 class="events-panel__heading">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              Upcoming Dates
+            </h3>
+            <span class="status-pill" data-events-pill>Verified Feed</span>
+            <span class="status-pill" data-events-pill>Term 2</span>
           </div>
+
           <ul class="schedule-list" data-events-list>
-            <li class="schedule-item">
-              <div class="schedule-date">Jan 10<small>Sat</small></div>
-              <div>
-                <p class="schedule-title">Robotics Showcase Abstract Deadline</p>
-                <span class="schedule-tag">Competition</span>
+            <li class="events-empty">
+              <div class="events-empty__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
               </div>
-            </li>
-            <li class="schedule-item">
-              <div class="schedule-date">Jan 14<small>Wed</small></div>
-              <div>
-                <p class="schedule-title">Parent&ndash;Teacher Academic Review Opens</p>
-                <span class="schedule-tag">Community</span>
-              </div>
-            </li>
-            <li class="schedule-item">
-              <div class="schedule-date">Jan 18<small>Sun</small></div>
-              <div>
-                <p class="schedule-title">Term 2 Mock Assessments Begin</p>
-                <span class="schedule-tag">Exams</span>
-              </div>
-            </li>
-            <li class="schedule-item">
-              <div class="schedule-date">Feb 02<small>Mon</small></div>
-              <div>
-                <p class="schedule-title">College Pathways &amp; Stream Counseling Day</p>
-                <span class="schedule-tag">Guidance</span>
-              </div>
+              <p class="events-empty__title">No upcoming events announced yet</p>
+              <p class="events-empty__desc">Confirmed future academic dates from <code>/api/events</code> will be listed
+                here once published.</p>
+              <p class="events-empty__title">Loading upcoming dates&hellip;</p>
+              <p class="events-empty__desc">Fetching the latest academic schedule from <code>/api/events</code>.</p>
             </li>
           </ul>
-          <div style="margin-top:20px;padding-top:16px;border-top:1px solid #e5e5e5;">
-            <a class="arrow-link" href="/academics#schedule">Full academic calendar <span aria-hidden="true">&rarr;</span></a>
+
+          <div class="events-panel__footer">
+            <a class="arrow-link" href="/academics#schedule">View timetable <span aria-hidden="true">&rarr;</span></a>
+            <a class="arrow-link" href="/academics#schedule">Full Academic Calendar <span
+                aria-hidden="true">&rarr;</span></a>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- Key Metrics Strip -->
-    <section class="stats-band" aria-label="Platform highlights">
-      <div class="container stats-grid">
-        <div class="stat">
-          <p class="stat__value">07<span>+</span></p>
-          <p class="stat__label">Structured grade levels (6&ndash;12)</p>
+    <!-- 4. Statistics & Highlights Section -->
+    <section class="home-stats" aria-labelledby="stats-heading">
+      <div class="container home-stats__inner">
+        <div class="home-stats__top" data-reveal>
+          <div>
+            <p class="home-eyebrow home-eyebrow--light">Platform Highlights</p>
+            <h2 class="home-section-title home-section-title--light" id="stats-heading">Built for clarity at every scale
+            </h2>
+          </div>
+          <p class="home-section-desc home-section-desc--light" style="margin-top:0;">
+            Every resource, subject track, and notice is organized to cut study friction from middle school through
+            senior secondary.
+          </p>
         </div>
-        <div class="stat">
-          <p class="stat__value">120<span>+</span></p>
-          <p class="stat__label">Curated notes, guides &amp; formula sheets</p>
-        </div>
-        <div class="stat">
-          <p class="stat__value">06</p>
-          <p class="stat__label">Core subject departments</p>
-        </div>
-        <div class="stat">
-          <p class="stat__value">24<span>h</span></p>
-          <p class="stat__label">Typical faculty desk response time</p>
+
+        <div class="home-stats__grid">
+          <article class="stat-card" data-reveal>
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <p class="stat-card__value"><span class="stat-num" data-count-to="4" data-pad="2" data-stat-grades>04</span>
+            </p>
+            <p class="stat-card__label">Grade levels with live resources (Grades 9&ndash;12)</p>
+          </article>
+
+          <article class="stat-card" data-reveal>
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </div>
+            <p class="stat-card__value"><span class="stat-num" data-count-to="8" data-pad="2"
+                data-stat-resources>08</span></p>
+            <p class="stat-card__label">Curated notes, guides &amp; formula sheets in API</p>
+          </article>
+
+          <article class="stat-card" data-reveal>
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <p class="stat-card__value"><span class="stat-num" data-count-to="6" data-pad="2">06</span></p>
+            <p class="stat-card__label">Core subject departments listed on Academics</p>
+          </article>
+
+          <article class="stat-card" data-reveal>
+            <div class="stat-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+            </div>
+            <p class="stat-card__value"><span class="stat-num" data-count-to="4" data-pad="2"
+                data-stat-announcements>04</span></p>
+            <p class="stat-card__label">Published announcements in the live notice feed</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Core Platform Features -->
-    <section class="section">
+    <!-- 5. Platform Features (Bento Grid) -->
+    <section class="home-features" aria-labelledby="features-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="home-section-header" data-reveal>
           <div>
-            <p class="eyebrow">Platform Features</p>
-            <h2 class="section-title">Everything a modern school portal needs</h2>
-            <p class="section-header__desc">
-              Designed as a clean, extensible foundation you can expand with authentication, dashboards, and grading modules over time.
+            <p class="home-eyebrow">Platform Features</p>
+            <h2 class="home-section-title" id="features-heading">Everything a modern school portal needs</h2>
+            <p class="home-section-desc">
+              Designed as a refined, extensible edtech foundation you can grow with authentication, student dashboards,
+              and grading modules over time.
             </p>
           </div>
           <a class="arrow-link" href="/academics">See academics <span aria-hidden="true">&rarr;</span></a>
         </div>
 
-        <div class="grid-3">
-          <article class="card card--accent-top">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <div class="bento-grid">
+          <!-- Featured Large Card (7 cols) -->
+          <article class="bento-card bento-span-7 bento-card--feature-lead" data-reveal>
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
               </svg>
             </div>
-            <h3 class="card__title">Searchable Resource Library</h3>
-            <p class="card__body">
-              Filter chapter notes, formula sheets, worksheets, and past papers by grade, subject, or keyword in real time.
+            <p class="bento-card__kicker">Core Library</p>
+            <h3 class="bento-card__title">Searchable Resource Library</h3>
+            <p class="bento-card__body">
+              Filter chapter notes, formula sheets, worksheets, and past papers by grade, subject, or keyword in real
+              time&mdash;backed by a live JSON API endpoint.
             </p>
+
+            <div class="bento-mini-search" aria-hidden="true">
+              <div class="mini-search-bar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <span>Search &ldquo;Quadratic Equations&rdquo;, &ldquo;Kinematics&rdquo;&hellip;</span>
+              </div>
+              <div class="mini-search-chips">
+                <span class="mini-chip mini-chip--active">All Grades</span>
+                <span class="mini-chip mini-chip--red">Mathematics</span>
+                <span class="mini-chip">Physics</span>
+                <span class="mini-chip">Chemistry</span>
+                <span class="mini-chip">Computer Science</span>
+              </div>
+            </div>
           </article>
 
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Dark Statement Card (5 cols) -->
+          <article class="bento-card bento-span-5 bento-card--dark" data-reveal>
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
                 <rect x="3" y="4" width="18" height="18" rx="2"></rect>
                 <line x1="16" y1="2" x2="16" y2="6"></line>
                 <line x1="8" y1="2" x2="8" y2="6"></line>
                 <line x1="3" y1="10" x2="21" y2="10"></line>
               </svg>
             </div>
-            <h3 class="card__title">Exam &amp; Event Timelines</h3>
-            <p class="card__body">
-              Keep assessments, deadlines, project showcases, and parent&ndash;teacher reviews visible on a single clear schedule.
+            <p class="bento-card__kicker">Scheduling</p>
+            <h3 class="bento-card__title">Exam &amp; Event Timelines</h3>
+            <p class="bento-card__body">
+              Keep assessments, project deadlines, showcases, and parent&ndash;teacher reviews crystal clear on one
+              unified timeline.
             </p>
+
+            <div class="bento-mini-timeline" aria-hidden="true">
+              <div class="mini-tl-row">
+                <span class="mini-tl-dot"></span>
+                <span>Academic Circulars</span>
+                <span>/api/announcements</span>
+              </div>
+              <div class="mini-tl-row">
+                <span class="mini-tl-dot" style="background-color:#ffffff;"></span>
+                <span>Calendar Feed</span>
+                <span>/api/events</span>
+              </div>
+            </div>
           </article>
 
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Three Balanced Cards (4 cols each) -->
+          <article class="bento-card bento-span-4 bento-card--accent-top" data-reveal>
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
                 <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
               </svg>
             </div>
-            <h3 class="card__title">Pinned Notice Board</h3>
-            <p class="card__body">
-              Broadcast verified academic notices and circulars via a dedicated Node.js API endpoint with category tags.
+            <p class="bento-card__kicker">Broadcasts</p>
+            <h3 class="bento-card__title">Pinned Notice Board</h3>
+            <p class="bento-card__body">
+              Broadcast verified academic notices and circulars via a dedicated Node.js API endpoint with clear category
+              tags.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="12" y1="8" x2="12" y2="12"></line>
-                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          <article class="bento-card bento-span-4" data-reveal>
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
               </svg>
             </div>
-            <h3 class="card__title">Direct Inquiry Desk</h3>
-            <p class="card__body">
+            <p class="bento-card__kicker">Support</p>
+            <h3 class="bento-card__title">Direct Inquiry Desk</h3>
+            <p class="bento-card__body">
               Students and parents can submit validated questions directly to the server with instant reference IDs.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <article class="bento-card bento-span-4" data-reveal>
+            <div class="bento-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                 <polyline points="22,6 12,13 2,6"></polyline>
               </svg>
             </div>
-            <h3 class="card__title">Weekly Study Briefings</h3>
-            <p class="card__body">
+            <p class="bento-card__kicker">Updates</p>
+            <h3 class="bento-card__title">Weekly Study Briefings</h3>
+            <p class="bento-card__body">
               Collect newsletter subscriptions for concise weekly summaries of exam alerts, new PDFs, and study tips.
             </p>
           </article>
 
-          <article class="card">
-            <div class="card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="16 18 22 12 16 6"></polyline>
-                <polyline points="8 6 2 12 8 18"></polyline>
+          <!-- Full-width Horizontal Architecture Card (12 cols) -->
+          <article class="bento-card bento-span-12 bento-card--wide" data-reveal>
+            <div class="bento-wide__left">
+              <div class="bento-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <p class="bento-card__kicker">Academic Support</p>
+                <h3 class="bento-card__title">Your Board Exam Journey</h3>
+                <p class="bento-card__body">
+                  Stay focused on your academic goals with useful study resources, exam updates, important dates, and
+                  guidance for Classes 10, 11, and 12.
+
+                </p>
+              </div>
+            </div>
+
+            <div class="tech-stack-pills" aria-label="Academic levels">
+              <span class="tech-pill tech-pill--red">Class 10</span>
+              <span class="tech-pill">Class 11</span>
+              <span class="tech-pill">Class 12</span>
+              <span class="tech-pill">SSC | CBSE | ICSE</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Academic Pathways (3 Separate Distinct Cards) -->
+    <section class="home-pathways" id="pathways" aria-labelledby="pathways-heading">
+      <div class="container">
+        <div class="home-section-header" data-reveal>
+          <div>
+            <p class="home-eyebrow">Academic Pathways</p>
+            <h2 class="home-section-title" id="pathways-heading">Structured by stage of learning</h2>
+            <p class="home-section-desc">
+              Progressive academic tracks tailored to how students learn, revise, and prepare across each phase of
+              school.
+            </p>
+          </div>
+          <div class="pathway-stepper" aria-hidden="true">
+            <span>Foundations</span>
+            <span class="is-red">&rarr;</span>
+            <span class="is-red">Board Prep</span>
+            <span class="is-red">&rarr;</span>
+            <span>Streams</span>
+          </div>
+        </div>
+
+        <div class="pathways-grid">
+          <!-- Stage 1: Grades 6-8 -->
+          <article class="pathway-card" data-reveal>
+            <div class="pathway-visual pathway-visual--light">
+              <span class="pathway-step-num" aria-hidden="true">01</span>
+              <svg class="pathway-art" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                <rect x="20" y="26" width="54" height="68" rx="8" fill="#ffffff" stroke="#0a0a0a" stroke-width="2.5">
+                </rect>
+                <line x1="30" y1="44" x2="62" y2="44" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"></line>
+                <line x1="30" y1="56" x2="58" y2="56" stroke="#c8102e" stroke-width="4" stroke-linecap="round"></line>
+                <line x1="30" y1="68" x2="52" y2="68" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"></line>
+                <circle cx="82" cy="76" r="22" fill="#0a0a0a"></circle>
+                <path d="M74 76L80 82L91 69" stroke="#ffffff" stroke-width="3" stroke-linecap="round"
+                  stroke-linejoin="round"></path>
               </svg>
             </div>
-            <h3 class="card__title">Zero-Bloat Architecture</h3>
-            <p class="card__body">
-              Built purely with native Node.js, semantic HTML5, and modular CSS&mdash;fast to deploy, simple to read, easy to scale.
-            </p>
+            <div class="pathway-content">
+              <span class="pathway-stage">01 / Middle School</span>
+              <h3 class="pathway-title">Grades 6&ndash;8 Foundations</h3>
+              <p class="pathway-desc">
+                Foundation track structure for literacy, numeracy, introductory sciences, and study habits. Resource
+                packs for Grades 6&ndash;8 are not yet published in the library.
+              </p>
+              <div class="pathway-chips">
+                <span class="pathway-chip">Mathematics</span>
+                <span class="pathway-chip">General Science</span>
+                <span class="pathway-chip">English</span>
+                <span class="pathway-chip">Study Habits</span>
+              </div>
+              <div class="pathway-footer">
+                <span class="badge">Planned Track</span>
+                <a class="arrow-link" href="/academics#programs">View departments <span
+                    aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 2: Grades 9-10 (Highlighted) -->
+          <article class="pathway-card pathway-card--highlight" data-reveal>
+            <span class="pathway-tag-float">4 Resources Live</span>
+            <div class="pathway-visual pathway-visual--red">
+              <span class="pathway-step-num" aria-hidden="true">02</span>
+              <svg class="pathway-art" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                <circle cx="62" cy="60" r="38" fill="#ffffff" stroke="#f2c6ce" stroke-width="2"></circle>
+                <circle cx="62" cy="60" r="25" fill="#fdf2f4" stroke="#c8102e" stroke-width="2.5"></circle>
+                <circle cx="62" cy="60" r="11" fill="#c8102e"></circle>
+                <line x1="62" y1="60" x2="94" y2="28" stroke="#0a0a0a" stroke-width="3.2" stroke-linecap="round"></line>
+                <polygon points="94,28 84,30 92,38" fill="#0a0a0a"></polygon>
+                <rect x="20" y="74" width="32" height="24" rx="6" fill="#0a0a0a"></rect>
+                <polyline points="27,86 33,92 45,80" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round"></polyline>
+              </svg>
+            </div>
+            <div class="pathway-content">
+              <span class="pathway-stage">02 / High School</span>
+              <h3 class="pathway-title">Grades 9&ndash;10 Board Prep</h3>
+              <p class="pathway-desc">
+                Concept reinforcement, chapter notes, analytical essay frameworks, and revision decks currently live in
+                the Resource Library for Grades 9 and 10.
+              </p>
+              <div class="pathway-chips">
+                <span class="pathway-chip">Mathematics</span>
+                <span class="pathway-chip">Biology</span>
+                <span class="pathway-chip">English</span>
+                <span class="pathway-chip">Humanities</span>
+              </div>
+              <div class="pathway-footer">
+                <span class="badge badge--red">Live Library</span>
+                <a class="arrow-link" href="/academics#resources">Open notes <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Stage 3: Grades 11-12 (Bold Dark Anchor) -->
+          <article class="pathway-card pathway-card--dark" data-reveal>
+            <div class="pathway-visual pathway-visual--dark">
+              <span class="pathway-step-num" aria-hidden="true">03</span>
+              <svg class="pathway-art" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+                <ellipse cx="62" cy="60" rx="40" ry="16" stroke="rgba(255,255,255,0.28)" stroke-width="2"
+                  transform="rotate(-28 62 60)"></ellipse>
+                <ellipse cx="62" cy="60" rx="40" ry="16" stroke="rgba(255,255,255,0.28)" stroke-width="2"
+                  transform="rotate(28 62 60)"></ellipse>
+                <circle cx="62" cy="60" r="14" fill="#c8102e"></circle>
+                <circle cx="94" cy="42" r="5" fill="#ffffff"></circle>
+                <circle cx="30" cy="76" r="5" fill="#fda4af"></circle>
+                <circle cx="62" cy="22" r="4" fill="#ffffff"></circle>
+              </svg>
+            </div>
+            <div class="pathway-content">
+              <span class="pathway-stage">03 / Senior Secondary</span>
+              <h3 class="pathway-title">Grades 11&ndash;12 Streams</h3>
+              <p class="pathway-desc">
+                Formula sheets, study guides, reaction mechanism maps, and past-paper packs currently live for Science
+                and Computer Science tracks.
+              </p>
+              <div class="pathway-chips">
+                <span class="pathway-chip">Physics</span>
+                <span class="pathway-chip">Chemistry</span>
+                <span class="pathway-chip">Mathematics</span>
+                <span class="pathway-chip">Computer Science</span>
+              </div>
+              <div class="pathway-footer">
+                <span class="badge badge--black">4 Resources Live</span>
+                <a class="arrow-link" href="/academics#resources">Open guides <span aria-hidden="true">&rarr;</span></a>
+              </div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Academic Tracks -->
-    <section class="section section--subtle">
+    <!-- 6b. Class/Grade & Board Selection -->
+    <!-- 6b. Dedicated Class / Grade Selection -->
+    <section class="home-classes" id="classes" aria-labelledby="classes-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="home-section-header" data-reveal>
           <div>
-            <p class="eyebrow">Academic Pathways</p>
-            <h2 class="section-title">Structured by stage of learning</h2>
+            <p class="home-eyebrow">Class &amp; Grade Selection</p>
+            <h2 class="home-section-title" id="classes-heading">Choose your class level</h2>
+            <p class="home-section-desc">
+              Select a grade to focus revision notes, formula sheets, and past papers. Pair your selection with an
+              education board below.
+            </p>
           </div>
-          <a class="arrow-link" href="/academics#programs">Explore pathways <span aria-hidden="true">&rarr;</span></a>
+          <a class="arrow-link" href="#boards">Select board <span aria-hidden="true">&darr;</span></a>
         </div>
 
-        <div class="grid-3">
-          <article class="card">
-            <span class="card__index">01 / MIDDLE SCHOOL</span>
-            <h3 class="card__title">Grades 6&ndash;8 Foundations</h3>
-            <p class="card__body">
-              Core literacy, mathematical reasoning, introductory sciences, digital fluency, and disciplined study habits.
-            </p>
-            <div class="card__footer">
-              <span class="badge">Core Track</span>
-              <a class="arrow-link" href="/academics">View syllabus <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-
-          <article class="card">
-            <span class="card__index">02 / HIGH SCHOOL</span>
-            <h3 class="card__title">Grades 9&ndash;10 Board Prep</h3>
-            <p class="card__body">
-              Structured concept reinforcement, lab documentation, timed mock papers, and analytical writing practice.
-            </p>
-            <div class="card__footer">
-              <span class="badge badge--red">Exam Focus</span>
-              <a class="arrow-link" href="/academics#resources">Open notes <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
-
-          <article class="card">
-            <span class="card__index">03 / SENIOR SECONDARY</span>
-            <h3 class="card__title">Grades 11&ndash;12 Streams</h3>
-            <p class="card__body">
-              Specialized tracks in Science, Commerce, Humanities, and Computer Science aligned with university readiness.
-            </p>
-            <div class="card__footer">
-              <span class="badge badge--black">College Ready</span>
-              <a class="arrow-link" href="/academics#resources">Open guides <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </article>
+        <div class="class-cards-grid" role="group" aria-label="Select class or grade" data-grade-selector data-reveal>
+          <button type="button" class="class-card is-active" data-select-grade="all" aria-pressed="true">
+            <span class="class-card__top">
+              <span class="class-card__index">All</span>
+              <span class="class-card__count">08</span>
+            </span>
+            <span class="class-card__title">All Classes</span>
+            <span class="class-card__meta">Grades 9&ndash;12 overview</span>
+          </button>
+          <button type="button" class="class-card" data-select-grade="grade 9" aria-pressed="false">
+            <span class="class-card__top">
+              <span class="class-card__index">09</span>
+              <span class="class-card__count">02</span>
+            </span>
+            <span class="class-card__title">Grade 9</span>
+            <span class="class-card__meta">Biology &bull; Humanities</span>
+          </button>
+          <button type="button" class="class-card" data-select-grade="grade 10" aria-pressed="false">
+            <span class="class-card__top">
+              <span class="class-card__index">10</span>
+              <span class="class-card__count">02</span>
+            </span>
+            <span class="class-card__title">Grade 10</span>
+            <span class="class-card__meta">Mathematics &bull; English</span>
+          </button>
+          <button type="button" class="class-card" data-select-grade="grade 11" aria-pressed="false">
+            <span class="class-card__top">
+              <span class="class-card__index">11</span>
+              <span class="class-card__count">02</span>
+            </span>
+            <span class="class-card__title">Grade 11</span>
+            <span class="class-card__meta">Physics &bull; Computer Science</span>
+          </button>
+          <button type="button" class="class-card" data-select-grade="grade 12" aria-pressed="false">
+            <span class="class-card__top">
+              <span class="class-card__index">12</span>
+              <span class="class-card__count">02</span>
+            </span>
+            <span class="class-card__title">Grade 12</span>
+            <span class="class-card__meta">Chemistry &bull; Mathematics</span>
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- Announcements Feed -->
-    <section class="section" id="announcements">
+    <!-- 6c. Dedicated Education Board Selection (3 Horizontal Cards) -->
+    <section class="home-boards" id="boards" aria-labelledby="boards-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="home-section-header" data-reveal>
           <div>
-            <p class="eyebrow">Notice Board</p>
-            <h2 class="section-title">Latest academic announcements</h2>
-            <p class="section-header__desc">
-              Served live from <code>/api/announcements</code> so updates appear across the site instantly.
+            <p class="home-eyebrow">Board Selection</p>
+            <h2 class="home-section-title" id="boards-heading">Choose your education board</h2>
+            <p class="home-section-desc">
+              Select SSC, CBSE, or ICSE alongside your chosen class level to filter matching study resources from the live portal library.
             </p>
+          </div>
+          <div class="boards-header-actions">
+            <span class="selector-badge" data-board-status>3 boards</span>
+            <button type="button" class="selector-reset" data-show-all-boards hidden>All Boards</button>
+          </div>
+        </div>
+
+        <div class="board-cards-grid" role="group" aria-label="Select education board" data-board-selector data-reveal>
+          <!-- 01 – SSC -->
+          <button type="button" class="board-select-card" data-select-board="ssc" aria-pressed="false">
+            <div class="board-select-card__visual board-select-card__visual--light">
+              <span class="board-select-card__num" aria-hidden="true">01</span>
+              <svg class="board-select-card__art" viewBox="0 0 120 100" fill="none" aria-hidden="true">
+                <rect x="20" y="16" width="58" height="68" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="2.6"></rect>
+                <line x1="32" y1="34" x2="64" y2="34" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"></line>
+                <line x1="32" y1="46" x2="60" y2="46" stroke="#c8102e" stroke-width="4" stroke-linecap="round"></line>
+                <line x1="32" y1="58" x2="54" y2="58" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"></line>
+                <path d="M84 18h14a4 4 0 0 1 4 4v50l-11-7-11 7V22a4 4 0 0 1 4-4z" fill="#c8102e"></path>
+              </svg>
+              <span class="board-select-card__state" data-board-pill="ssc">Select</span>
+            </div>
+            <div class="board-select-card__body">
+              <span class="board-select-card__kicker">01 &bull; Academic Board</span>
+              <h3 class="board-select-card__title">SSC</h3>
+              <p class="board-select-card__desc">
+                Secondary School Certificate track designed for core concept clarity, structured chapter notes, and guided exam preparation.
+              </p>
+              <div class="board-select-card__footer">
+                <span class="board-select-card__count" data-board-count="ssc">00 resources tagged</span>
+                <span class="board-select-card__action" data-board-action="ssc">Select SSC <span aria-hidden="true">&rarr;</span></span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 02 – CBSE -->
+          <button type="button" class="board-select-card" data-select-board="cbse" aria-pressed="false">
+            <div class="board-select-card__visual board-select-card__visual--red">
+              <span class="board-select-card__num" aria-hidden="true">02</span>
+              <svg class="board-select-card__art" viewBox="0 0 120 100" fill="none" aria-hidden="true">
+                <circle cx="62" cy="50" r="34" fill="#ffffff" stroke="#f2c6ce" stroke-width="2"></circle>
+                <circle cx="62" cy="50" r="22" fill="#fdf2f4" stroke="#c8102e" stroke-width="2.6"></circle>
+                <path d="M62 28L76 68H48L62 28Z" fill="#0a0a0a"></path>
+                <circle cx="62" cy="48" r="4" fill="#ffffff"></circle>
+                <line x1="28" y1="74" x2="96" y2="74" stroke="#0a0a0a" stroke-width="2.6" stroke-linecap="round"></line>
+              </svg>
+              <span class="board-select-card__state" data-board-pill="cbse">Select</span>
+            </div>
+            <div class="board-select-card__body">
+              <span class="board-select-card__kicker">02 &bull; Academic Board</span>
+              <h3 class="board-select-card__title">CBSE</h3>
+              <p class="board-select-card__desc">
+                Central Board of Secondary Education track aligned with progressive syllabus pacing, formula sheets, and board-style practice.
+              </p>
+              <div class="board-select-card__footer">
+                <span class="board-select-card__count" data-board-count="cbse">00 resources tagged</span>
+                <span class="board-select-card__action" data-board-action="cbse">Select CBSE <span aria-hidden="true">&rarr;</span></span>
+              </div>
+            </div>
+          </button>
+
+          <!-- 03 – ICSE -->
+          <button type="button" class="board-select-card board-select-card--dark" data-select-board="icse" aria-pressed="false">
+            <div class="board-select-card__visual board-select-card__visual--dark">
+              <span class="board-select-card__num" aria-hidden="true">03</span>
+              <svg class="board-select-card__art" viewBox="0 0 120 100" fill="none" aria-hidden="true">
+                <path d="M62 14L92 26V50C92 67 78 79 62 86C46 79 32 67 32 50V26L62 14Z" fill="#18181b" stroke="#ffffff" stroke-width="2.4"></path>
+                <path d="M62 24L82 32V50C82 62 72 71 62 76C52 71 42 62 42 50V32L62 24Z" fill="#c8102e"></path>
+                <polyline points="53,50 59,56 72,43" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+              </svg>
+              <span class="board-select-card__state" data-board-pill="icse">Select</span>
+            </div>
+            <div class="board-select-card__body">
+              <span class="board-select-card__kicker">03 &bull; Academic Board</span>
+              <h3 class="board-select-card__title">ICSE</h3>
+              <p class="board-select-card__desc">
+                Indian Certificate of Secondary Education track supporting analytical mastery, detailed subject coverage, and written depth.
+              </p>
+              <div class="board-select-card__footer">
+                <span class="board-select-card__count" data-board-count="icse">00 resources tagged</span>
+                <span class="board-select-card__action" data-board-action="icse">Select ICSE <span aria-hidden="true">&rarr;</span></span>
+              </div>
+            </div>
+          </button>
+        </div>
+
+        <div class="selection-bar" data-reveal>
+          <p class="selector-summary" role="status" aria-live="polite" data-selection-summary>
+            Showing <strong>8</strong> of <strong>8</strong> resources &bull; All Classes &bull; All Boards
+          </p>
+          <div class="selection-bar__actions">
+            <a class="arrow-link" href="/academics#resources">Open full library <span aria-hidden="true">&rarr;</span></a>
+            <button type="button" class="selector-reset" data-selection-reset hidden>Reset selection</button>
+          </div>
+        </div>
+
+        <div class="selector-results-grid" data-selection-results data-reveal>
+          <div class="selector-loading">Loading study resources from the library&hellip;</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Notice Board & Announcements -->
+    <section class="home-notices" id="announcements" aria-labelledby="notices-heading">
+      <div class="container">
+        <div class="home-section-header" data-reveal>
+          <div>
+            <p class="home-eyebrow">Notice Board</p>
+            <h2 class="home-section-title" id="notices-heading">Latest academic announcements</h2>
+            <p class="home-section-desc">
+              Official circulars, exam guidelines, and showcase deadlines published directly to students and parents.
+            </p>
+            <div class="notices-meta-pill">
+              <span class="home-pulse-dot" aria-hidden="true"></span>
+              <span>Served live from <code>/api/announcements</code></span>
+            </div>
           </div>
           <a class="btn btn--outline btn--sm" href="/academics#schedule">View timetable</a>
         </div>
 
-        <div class="notice-list" data-announcements-list>
-          <article class="notice-row">
-            <div class="notice-date">Dec 20, 2026</div>
-            <div>
-              <span class="badge badge--red">Pinned &middot; Academics</span>
-              <h3 class="notice-title">Term 2 Revision Notes &amp; Sample Papers Released</h3>
-              <p class="notice-summary">
-                Structured chapter summaries, formula sheets, and past-paper walkthroughs for Grades 9&ndash;12 are now available in the Resource Library.
-              </p>
-            </div>
-            <a class="arrow-link" href="/academics#resources">Details <span aria-hidden="true">&rarr;</span></a>
-          </article>
-          <article class="notice-row">
-            <div class="notice-date">Dec 16, 2026</div>
-            <div>
-              <span class="badge">Exams</span>
-              <h3 class="notice-title">Annual Mock Assessment Schedule Published</h3>
-              <p class="notice-summary">
-                Pre-board and term-end mock assessments begin January 18. Download the subject-wise timetable and reporting guidelines.
-              </p>
-            </div>
-            <a class="arrow-link" href="/academics#schedule">Details <span aria-hidden="true">&rarr;</span></a>
-          </article>
+        <div class="notices-board" data-reveal>
+          <div class="notice-list" data-announcements-list>
+            <article class="notice-row">
+              <div class="notice-date">Dec 20, 2026</div>
+              <div>
+                <span class="badge badge--red">Pinned &middot; Academics</span>
+                <h3 class="notice-title">Term 2 Revision Notes &amp; Sample Papers Released</h3>
+                <p class="notice-summary">
+                  Structured chapter summaries, formula sheets, and past-paper walkthroughs for Grades 9&ndash;12 are
+                  now available in the Resource Library.
+                </p>
+              </div>
+              <a class="arrow-link" href="/academics#resources">Details <span aria-hidden="true">&rarr;</span></a>
+            </article>
+            <article class="notice-row">
+              <div class="notice-date">Dec 16, 2026</div>
+              <div>
+                <span class="badge">Exams</span>
+                <h3 class="notice-title">Annual Mock Assessment Schedule Published</h3>
+                <p class="notice-summary">
+                  Pre-board and term-end mock assessments begin January 18. Download the subject-wise timetable and
+                  reporting guidelines.
+                </p>
+              </div>
+              <a class="arrow-link" href="/academics#schedule">Details <span aria-hidden="true">&rarr;</span></a>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Voices / Testimonials -->
-    <section class="section section--subtle">
+    <!-- 8. Testimonials & Community Section -->
+    <section class="home-community" aria-labelledby="community-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="home-section-header" data-reveal>
           <div>
-            <p class="eyebrow">Community</p>
-            <h2 class="section-title">Trusted for clarity and calm focus</h2>
+            <p class="home-eyebrow">Community</p>
+            <h2 class="home-section-title" id="community-heading">Trusted for clarity and calm focus</h2>
+            <p class="home-section-desc">
+              Designed alongside real academic workflows so students revise faster and families stay confidently
+              informed.
+            </p>
           </div>
+          <a class="arrow-link" href="/about">Meet our mission <span aria-hidden="true">&rarr;</span></a>
         </div>
 
-        <div class="grid-2">
-          <blockquote class="quote-block" style="margin:0;">
-            <p class="quote-block__text">
-              &ldquo;Having every formula sheet, past paper, and exam date on one clean white page completely removes the chaos during finals week.&rdquo;
-            </p>
-            <p class="quote-block__author">&mdash; Ananya S., Grade 12 Science Student</p>
+        <div class="quotes-grid">
+          <blockquote class="quote-card quote-card--dark" data-reveal>
+            <div>
+              <div class="quote-card__top">
+                <svg class="quote-mark-svg" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M10.8 18H16v11H5V19.6C5 11.8 9.2 7.2 15.6 5.8l1.6 3.7C13.1 10.6 11.1 13.7 10.8 18zm15.2 0h5.2v11h-11V19.6c0-7.8 4.2-12.4 10.6-13.8l1.6 3.7c-4.1 1.1-6.1 4.2-6.4 8.5z">
+                  </path>
+                </svg>
+                <div class="quote-stars" aria-label="5 out of 5">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                  </svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                  </svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                  </svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                  </svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                  </svg>
+                </div>
+              </div>
+              <p class="quote-card__text">
+                &ldquo;Having every formula sheet, past paper, and exam date on one clean page completely removes the
+                chaos during finals week.&rdquo;
+              </p>
+            </div>
+            <footer class="quote-card__author">
+              <div class="quote-avatar" aria-hidden="true">AS</div>
+              <div>
+                <p class="quote-author-name">Ananya S.</p>
+                <p class="quote-author-role">Grade 12 Science Student</p>
+              </div>
+            </footer>
           </blockquote>
-          <blockquote class="quote-block" style="margin:0;">
-            <p class="quote-block__text">
-              &ldquo;It is refreshing to use a school portal that loads instantly on any phone, stays readable, and puts essential notices right at the top.&rdquo;
-            </p>
-            <p class="quote-block__author">&mdash; Rajesh M., Parent &amp; Academic Committee Member</p>
+
+          <blockquote class="quote-card quote-card--light" data-reveal>
+            <div>
+              <div class="quote-card__top">
+                <svg class="quote-mark-svg" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M10.8 18H16v11H5V19.6C5 11.8 9.2 7.2 15.6 5.8l1.6 3.7C13.1 10.6 11.1 13.7 10.8 18zm15.2 0h5.2v11h-11V19.6c0-7.8 4.2-12.4 10.6-13.8l1.6 3.7c-4.1 1.1-6.1 4.2-6.4 8.5z">
+                  </path>
+                </svg>
+              </div>
+              <p class="quote-card__text">
+                &ldquo;It is refreshing to use a school portal that loads instantly on any phone, stays readable, and
+                puts essential notices right at the top.&rdquo;
+              </p>
+            </div>
+            <footer class="quote-card__author">
+              <div class="quote-avatar" aria-hidden="true">RM</div>
+              <div>
+                <p class="quote-author-name">Rajesh M.</p>
+                <p class="quote-author-role">Parent &amp; Academic Committee Member</p>
+              </div>
+            </footer>
           </blockquote>
+        </div>
+
+        <div class="community-pillars" data-reveal>
+          <div class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Built for Students</strong>
+              <p>Fast search, structured chapters, and printable exam packs with zero visual noise.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Clear for Parents</strong>
+              <p>Pinned circulars, review dates, and direct faculty inquiry access on mobile and desktop.</p>
+            </div>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Ready for Educators</strong>
+              <p>Update events, notices, and PDFs cleanly through structured data and lightweight APIs.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Newsletter CTA -->
-    <section class="section section--compact">
+    <!-- 9. Newsletter Subscription Section -->
+    <section class="home-newsletter" aria-labelledby="newsletter-heading">
       <div class="container">
-        <div class="cta-box">
-          <div>
-            <p class="eyebrow" style="margin-bottom:8px;">Weekly Briefing</p>
-            <h2 class="section-title" style="font-size:1.55rem;">Stay ahead of every deadline</h2>
-            <p class="text-muted" style="margin:6px 0 0;font-size:14px;">
-              One concise email every Sunday covering newly added notes, circulars, and exam reminders.
+        <div class="newsletter-banner" data-reveal>
+          <div class="newsletter-copy">
+            <p class="home-eyebrow home-eyebrow--light">Weekly Briefing</p>
+            <h2 class="newsletter-title" id="newsletter-heading">Stay ahead of every deadline</h2>
+            <p class="newsletter-desc">
+              One concise email every Sunday covering newly added revision notes, important circulars, and upcoming exam
+              reminders.
             </p>
+            <div class="newsletter-perks">
+              <span class="newsletter-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Every Sunday morning
+              </span>
+              <span class="newsletter-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Zero spam, concise digest
+              </span>
+              <span class="newsletter-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Unsubscribe anytime
+              </span>
+            </div>
           </div>
-          <div style="width:100%;max-width:420px;">
-            <form class="cta-form" data-newsletter-form>
-              <label class="sr-only" for="newsletter-email">Email address</label>
-              <input
-                class="input"
-                id="newsletter-email"
-                name="email"
-                type="email"
-                placeholder="student@example.edu"
-                required
-              />
-              <button class="btn btn--primary" type="submit">Subscribe</button>
-            </form>
-            <p class="form-status" style="margin:10px 0 0;" data-newsletter-status hidden role="status"></p>
+
+          <div class="newsletter-form-wrap">
+            <div class="newsletter-form-card">
+              <form class="cta-form" data-newsletter-form>
+                <label class="sr-only" for="newsletter-email">Email address</label>
+                <div class="newsletter-input-wrap">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  <input class="input" id="newsletter-email" name="email" type="email" placeholder="student@example.edu"
+                    required />
+                </div>
+                <button class="btn btn--primary" type="submit">Subscribe</button>
+              </form>
+              <p class="form-status" data-newsletter-status hidden role="status"></p>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Crisp Black Footer -->
+  <!-- 10. Complete Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -407,8 +1027,12 @@
             <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
           </a>
           <p class="footer-desc">
-            A minimalistic school portal and academic resource foundation built with Node.js, HTML5, and CSS3.
+            A focused academic resource platform helping Classes 10, 11, and 12 students prepare for SSC, CBSE, and ICSE board exams with structured notes, exam schedules, and timely updates.
           </p>
+          <span class="footer-status-pill">
+            <span class="home-pulse-dot" aria-hidden="true"></span>
+            <span>Classes 10&ndash;12 &bull; SSC, CBSE &amp; ICSE</span>
+          </span>
         </div>
 
         <div>
@@ -425,28 +1049,513 @@
           <ul class="footer-links">
             <li><a href="/academics#resources">Resource Library</a></li>
             <li><a href="/academics#schedule">Exam Schedule</a></li>
+            <li><a href="#pathways">Academic Pathways</a></li>
+            <li><a href="#boards">Education Boards</a></li>
+            <li><a href="#classes">Class &amp; Grade Selection</a></li>
+            <li><a href="#boards">Board Selection</a></li>
+            <li><a href="#announcements">Notice Board</a></li>
             <li><a href="/about#faq">FAQs</a></li>
           </ul>
         </div>
 
-        <div>
-          <h3 class="footer-heading">API Endpoints</h3>
-          <ul class="footer-links">
-            <li><a href="/api/health">/api/health</a></li>
-            <li><a href="/api/announcements">/api/announcements</a></li>
-            <li><a href="/api/resources">/api/resources</a></li>
-          </ul>
-        </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span data-current-year>2026</span> school.collegesimplified. Built with Node.js, HTML &amp; CSS.</span>
-        <span>Minimalistic &bull; Accessible &bull; Responsive</span>
+        <span>&copy; <span data-current-year>2026</span> school.collegesimplified. Academic resources for Classes 10&ndash;12.</span>
+        <div class="footer-bottom__right">
+          <span>SSC &bull; CBSE &bull; ICSE</span>
+          <a class="footer-back-top" href="#top" aria-label="Back to top">
+            <span>Back to top</span>
+            <span aria-hidden="true">&uarr;</span>
+          </a>
+        </div>
       </div>
     </div>
   </footer>
 
   <script src="/js/main.js" defer></script>
-</body>
-</html>
+  <script>
+    (function () {
+      "use strict";
 
+      function escapeHtml(value) {
+        return String(value == null ? "" : value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      /* ------------------------------------------------------------------
+         Dedicated Class/Grade & Board Selection (SSC, CBSE, ICSE)
+         Supports both `item.board` (string) and `item.boards` (array)
+         when present on resources returned by /api/resources.
+         ------------------------------------------------------------------ */
+      var EDUCATION_BOARDS = [
+        { key: "ssc", label: "SSC" },
+        { key: "cbse", label: "CBSE" },
+        { key: "icse", label: "ICSE" }
+      ];
+      var gradeSelector = document.querySelector("[data-grade-selector]");
+      var boardSelector = document.querySelector("[data-board-selector]");
+      var boardStatus = document.querySelector("[data-board-status]");
+      var showAllBoardsBtn = document.querySelector("[data-show-all-boards]");
+      var selectionSummary = document.querySelector("[data-selection-summary]");
+      var selectionReset = document.querySelector("[data-selection-reset]");
+      var selectionResults = document.querySelector("[data-selection-results]");
+
+      var allResources = [];
+      var selectedGrade = "all";
+      var selectedBoard = "all";
+
+      function normalizeKey(value) {
+        return String(value == null ? "" : value).trim().toLowerCase();
+      }
+
+      function gradeSortValue(label) {
+        var match = String(label || "").match(/\d+/);
+        return match ? Number(match[0]) : 999;
+      }
+
+      function getResourceBoards(item) {
+        var values = [];
+        if (!item) return values;
+        if (typeof item.board === "string" && item.board.trim()) {
+          values.push(item.board.trim());
+        }
+        if (Array.isArray(item.boards)) {
+          item.boards.forEach(function (b) {
+            if (typeof b === "string" && b.trim()) values.push(b.trim());
+          });
+        }
+        return values;
+      }
+
+      function collectSupportedGrades(items) {
+        var seen = {};
+        var grades = [];
+
+        items.forEach(function (item) {
+          if (!item || typeof item.grade !== "string") return;
+          var label = item.grade.trim();
+          var key = normalizeKey(label);
+          if (!key || seen[key]) return;
+          seen[key] = true;
+          grades.push({ key: key, label: label });
+        });
+
+        grades.sort(function (a, b) {
+          return gradeSortValue(a.label) - gradeSortValue(b.label);
+        });
+
+        return grades;
+      }
+
+      function summarizeSubjects(items) {
+        var seen = {};
+        var list = [];
+        items.forEach(function (item) {
+          if (!item || !item.subject) return;
+          var sub = String(item.subject).trim();
+          if (!sub || seen[sub]) return;
+          seen[sub] = true;
+          list.push(sub);
+        });
+        return list.slice(0, 2).join(" • ") || "All subjects";
+      }
+
+      function matchesGrade(item, gradeKey) {
+        return gradeKey === "all" || normalizeKey(item.grade) === gradeKey;
+      }
+
+      function matchesBoard(item, boardKey) {
+        if (boardKey === "all") return true;
+        return getResourceBoards(item).some(function (b) {
+          return normalizeKey(b) === boardKey;
+        });
+      }
+
+      function formatTwoDigit(n) {
+        return String(n).padStart(2, "0");
+      }
+
+      function renderSelectorState() {
+        var grades = collectSupportedGrades(allResources);
+
+        if (selectedGrade !== "all" && !grades.some(function (g) { return g.key === selectedGrade; })) {
+          selectedGrade = "all";
+        }
+        if (selectedBoard !== "all" && !EDUCATION_BOARDS.some(function (b) { return b.key === selectedBoard; })) {
+          selectedBoard = "all";
+        }
+
+        var filtered = allResources.filter(function (item) {
+          return matchesGrade(item, selectedGrade) && matchesBoard(item, selectedBoard);
+        });
+
+        /* Update Dedicated Class/Grade Cards */
+        if (gradeSelector && grades.length > 0) {
+          var allForBoard = allResources.filter(function (item) {
+            return matchesBoard(item, selectedBoard);
+          });
+          var minG = gradeSortValue(grades[0].label);
+          var maxG = gradeSortValue(grades[grades.length - 1].label);
+          var rangeMeta = minG === maxG ? grades[0].label + " overview" : "Grades " + minG + "–" + maxG + " overview";
+
+          var gradeCardsHtml = [
+            '<button type="button" class="class-card' + (selectedGrade === "all" ? " is-active" : "") + '" data-select-grade="all" aria-pressed="' + (selectedGrade === "all") + '">' +
+            '<span class="class-card__top">' +
+            '<span class="class-card__index">All</span>' +
+            '<span class="class-card__count">' + formatTwoDigit(allForBoard.length) + "</span>" +
+            "</span>" +
+            '<span class="class-card__title">All Classes</span>' +
+            '<span class="class-card__meta">' + escapeHtml(rangeMeta) + "</span>" +
+            "</button>"
+          ];
+
+          grades.forEach(function (g) {
+            var matchingGradeItems = allResources.filter(function (item) {
+              return matchesGrade(item, g.key);
+            });
+            var matchingCount = matchingGradeItems.filter(function (item) {
+              return matchesBoard(item, selectedBoard);
+            }).length;
+            var active = selectedGrade === g.key;
+            var numStr = formatTwoDigit(gradeSortValue(g.label));
+            gradeCardsHtml.push(
+              '<button type="button" class="class-card' + (active ? " is-active" : "") + '" data-select-grade="' + escapeHtml(g.key) + '" aria-pressed="' + active + '">' +
+              '<span class="class-card__top">' +
+              '<span class="class-card__index">' + escapeHtml(numStr) + "</span>" +
+              '<span class="class-card__count">' + formatTwoDigit(matchingCount) + "</span>" +
+              "</span>" +
+              '<span class="class-card__title">' + escapeHtml(g.label) + "</span>" +
+              '<span class="class-card__meta">' + escapeHtml(summarizeSubjects(matchingGradeItems)) + "</span>" +
+              "</button>"
+            );
+          });
+
+          gradeSelector.innerHTML = gradeCardsHtml.join("");
+        }
+
+        /* Update 3 Horizontal Board Cards */
+        if (boardSelector) {
+          EDUCATION_BOARDS.forEach(function (b) {
+            var card = boardSelector.querySelector('[data-select-board="' + b.key + '"]');
+            if (!card) return;
+            var active = selectedBoard === b.key;
+            card.classList.toggle("is-selected", active);
+            card.setAttribute("aria-pressed", String(active));
+
+            var count = allResources.filter(function (item) {
+              return matchesGrade(item, selectedGrade) && matchesBoard(item, b.key);
+            }).length;
+
+            var countEl = card.querySelector('[data-board-count="' + b.key + '"]');
+            if (countEl) {
+              countEl.textContent = formatTwoDigit(count) + " " + (count === 1 ? "resource tagged" : "resources tagged");
+            }
+            var pillEl = card.querySelector('[data-board-pill="' + b.key + '"]');
+            if (pillEl) {
+              pillEl.textContent = active ? "Selected ✓" : "Select";
+            }
+            var actionEl = card.querySelector('[data-board-action="' + b.key + '"]');
+            if (actionEl) {
+              actionEl.innerHTML = active
+                ? 'Selected <span aria-hidden="true">&times;</span>'
+                : "Select " + escapeHtml(b.label) + ' <span aria-hidden="true">&rarr;</span>';
+            }
+          });
+        }
+
+        if (boardStatus) {
+          boardStatus.textContent = selectedBoard === "all"
+            ? "3 boards"
+            : (EDUCATION_BOARDS.find(function (b) { return b.key === selectedBoard; }) || { label: selectedBoard }).label + " active";
+        }
+
+        if (showAllBoardsBtn) {
+          showAllBoardsBtn.hidden = selectedBoard === "all";
+        }
+
+        var activeGradeLabel = selectedGrade === "all"
+          ? "All Classes"
+          : (grades.find(function (g) { return g.key === selectedGrade; }) || { label: selectedGrade }).label;
+        var activeBoardLabel = selectedBoard === "all"
+          ? "All Boards"
+          : (EDUCATION_BOARDS.find(function (b) { return b.key === selectedBoard; }) || { label: selectedBoard }).label;
+
+        if (selectionSummary) {
+          selectionSummary.innerHTML =
+            "Showing <strong>" + filtered.length + "</strong> of <strong>" + allResources.length + "</strong> " +
+            (allResources.length === 1 ? "resource" : "resources") +
+            " &bull; " + escapeHtml(activeGradeLabel) + " &bull; " + escapeHtml(activeBoardLabel);
+        }
+
+        if (selectionReset) {
+          selectionReset.hidden = selectedGrade === "all" && selectedBoard === "all";
+        }
+
+        if (selectionResults) {
+          if (!allResources.length) {
+            selectionResults.innerHTML =
+              '<div class="selector-empty">' +
+              '<p class="selector-empty__title">No resources available yet</p>' +
+              '<p class="selector-empty__desc">Ensure the Node.js server is running so live resources can load from the library.</p>' +
+              "</div>";
+            return;
+          }
+
+          if (!filtered.length) {
+            var emptyHeading = selectedBoard !== "all"
+              ? "No resources tagged for " + escapeHtml(activeBoardLabel) + (selectedGrade !== "all" ? " (" + escapeHtml(activeGradeLabel) + ")" : "") + " yet"
+              : "No matching resources for this combination";
+            var emptyDesc = selectedBoard !== "all"
+              ? "No items in the current library carry a " + escapeHtml(activeBoardLabel) + " board tag yet. Switch back to All Boards or reset your selection to view all available materials."
+              : "Try choosing a different class or board, or reset your selection to view the full library.";
+
+            selectionResults.innerHTML =
+              '<div class="selector-empty">' +
+              '<p class="selector-empty__title">' + emptyHeading + "</p>" +
+              '<p class="selector-empty__desc">' + emptyDesc + "</p>" +
+              '<div class="selector-empty__actions">' +
+              (selectedBoard !== "all"
+                ? '<button type="button" class="btn btn--primary btn--sm" data-empty-all-boards>Show All Boards</button>'
+                : "") +
+              '<button type="button" class="btn btn--outline btn--sm" data-empty-reset>Reset selection</button>' +
+              "</div>" +
+              "</div>";
+            return;
+          }
+
+          selectionResults.innerHTML = filtered.map(function (item) {
+            var boardBadges = getResourceBoards(item).map(function (b) {
+              return '<span class="badge">' + escapeHtml(b) + "</span>";
+            }).join("");
+            return (
+              '<article class="selector-resource-card">' +
+              '<div class="selector-resource-card__top">' +
+              '<div class="selector-resource-card__badges">' +
+              '<span class="badge badge--red">' + escapeHtml(item.grade) + "</span>" +
+              boardBadges +
+              "</div>" +
+              '<span class="selector-resource-card__date">' + escapeHtml(item.updated || "") + "</span>" +
+              "</div>" +
+              '<h3 class="selector-resource-card__title">' + escapeHtml(item.title) + "</h3>" +
+              '<p class="selector-resource-card__summary">' + escapeHtml(item.summary) + "</p>" +
+              '<div class="selector-resource-card__footer">' +
+              '<span class="selector-resource-card__meta">' + escapeHtml(item.subject) + " &bull; " + escapeHtml(item.format) + "</span>" +
+              '<a class="arrow-link" href="/academics#resources">Open <span aria-hidden="true">&rarr;</span></a>' +
+              "</div>" +
+              "</article>"
+            );
+          }).join("");
+        }
+      }
+
+      if (gradeSelector) {
+        gradeSelector.addEventListener("click", function (event) {
+          var btn = event.target.closest("[data-select-grade]");
+          if (!btn) return;
+          selectedGrade = btn.getAttribute("data-select-grade") || "all";
+          renderSelectorState();
+        });
+      }
+
+      if (boardSelector) {
+        boardSelector.addEventListener("click", function (event) {
+          var btn = event.target.closest("[data-select-board]");
+          if (!btn) return;
+          var clicked = btn.getAttribute("data-select-board") || "all";
+          selectedBoard = selectedBoard === clicked ? "all" : clicked;
+          renderSelectorState();
+        });
+      }
+
+      if (showAllBoardsBtn) {
+        showAllBoardsBtn.addEventListener("click", function () {
+          selectedBoard = "all";
+          renderSelectorState();
+        });
+      }
+
+      if (selectionReset) {
+        selectionReset.addEventListener("click", function () {
+          selectedGrade = "all";
+          selectedBoard = "all";
+          renderSelectorState();
+        });
+      }
+
+      if (selectionResults) {
+        selectionResults.addEventListener("click", function (event) {
+          if (event.target.closest("[data-empty-all-boards]")) {
+            selectedBoard = "all";
+            renderSelectorState();
+            return;
+          }
+          if (!event.target.closest("[data-empty-reset]")) return;
+          selectedGrade = "all";
+          selectedBoard = "all";
+          renderSelectorState();
+        });
+      }
+
+      /* ------------------------------------------------------------------
+         Upcoming Dates — Populated directly from /api/events
+         Shows the empty state only when the API genuinely returns no events.
+         ------------------------------------------------------------------ */
+      var eventsList = document.querySelector("[data-events-list]");
+      var eventsPill = document.querySelector("[data-events-pill]");
+
+      function emptyEventsMarkup() {
+        return (
+          '<li class="events-empty">' +
+          '<div class="events-empty__icon" aria-hidden="true">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' +
+          '<rect x="3" y="4" width="18" height="18" rx="2"></rect>' +
+          '<line x1="16" y1="2" x2="16" y2="6"></line>' +
+          '<line x1="8" y1="2" x2="8" y2="6"></line>' +
+          '<line x1="3" y1="10" x2="21" y2="10"></line>' +
+          "</svg>" +
+          "</div>" +
+          '<p class="events-empty__title">No upcoming events scheduled</p>' +
+          '<p class="events-empty__desc">Events published to <code>/api/events</code> will appear here automatically.</p>' +
+          "</li>"
+        );
+      }
+
+      function renderEvents(items) {
+        if (!eventsList) return;
+        if (!Array.isArray(items) || items.length === 0) {
+          eventsList.innerHTML = emptyEventsMarkup();
+          if (eventsPill) eventsPill.textContent = "Term 2";
+          return;
+        }
+        eventsList.innerHTML = items.map(function (ev) {
+          return (
+            '<li class="schedule-item">' +
+            '<div class="schedule-date">' + escapeHtml(ev.date) + "<small>" + escapeHtml(ev.day) + "</small></div>" +
+            '<div class="schedule-body">' +
+            '<p class="schedule-title">' + escapeHtml(ev.title) + "</p>" +
+            '<span class="schedule-tag">' + escapeHtml(ev.category) + "</span>" +
+            "</div>" +
+            "</li>"
+          );
+        }).join("");
+        if (eventsPill) eventsPill.textContent = "Term 2";
+      }
+
+      if (eventsList) {
+        fetch("/api/events")
+          .then(function (res) { return res.ok ? res.json() : Promise.reject(new Error("Events API error")); })
+          .then(function (data) {
+            renderEvents(Array.isArray(data.items) ? data.items : []);
+          })
+          .catch(function () {
+            renderEvents([]);
+          });
+      }
+
+      /* ------------------------------------------------------------------
+         Sync Live Stats & Hero Preview Counts from Existing APIs
+         ------------------------------------------------------------------ */
+      function setCountText(selector, value, pad) {
+        document.querySelectorAll(selector).forEach(function (el) {
+          var formatted = pad > 0 ? String(value).padStart(pad, "0") : String(value);
+          el.textContent = formatted;
+          if (el.hasAttribute("data-count-to")) {
+            el.setAttribute("data-count-to", String(value));
+          }
+        });
+      }
+
+      fetch("/api/resources")
+        .then(function (res) { return res.ok ? res.json() : Promise.reject(new Error("Resources API error")); })
+        .then(function (data) {
+          var items = Array.isArray(data.items) ? data.items : [];
+          allResources = items;
+          renderSelectorState();
+          if (!items.length) return;
+          var uniqueGrades = {};
+          items.forEach(function (r) { if (r.grade) uniqueGrades[r.grade] = true; });
+          setCountText("[data-stat-resources], [data-hero-resources]", items.length, 2);
+          setCountText("[data-stat-grades]", Object.keys(uniqueGrades).length, 2);
+        })
+        .catch(function () {
+          renderSelectorState();
+        });
+
+      fetch("/api/announcements")
+        .then(function (res) { return res.ok ? res.json() : Promise.reject(new Error("Announcements API error")); })
+        .then(function (data) {
+          var items = Array.isArray(data.items) ? data.items : [];
+          if (!items.length) return;
+          setCountText("[data-stat-announcements]", items.length, 2);
+        })
+        .catch(function () { /* keep static verified fallbacks */ });
+
+      /* Sticky header elevation on scroll */
+      var header = document.querySelector("[data-site-header]");
+      if (header) {
+        var onScroll = function () {
+          header.classList.toggle("is-scrolled", window.scrollY > 12);
+        };
+        onScroll();
+        window.addEventListener("scroll", onScroll, { passive: true });
+      }
+
+      /* Progressive scroll reveal & gentle stat count-up */
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reducedMotion || !("IntersectionObserver" in window)) return;
+
+      document.documentElement.classList.add("js-reveal-ready");
+
+      var revealObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          });
+        },
+        { threshold: 0.12, rootMargin: "0px 0px -24px 0px" }
+      );
+
+      document.querySelectorAll("[data-reveal]").forEach(function (el) {
+        revealObserver.observe(el);
+      });
+
+      var statNums = document.querySelectorAll("[data-count-to]");
+      var countObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            countObserver.unobserve(el);
+            var target = Number(el.getAttribute("data-count-to")) || 0;
+            var pad = Number(el.getAttribute("data-pad")) || 0;
+            var start = performance.now();
+            var duration = 850;
+
+            var tick = function (now) {
+              var p = Math.min((now - start) / duration, 1);
+              var eased = 1 - Math.pow(1 - p, 3);
+              var value = Math.round(eased * target);
+              el.textContent = pad > 0 ? String(value).padStart(pad, "0") : String(value);
+              if (p < 1) requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+          });
+        },
+        { threshold: 0.4 }
+      );
+
+      statNums.forEach(function (el) {
+        countObserver.observe(el);
+      });
+    })();
+  </script>
+</body>
+
+</html>
