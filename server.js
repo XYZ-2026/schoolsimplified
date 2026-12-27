@@ -172,6 +172,25 @@ async function handleApi(req, res, urlObj) {
     return sendJson(res, 200, { items: data.events, total: data.events.length });
   }
 
+  if (req.method === "GET" && pathname === "/api/subjects") {
+    const data = readSiteData();
+    const subjects = Array.isArray(data.subjects) ? data.subjects : [];
+    const slug = (searchParams.get("id") || "").trim().toLowerCase();
+    const query = (searchParams.get("q") || "").trim().toLowerCase();
+
+    const items = subjects.filter((s) => {
+      const matchId = !slug || s.id.toLowerCase() === slug;
+      const matchQuery =
+        !query ||
+        s.name.toLowerCase().includes(query) ||
+        s.intro.toLowerCase().includes(query) ||
+        (Array.isArray(s.topics) && s.topics.some((t) => t.toLowerCase().includes(query)));
+      return matchId && matchQuery;
+    });
+
+    return sendJson(res, 200, { items, total: items.length });
+  }
+
   if (req.method === "GET" && pathname === "/api/resources") {
     const data = readSiteData();
     const grade = (searchParams.get("grade") || "").trim().toLowerCase();
@@ -307,6 +326,6 @@ server.listen(PORT, HOST, () => {
   console.log(`\n  school.collegesimplified server running`);
   console.log(`  Local:   http://${displayHost}:${PORT}`);
   console.log(`  Pages:   /  |  /academics  |  /about`);
-  console.log(`  API:     /api/health  |  /api/announcements  |  /api/resources  |  /api/events\n`);
+  console.log(`  API:     /api/health  |  /api/announcements  |  /api/resources  |  /api/events  |  /api/subjects\n`);
 });
 

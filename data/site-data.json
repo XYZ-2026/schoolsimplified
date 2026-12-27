@@ -113,6 +113,66 @@
       "format": "PDF • 15 pages",
       "updated": "Nov 2026",
       "summary": "Chronological milestones, cause-and-effect matrices, and concise primary source excerpts."
+    },
+    {
+      "id": "res-09",
+      "title": "Electrostatics, Current & Magnetism Problem Set",
+      "subject": "Physics",
+      "grade": "Grade 12",
+      "type": "Past Papers",
+      "format": "PDF • 20 pages",
+      "updated": "Dec 2026",
+      "summary": "Gauss law applications, Kirchhoff circuit walkthroughs, Biot-Savart derivations, and board numericals."
+    },
+    {
+      "id": "res-10",
+      "title": "Chemical Equilibrium & Thermodynamics Sheet",
+      "subject": "Chemistry",
+      "grade": "Grade 11",
+      "type": "Formula Sheet",
+      "format": "PDF • 8 pages",
+      "updated": "Dec 2026",
+      "summary": "Enthalpy, entropy, Gibbs free energy relations, Le Chatelier principle scenarios, and Kp/Kc conversions."
+    },
+    {
+      "id": "res-11",
+      "title": "Human Physiology & Molecular Genetics Pack",
+      "subject": "Biology",
+      "grade": "Grade 12",
+      "type": "Past Papers",
+      "format": "PDF • 24 pages",
+      "updated": "Dec 2026",
+      "summary": "DNA replication diagrams, transcription/translation flowcharts, and high-yield short-answer question bank."
+    },
+    {
+      "id": "res-12",
+      "title": "Literature Unseen Poetry & Rhetoric Guide",
+      "subject": "English",
+      "grade": "Grade 12",
+      "type": "Notes",
+      "format": "PDF • 13 pages",
+      "updated": "Dec 2026",
+      "summary": "Tone analysis checklists, poetic devices glossary, comparative essay blueprints, and graded sample answers."
+    },
+    {
+      "id": "res-13",
+      "title": "SQL, Data Structures & Web Basics Lab Workbook",
+      "subject": "Computer Science",
+      "grade": "Grade 12",
+      "type": "Worksheet",
+      "format": "PDF • 19 pages",
+      "updated": "Dec 2026",
+      "summary": "Stacks, queues, relational queries, JOIN patterns, HTML5 semantics, and practical viva preparation."
+    },
+    {
+      "id": "res-14",
+      "title": "Macroeconomics & Democratic Politics Revision Pack",
+      "subject": "Humanities",
+      "grade": "Grade 12",
+      "type": "Past Papers",
+      "format": "PDF • 21 pages",
+      "updated": "Dec 2026",
+      "summary": "National income accounting formulas, fiscal policy essays, constitutional case studies, and model answers."
     }
   ],
   "events": [
@@ -140,6 +200,270 @@
       "title": "College Pathways & Stream Counseling Day",
       "category": "Guidance"
     }
+  ],
+  "subjects": [
+    {
+      "id": "mathematics",
+      "code": "DEPT 01",
+      "name": "Mathematics",
+      "filterValue": "Mathematics",
+      "grades": "Grades 6–12",
+      "intro": "Build rigorous quantitative reasoning from algebraic foundations and Euclidean geometry through trigonometry, probability, linear algebra, and differential & integral calculus.",
+      "topics": ["Algebra & Polynomials", "Trigonometry", "Coordinate Geometry", "Vectors & 3D Geometry", "Probability & Statistics", "Limits & Derivatives", "Integral Calculus", "Differential Equations"],
+      "chapters": [
+        { "num": "01", "title": "Number Systems, Real Numbers & Polynomials", "grade": "Grades 9–10", "points": ["Fundamental theorem of arithmetic & irrational proofs", "Zeroes of polynomials & remainder theorem", "Quadratic formula, discriminant & nature of roots"] },
+        { "num": "02", "title": "Geometry, Circles & Trigonometric Ratios", "grade": "Grades 9–10", "points": ["Similarity theorems & tangent properties", "Identities, complementary angles & heights/distances", "Surface areas, volumes & coordinate section formula"] },
+        { "num": "03", "title": "Relations, Functions, Matrices & Determinants", "grade": "Grades 11–12", "points": ["Domain, range, inverse & composite functions", "Matrix algebra, transpose & inverse via adjoint", "Solving linear systems with determinants"] },
+        { "num": "04", "title": "Calculus, Probability & Linear Programming", "grade": "Grades 11–12", "points": ["Limits, continuity, chain rule & optimization", "Definite/indefinite integration & area under curves", "Bayes' theorem, random variables & differential equations"] }
+      ],
+      "books": [
+        { "title": "NCERT Mathematics Textbooks (Classes 9–12)", "author": "NCERT", "level": "Core Curriculum", "desc": "Primary syllabus textbooks with worked examples and conceptual exercises.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "OpenStax Calculus Vol. 1–3 & Algebra", "author": "OpenStax (Rice University)", "level": "Free Peer-Reviewed", "desc": "Open-license textbooks covering Prealgebra, Algebra, Precalculus, and Calculus.", "url": "https://openstax.org/subjects/math" },
+        { "title": "Higher Algebra & Problems in Calculus", "author": "Hall & Knight / I.A. Maron", "level": "Enrichment", "desc": "Classic problem collections for olympiad and engineering entrance rigor.", "url": "" }
+      ],
+      "videos": [
+        { "title": "3Blue1Brown — Essence of Calculus & Linear Algebra", "meta": "Visual Intuition Series", "desc": "Crystal-clear geometric animations that make derivatives, integrals, and matrices intuitive.", "url": "https://www.3blue1brown.com/" },
+        { "title": "Khan Academy Mathematics", "meta": "Self-Paced Video Lessons", "desc": "Structured mastery paths from Algebra 1 through AP Calculus BC and Statistics.", "url": "https://www.khanacademy.org/" },
+        { "title": "MIT OpenCourseWare — Single Variable Calculus", "meta": "University Lectures", "desc": "Full recorded lecture sequences, recitations, and problem sets from MIT.", "url": "https://ocw.mit.edu/" }
+      ],
+      "notes": [
+        { "title": "Paul's Online Math Notes", "meta": "Algebra, Calculus I–III & Diff Eq", "desc": "Detailed written tutorials, cheat sheets, and step-by-step practice solutions.", "url": "https://tutorial.math.lamar.edu/" },
+        { "title": "Quadratic Equations & Polynomials Handbook", "meta": "Portal PDF • 18 pages", "desc": "Internal revision guide with derivations and 30 graded problems.", "url": "#resources", "filterSubject": "Mathematics" }
+      ],
+      "practice": [
+        { "title": "CBSE Sample Question Papers & Marking Schemes", "meta": "Official Past & Model Papers", "desc": "Timed board-format papers with official step-wise marking rubrics.", "url": "https://cbseacademic.nic.in/sqp.html" },
+        { "title": "Calculus & Differential Equations Past Paper Pack", "meta": "Portal PDF • 28 pages", "desc": "Five curated mock papers with solution guides and time-management tips.", "url": "#resources", "filterSubject": "Mathematics" },
+        { "title": "Desmos Graphing Calculator", "meta": "Interactive Lab", "desc": "Plot functions, derivatives, sliders, and polar curves live in the browser.", "url": "https://www.desmos.com/" }
+      ],
+      "docs": [
+        { "title": "NCERT Official Textbook Portal", "meta": "Official PDF Repository", "desc": "Free downloadable PDFs for every class and chapter.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "GeoGebra Dynamic Math Tools", "meta": "Geometry & 3D Graphing", "desc": "Interactive constructions, CAS algebra, and probability calculators.", "url": "https://www.geogebra.org/" },
+        { "title": "CBSE Academic Portal", "meta": "Syllabus & Circulars", "desc": "Current curriculum blueprints, competency questions, and exam updates.", "url": "https://cbseacademic.nic.in/" }
+      ]
+    },
+    {
+      "id": "physics",
+      "code": "DEPT 02",
+      "name": "Physics",
+      "filterValue": "Physics",
+      "grades": "Grades 9–12",
+      "intro": "Explore the mathematical laws governing motion, energy, waves, electromagnetism, optics, and quantum phenomena through conceptual clarity, simulations, and structured lab reporting.",
+      "topics": ["Kinematics & Vectors", "Laws of Motion", "Work, Energy & Power", "Rotational Mechanics", "Thermodynamics", "Waves & Optics", "Electrostatics & Circuits", "Magnetism & Modern Physics"],
+      "chapters": [
+        { "num": "01", "title": "Mechanics, Kinematics & Laws of Motion", "grade": "Grades 9 & 11", "points": ["Vectors, projectile motion & relative velocity", "Newton's three laws & free-body diagrams", "Friction, circular motion & conservation of momentum"] },
+        { "num": "02", "title": "Energy, Gravitation & Rigid Body Dynamics", "grade": "Grade 11", "points": ["Work-energy theorem & potential energy curves", "Center of mass, torque & moment of inertia", "Kepler's laws, escape velocity & simple harmonic motion"] },
+        { "num": "03", "title": "Thermal Physics, Waves & Optics", "grade": "Grades 10–12", "points": ["Laws of thermodynamics & kinetic theory of gases", "Standing waves, Doppler effect & sound intensity", "Ray optics, lenses, interference & diffraction"] },
+        { "num": "04", "title": "Electromagnetism & Modern Physics", "grade": "Grades 10 & 12", "points": ["Coulomb's law, Gauss's law & electric potential", "Kirchhoff's rules, magnetic flux & Faraday induction", "Photoelectric effect, atomic spectra & nuclear physics"] }
+      ],
+      "books": [
+        { "title": "Concepts of Physics (Vol. 1 & 2)", "author": "H. C. Verma", "level": "Standard Reference", "desc": "Classic problem-solving text balancing deep intuition with rigorous numericals.", "url": "" },
+        { "title": "NCERT Physics Textbooks (Classes 11–12)", "author": "NCERT", "level": "Core Curriculum", "desc": "Essential theory, derivations, and conceptual questions aligned to exams.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "OpenStax College & University Physics", "author": "OpenStax", "level": "Free Peer-Reviewed", "desc": "Comprehensive algebra- and calculus-based physics textbooks online.", "url": "https://openstax.org/subjects/science" }
+      ],
+      "videos": [
+        { "title": "MIT OpenCourseWare — Classical & E&M Lectures", "meta": "University Lectures", "desc": "Renowned demonstrations and rigorous derivations covering core physics.", "url": "https://ocw.mit.edu/" },
+        { "title": "CrashCourse Physics", "meta": "Concept Overviews", "desc": "Fast-paced, visual introductions ideal for pre-reading and quick revision.", "url": "https://thecrashcourse.com/" },
+        { "title": "NPTEL / SWAYAM Physics Courses", "meta": "IIT & IISc Lectures", "desc": "Free national academic video lectures aligned with Indian curricula.", "url": "https://swayam.gov.in/" }
+      ],
+      "notes": [
+        { "title": "HyperPhysics Concept Maps", "meta": "Georgia State University", "desc": "Interlinked visual reference maps covering mechanics, E&M, optics, and quantum.", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html" },
+        { "title": "The Feynman Lectures on Physics", "meta": "Caltech Online Edition", "desc": "Timeless conceptual essays on mechanics, radiation, electromagnetism, and quantum.", "url": "https://feynmanlectures.caltech.edu/" }
+      ],
+      "practice": [
+        { "title": "PhET Interactive Physics Simulations", "meta": "Virtual Experiments", "desc": "Manipulate circuits, pendulums, optics benches, and projectile trajectories.", "url": "https://phet.colorado.edu/" },
+        { "title": "CBSE Physics Sample Question Papers", "meta": "Official Model Papers", "desc": "Board-style theory and assertion-reasoning questions with marking schemes.", "url": "https://cbseacademic.nic.in/sqp.html" },
+        { "title": "Electrostatics & Magnetism Problem Set", "meta": "Portal PDF • 20 pages", "desc": "Internal numerical pack covering Gauss's law, Kirchhoff circuits, and induction.", "url": "#resources", "filterSubject": "Physics" }
+      ],
+      "docs": [
+        { "title": "PhET Simulation Repository", "meta": "University of Colorado", "desc": "Free HTML5 simulations for physics lab demonstrations and conceptual tests.", "url": "https://phet.colorado.edu/" },
+        { "title": "HyperPhysics Reference", "meta": "Formula & Concept Index", "desc": "Rapid lookup calculators and concise derivation summaries.", "url": "http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html" }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "code": "DEPT 03",
+      "name": "Chemistry",
+      "filterValue": "Chemistry",
+      "grades": "Grades 9–12",
+      "intro": "Connect atomic structure and chemical bonding to macroscopic reactivity, equilibrium, thermodynamics, and organic synthesis pathways supported by interactive molecular references.",
+      "topics": ["Atomic Structure", "Chemical Bonding & VSEPR", "Periodic Trends", "Stoichiometry", "Thermodynamics & Equilibrium", "Electrochemistry", "Coordination Compounds", "Organic Reaction Mechanisms"],
+      "chapters": [
+        { "num": "01", "title": "Foundations, Mole Concept & Atomic Structure", "grade": "Grades 9 & 11", "points": ["Quantum numbers, orbitals & electron configurations", "Stoichiometry, limiting reagents & concentration terms", "Periodic properties: ionization, radius & electronegativity"] },
+        { "num": "02", "title": "Chemical Bonding, States & Thermodynamics", "grade": "Grades 10–11", "points": ["Hybridization, VSEPR geometry & molecular orbital theory", "Enthalpy, Hess's law, entropy & Gibbs free energy", "Redox balancing & acid-base concepts"] },
+        { "num": "03", "title": "Equilibrium, Kinetics & Electrochemistry", "grade": "Grades 11–12", "points": ["Kp/Kc, Le Chatelier's principle, pH & buffer solutions", "Rate laws, Arrhenius equation & reaction order", "Nernst equation, galvanic cells & Faraday's laws"] },
+        { "num": "04", "title": "Organic Chemistry & Biomolecules", "grade": "Grade 12", "points": ["IUPAC nomenclature, isomerism & inductive/resonance effects", "SN1/SN2, E1/E2, aldehydes, ketones, amines & conversions", "Carbohydrates, proteins, enzymes & nucleic acids"] }
+      ],
+      "books": [
+        { "title": "NCERT Chemistry Textbooks (Parts I & II)", "author": "NCERT", "level": "Core Curriculum", "desc": "The gold-standard foundation for inorganic trends, named reactions, and definitions.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "OpenStax Chemistry 2e", "author": "OpenStax", "level": "Free Peer-Reviewed", "desc": "Clear diagrams, worked stoichiometry examples, and chapter review exercises.", "url": "https://openstax.org/subjects/science" },
+        { "title": "Organic Chemistry (Wade / Morrison & Boyd)", "author": "Standard Reference", "level": "Enrichment", "desc": "Mechanistic understanding of stereochemistry, carbonyls, and aromaticity.", "url": "" }
+      ],
+      "videos": [
+        { "title": "CrashCourse Chemistry", "meta": "Visual Series", "desc": "Engaging conceptual lessons connecting equations to real-world lab reactions.", "url": "https://thecrashcourse.com/" },
+        { "title": "Khan Academy Chemistry", "meta": "Self-Paced Lessons", "desc": "Step-by-step practice on stoichiometry, bonding, equilibrium, and organic naming.", "url": "https://www.khanacademy.org/" },
+        { "title": "NPTEL Chemistry Modules", "meta": "IIT Lecture Series", "desc": "In-depth university-bridging lectures on physical, inorganic, and organic topics.", "url": "https://nptel.ac.in/" }
+      ],
+      "notes": [
+        { "title": "Chemistry LibreTexts", "meta": "Open Academic Library", "desc": "Comprehensive peer-reviewed modules for Physical, Organic, and Analytical Chemistry.", "url": "https://chem.libretexts.org/" },
+        { "title": "Organic Reaction Mechanisms Map", "meta": "Portal PDF • 14 pages", "desc": "Visual conversion charts covering substitution, elimination, and named reactions.", "url": "#resources", "filterSubject": "Chemistry" }
+      ],
+      "practice": [
+        { "title": "Chemical Equilibrium & Thermodynamics Sheet", "meta": "Portal PDF • 8 pages", "desc": "Formula reference and Le Chatelier scenario drills for Grades 11–12.", "url": "#resources", "filterSubject": "Chemistry" },
+        { "title": "CBSE Chemistry Sample Papers", "meta": "Official Model Papers", "desc": "Case-based, numerical, and organic conversion past-style questions.", "url": "https://cbseacademic.nic.in/sqp.html" },
+        { "title": "PhET Chemistry Simulations", "meta": "Interactive Lab", "desc": "Balance equations, test pH scales, build molecules, and visualize gas laws.", "url": "https://phet.colorado.edu/" }
+      ],
+      "docs": [
+        { "title": "Ptable — Interactive Periodic Table", "meta": "Live Element Data", "desc": "Explore trends, isotopes, electron orbitals, and oxidation states interactively.", "url": "https://ptable.com/" },
+        { "title": "PubChem Compound Database", "meta": "NCBI Official Database", "desc": "Search 3D structures, properties, safety sheets, and chemical formulas.", "url": "https://pubchem.ncbi.nlm.nih.gov/" },
+        { "title": "IUPAC Official Nomenclature Standards", "meta": "Global Standards Body", "desc": "Authoritative definitions, atomic weights, and naming conventions.", "url": "https://iupac.org/" }
+      ]
+    },
+    {
+      "id": "biology",
+      "code": "DEPT 04",
+      "name": "Biology",
+      "filterValue": "Biology",
+      "grades": "Grades 9–12",
+      "intro": "Investigate life across scales—from cellular organelles and molecular genetics to human organ systems, biodiversity, ecology, and modern biotechnology.",
+      "topics": ["Cell Biology & Division", "Biomolecules", "Plant Physiology", "Human Physiology", "Mendelian Genetics", "Molecular Basis of Inheritance", "Biotechnology", "Ecology & Conservation"],
+      "chapters": [
+        { "num": "01", "title": "Cell Structure, Biomolecules & Division", "grade": "Grades 9 & 11", "points": ["Prokaryotic vs eukaryotic cells & organelle functions", "Carbohydrates, proteins, lipids, enzymes & ATP", "Cell cycle, mitosis, meiosis & significance"] },
+        { "num": "02", "title": "Plant & Human Physiology", "grade": "Grades 10–11", "points": ["Photosynthesis, respiration & transport in plants", "Circulation, respiration, excretion & neural coordination", "Endocrine regulation & chemical signaling"] },
+        { "num": "03", "title": "Genetics, Inheritance & Evolution", "grade": "Grades 10 & 12", "points": ["Mendel's laws, linkage & pedigree analysis", "DNA structure, replication, transcription & translation", "Natural selection, speciation & Hardy-Weinberg principle"] },
+        { "num": "04", "title": "Biotechnology & Ecology", "grade": "Grade 12", "points": ["Restriction enzymes, PCR, plasmids & recombinant DNA", "Population interactions, energy pyramids & biogeochemical cycles", "Biodiversity hotspots & conservation strategies"] }
+      ],
+      "books": [
+        { "title": "NCERT Biology Textbooks (Classes 11–12)", "author": "NCERT", "level": "Core Curriculum", "desc": "Line-by-line conceptual foundation essential for board and medical entrance prep.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "OpenStax Biology 2e", "author": "OpenStax", "level": "Free Peer-Reviewed", "desc": "High-resolution labeled illustrations covering genetics, physiology, and ecology.", "url": "https://openstax.org/subjects/science" },
+        { "title": "Campbell Biology (Reference)", "author": "Urry, Cain, Wasserman et al.", "level": "Enrichment", "desc": "Gold-standard visual textbook for Olympiad and advanced biology learners.", "url": "" }
+      ],
+      "videos": [
+        { "title": "Amoeba Sisters Biology", "meta": "Illustrated Tutorials", "desc": "Memorable animated explainers for mitosis, DNA, enzymes, and ecology.", "url": "https://www.amoebasisters.com/" },
+        { "title": "CrashCourse Biology", "meta": "High-Energy Overviews", "desc": "Concise visual walkthroughs linking cellular biology to evolution and anatomy.", "url": "https://thecrashcourse.com/" },
+        { "title": "Khan Academy Biology", "meta": "Structured Courses", "desc": "Video lessons paired with quick concept checks from High School to AP Biology.", "url": "https://www.khanacademy.org/" }
+      ],
+      "notes": [
+        { "title": "Biology LibreTexts", "meta": "Open Reference Library", "desc": "Peer-reviewed reference chapters across genetics, microbiology, and ecology.", "url": "https://bio.libretexts.org/" },
+        { "title": "Cell Structure & Genetics Revision Deck", "meta": "Portal PDF • 12 pages", "desc": "Comparison tables, labeled organelle diagrams, and key definitions.", "url": "#resources", "filterSubject": "Biology" }
+      ],
+      "practice": [
+        { "title": "Human Physiology & Molecular Genetics Pack", "meta": "Portal PDF • 24 pages", "desc": "Replication flowcharts and high-yield exam question banks with answer keys.", "url": "#resources", "filterSubject": "Biology" },
+        { "title": "CBSE Biology Sample Papers", "meta": "Official Model Papers", "desc": "Diagram-labeling questions, assertion-reasoning items, and marking schemes.", "url": "https://cbseacademic.nic.in/sqp.html" }
+      ],
+      "docs": [
+        { "title": "NCERT Official Textbooks", "meta": "Free PDFs", "desc": "Official syllabus chapters, lab manuals, and exemplar problems.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "Amoeba Sisters Handouts", "meta": "Visual Study Sheets", "desc": "Printable companion comics and worksheets reinforcing video topics.", "url": "https://www.amoebasisters.com/" }
+      ]
+    },
+    {
+      "id": "english",
+      "code": "DEPT 05",
+      "name": "English & Communication",
+      "filterValue": "English",
+      "grades": "Grades 6–12",
+      "intro": "Develop sharp reading comprehension, persuasive analytical writing, literary appreciation, accurate grammar, and confident verbal communication for academic and university success.",
+      "topics": ["Reading Comprehension", "Analytical Essays", "Unseen Poetry", "Literary Devices", "Grammar & Syntax", "Formal Letters & Reports", "Rhetoric & Persuasion", "Presentation Skills"],
+      "chapters": [
+        { "num": "01", "title": "Close Reading & Comprehension Strategy", "grade": "Grades 9–12", "points": ["Identifying main thesis, tone, bias & implied meaning", "Annotation frameworks for unseen prose passages", "Vocabulary-in-context & concise summary writing"] },
+        { "num": "02", "title": "Essay Structure, Rhetoric & Argumentation", "grade": "Grades 9–12", "points": ["Crafting arguable thesis statements & topic sentences", "Integrating textual quotes & analyzing evidence", "Ethos, pathos, logos & counter-argument framing"] },
+        { "num": "03", "title": "Poetry Analysis & Literary Classics", "grade": "Grades 10–12", "points": ["Meter, imagery, metaphor, irony & dramatic monologue", "Comparative theme analysis across prose and drama", "Historical and cultural context in literature"] },
+        { "num": "04", "title": "Grammar Mastery & Professional Writing", "grade": "Grades 6–12", "points": ["Active/passive voice, clauses, tenses & modifiers", "Formal letters, reports, notices & editorial drafts", "Citation basics (MLA/APA) and editing checklists"] }
+      ],
+      "books": [
+        { "title": "Wren & Martin High School Grammar", "author": "P. C. Wren & H. Martin", "level": "Grammar Classic", "desc": "Comprehensive exercises covering sentence structure, idioms, and usage.", "url": "" },
+        { "title": "The Elements of Style", "author": "Strunk & White", "level": "Writing Craft", "desc": "Timeless principles for crisp, clear, and persuasive academic prose.", "url": "" },
+        { "title": "Project Gutenberg Classics", "author": "Public Domain Library", "level": "Free eBooks", "desc": "Over 70,000 classic novels, plays, and essays readable online for free.", "url": "https://www.gutenberg.org/" }
+      ],
+      "videos": [
+        { "title": "CrashCourse Literature", "meta": "Literary Analysis Series", "desc": "Thoughtful breakdowns of classic novels, plays, themes, and symbolism.", "url": "https://thecrashcourse.com/" },
+        { "title": "British Council LearnEnglish", "meta": "Skills & Listening", "desc": "Structured modules for grammar, reading, writing, and spoken fluency.", "url": "https://learnenglish.britishcouncil.org/" }
+      ],
+      "notes": [
+        { "title": "Purdue Online Writing Lab (OWL)", "meta": "Academic Writing Standard", "desc": "Trusted guides for essay structure, grammar, research writing, and MLA/APA citations.", "url": "https://owl.purdue.edu/" },
+        { "title": "Literature Unseen Poetry & Rhetoric Guide", "meta": "Portal PDF • 13 pages", "desc": "Tone checklists, poetic devices glossary, and annotated model responses.", "url": "#resources", "filterSubject": "English" }
+      ],
+      "practice": [
+        { "title": "Analytical Essay & Comprehension Framework", "meta": "Portal PDF • 9 pages", "desc": "Thesis templates, evidence guides, and graded student writing models.", "url": "#resources", "filterSubject": "English" },
+        { "title": "CBSE English Sample Papers", "meta": "Official Model Papers", "desc": "Unseen passages, writing tasks, and extract-based literature practice.", "url": "https://cbseacademic.nic.in/sqp.html" }
+      ],
+      "docs": [
+        { "title": "Purdue OWL Citation & Style Hub", "meta": "Reference Guide", "desc": "Authoritative reference for grammar mechanics and academic formatting.", "url": "https://owl.purdue.edu/" },
+        { "title": "Poetry Foundation Archive", "meta": "Annotated Poems & Essays", "desc": "Searchable library of classic and contemporary poetry with literary guides.", "url": "https://www.poetryfoundation.org/" }
+      ]
+    },
+    {
+      "id": "computer-science",
+      "code": "DEPT 06",
+      "name": "Computer Science",
+      "filterValue": "Computer Science",
+      "grades": "Grades 6–12",
+      "intro": "Master logical problem solving, Python programming, core data structures, relational SQL databases, computer networks, and clean web development fundamentals.",
+      "topics": ["Python Fundamentals", "Functions & Recursion", "File Handling", "Stacks & Queues", "Sorting & Searching", "SQL & Databases", "Computer Networks", "HTML5, CSS3 & JS Basics"],
+      "chapters": [
+        { "num": "01", "title": "Python Programming & Computational Thinking", "grade": "Grades 9–11", "points": ["Variables, control flow, loops & exception handling", "Lists, tuples, dictionaries, strings & list comprehensions", "Modular functions, scope & introductory recursion"] },
+        { "num": "02", "title": "Data Structures & Algorithms", "grade": "Grades 11–12", "points": ["Time/space complexity intuition (Big-O notation)", "Stacks, queues, linear & binary search algorithms", "Bubble, insertion, merge sort & dry-run trace tables"] },
+        { "num": "03", "title": "Database Management & SQL", "grade": "Grade 12", "points": ["Relational schema design, primary & foreign keys", "SELECT, WHERE, GROUP BY, HAVING & JOIN queries", "Connecting Python applications to relational databases"] },
+        { "num": "04", "title": "Networks, Cybersecurity & Web Basics", "grade": "Grades 10–12", "points": ["OSI/TCP-IP basics, DNS, HTTP/HTTPS & topologies", "Encryption fundamentals, privacy & safe digital hygiene", "Semantic HTML5, responsive CSS3 & DOM JavaScript"] }
+      ],
+      "books": [
+        { "title": "Automate the Boring Stuff with Python", "author": "Al Sweigart", "level": "Practical Beginner", "desc": "Hands-on introduction to scripting, files, regex, and real-world automation.", "url": "" },
+        { "title": "NCERT Computer Science (Classes 11–12)", "author": "NCERT", "level": "Core Curriculum", "desc": "Aligned guide covering Python, SQL, file handling, and networking theory.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "Think Python / Grokking Algorithms", "author": "Allen Downey / Aditya Bhargava", "level": "Concept Mastery", "desc": "Friendly visual introductions to computer science thinking and core algorithms.", "url": "" }
+      ],
+      "videos": [
+        { "title": "Harvard CS50x — Intro to Computer Science", "meta": "Flagship Free Course", "desc": "World-class lectures on algorithms, C, Python, SQL, HTML/CSS, and JavaScript.", "url": "https://cs50.harvard.edu/x/" },
+        { "title": "CrashCourse Computer Science", "meta": "Foundations Series", "desc": "From binary logic gates and CPUs to operating systems and the modern web.", "url": "https://thecrashcourse.com/" },
+        { "title": "Khan Academy Computing", "meta": "Interactive Basics", "desc": "Visual primers on internet architecture, cryptography, SQL, and JS drawing.", "url": "https://www.khanacademy.org/" }
+      ],
+      "notes": [
+        { "title": "Python & Algorithmic Thinking Primer", "meta": "Portal PDF • 22 pages", "desc": "Internal handbook covering loops, recursion, sorting, and tracing exercises.", "url": "#resources", "filterSubject": "Computer Science" },
+        { "title": "MDN Web Docs — Learning Area", "meta": "Official Web Tutorials", "desc": "Clear, modern guides for semantic HTML5, responsive CSS3, and JavaScript.", "url": "https://developer.mozilla.org/" }
+      ],
+      "practice": [
+        { "title": "SQL, Data Structures & Web Lab Workbook", "meta": "Portal PDF • 19 pages", "desc": "Stacks, queues, JOIN queries, and practical viva preparation sheets.", "url": "#resources", "filterSubject": "Computer Science" },
+        { "title": "CBSE Computer Science Sample Papers", "meta": "Official Model Papers", "desc": "Output prediction, Python file handling, SQL query writing, and networking.", "url": "https://cbseacademic.nic.in/sqp.html" }
+      ],
+      "docs": [
+        { "title": "Official Python Documentation", "meta": "docs.python.org", "desc": "Standard library reference, beginner tutorial, and language specifications.", "url": "https://docs.python.org/" },
+        { "title": "MDN Web Docs", "meta": "developer.mozilla.org", "desc": "Definitive industry reference for HTML, CSS, JavaScript, and web APIs.", "url": "https://developer.mozilla.org/" },
+        { "title": "Harvard CS50 Portal", "meta": "All CS50 Tracks", "desc": "Explore CS50P (Python), CS50W (Web), and CS50 SQL open syllabi.", "url": "https://cs50.harvard.edu/" }
+      ]
+    },
+    {
+      "id": "humanities",
+      "code": "DEPT 07",
+      "name": "Humanities & Social Sciences",
+      "filterValue": "Humanities",
+      "grades": "Grades 6–12",
+      "intro": "Examine human societies through History, Geography, Civics/Political Science, and Economics—grounded in primary sources, timelines, data interpretation, and critical context.",
+      "topics": ["Modern World History", "Indian National Movement", "Physical & Human Geography", "Constitutional Civics", "International Relations", "Microeconomics", "Macroeconomics", "Primary Source Analysis"],
+      "chapters": [
+        { "num": "01", "title": "Modern World & Contemporary History", "grade": "Grades 9–12", "points": ["Industrial Revolution, Enlightenment & nationalism", "World Wars, decolonization & Cold War geopolitics", "Analyzing primary documents, speeches & archival maps"] },
+        { "num": "02", "title": "Physical & Human Geography", "grade": "Grades 9–12", "points": ["Climate zones, plate tectonics, rivers & biomes", "Demographics, urbanization & resource sustainability", "Map interpretation, GIS awareness & spatial patterns"] },
+        { "num": "03", "title": "Political Science & Democratic Governance", "grade": "Grades 9–12", "points": ["Constitutional principles, rights & federalism", "Legislature, executive, judiciary & checks and balances", "Global institutions, diplomacy & civic participation"] },
+        { "num": "04", "title": "Micro & Macro Economics", "grade": "Grades 11–12", "points": ["Supply, demand, elasticity & market structures", "GDP, national income accounting & inflation indicators", "Monetary/fiscal policy, budgets & trade balance"] }
+      ],
+      "books": [
+        { "title": "NCERT Humanities Textbooks (Classes 9–12)", "author": "NCERT", "level": "Core Curriculum", "desc": "Authoritative texts spanning History, Geography, Polity, and Economics.", "url": "https://ncert.nic.in/textbook.php" },
+        { "title": "OpenStax Humanities & World History", "author": "OpenStax", "level": "Free Peer-Reviewed", "desc": "Open-access World History, Economics, and Government textbooks.", "url": "https://openstax.org/subjects/humanities" }
+      ],
+      "videos": [
+        { "title": "CrashCourse World History & Economics", "meta": "Visual Narrative Series", "desc": "Engaging thematic storytelling linking historical causes to modern economics.", "url": "https://thecrashcourse.com/" },
+        { "title": "Khan Academy Humanities & Econ", "meta": "Self-Paced Lessons", "desc": "Structured modules covering macroeconomics, microeconomics, and world history.", "url": "https://www.khanacademy.org/" },
+        { "title": "SWAYAM / NPTEL Social Sciences", "meta": "Academic Lectures", "desc": "Free university-level courses in economics, history, and public policy.", "url": "https://swayam.gov.in/" }
+      ],
+      "notes": [
+        { "title": "Modern World History Timeline Compendium", "meta": "Portal PDF • 15 pages", "desc": "Chronological milestones, cause-effect matrices, and primary source excerpts.", "url": "#resources", "filterSubject": "Humanities" },
+        { "title": "World History Encyclopedia", "meta": "Peer-Reviewed Articles", "desc": "Richly illustrated timelines, maps, and primary-source context.", "url": "https://www.worldhistory.org/" }
+      ],
+      "practice": [
+        { "title": "Macroeconomics & Democratic Politics Pack", "meta": "Portal PDF • 21 pages", "desc": "National income numericals, fiscal essays, and case-study model answers.", "url": "#resources", "filterSubject": "Humanities" },
+        { "title": "CBSE Humanities Sample Papers", "meta": "Official Model Papers", "desc": "Source-based, map-work, and structured long-answer question papers.", "url": "https://cbseacademic.nic.in/sqp.html" }
+      ],
+      "docs": [
+        { "title": "National Geographic Education", "meta": "Maps & Geography Hub", "desc": "Interactive atlases, climate resources, and human geography encyclopedias.", "url": "https://education.nationalgeographic.org/" },
+        { "title": "World History Encyclopedia", "meta": "Verified Historical Reference", "desc": "Comprehensive academic archive of civilizations, treaties, and timelines.", "url": "https://www.worldhistory.org/" }
+      ]
+    }
   ]
 }
-

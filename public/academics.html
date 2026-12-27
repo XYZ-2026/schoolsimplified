@@ -3,30 +3,36 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Academics &amp; Resources — school.collegesimplified</title>
+  <title>Academics &amp; Subject Learning Hubs — school.collegesimplified</title>
   <meta
     name="description"
-    content="Browse grade-wise study guides, formula sheets, curriculum tracks, and the Term 2 assessment timetable."
+    content="Explore dedicated chapter-wise learning hubs for Mathematics, Physics, Chemistry, Biology, English, Computer Science, and Humanities with curated books, lectures, notes, past papers, and official docs."
   />
   <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
+  <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <div class="top-strip">
     <div class="container top-strip__inner">
       <span class="top-strip__label">
         <span class="top-strip__dot" aria-hidden="true"></span>
-        Filter notes by grade, subject, or keyword using the live Resource Library.
+        All 7 subject hubs are updated with chapter-wise guides, verified books &amp; official exam portals.
       </span>
-      <a class="top-strip__link" href="#resources">Jump to library &rarr;</a>
+      <a class="top-strip__link" href="#resources">Live resource library &rarr;</a>
     </div>
   </div>
 
-  <header class="site-header">
+  <header class="site-header" data-site-header>
     <div class="container site-header__inner">
       <a class="brand" href="/" aria-label="school.collegesimplified home">
-        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path>
+          </svg>
+        </span>
         <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
       </a>
 
@@ -49,34 +55,1689 @@
         <ul class="nav-links">
           <li><a class="nav-link" href="/">Home</a></li>
           <li><a class="nav-link" href="/academics" aria-current="page">Academics</a></li>
+          <li><a class="nav-link" href="/academics#subjects">Subjects</a></li>
           <li><a class="nav-link" href="/about">About &amp; Contact</a></li>
         </ul>
-        <a class="btn btn--dark btn--sm" href="/about#contact">Ask Faculty</a>
+        <a class="btn btn--primary btn--sm" href="/about#contact">Ask Faculty</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Page Header -->
+    <!-- Navy Gradient Page Hero -->
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span aria-hidden="true">/</span>
-          <span>Academics &amp; Resources</span>
+          <span>Academics &amp; Subject Hubs</span>
         </nav>
-        <p class="eyebrow">Curriculum &amp; Library</p>
+        <p class="eyebrow">Curriculum &amp; Learning Hubs</p>
         <h1 class="page-title">Academics &amp; Study Resources</h1>
         <p class="lead">
-          Structured learning pathways, searchable study material served from our Node.js backend, and a clear Term 2 assessment timetable.
+          Dedicated chapter-wise learning hubs for every subject on the portal&mdash;complete with core topics, recommended books, video lectures, notes, practice papers, and official references&mdash;plus our searchable Node.js Resource Library and Term 2 timetable.
         </p>
+        <div class="page-hero__stats">
+          <span class="hero-chip"><strong>07</strong> Subject Hubs</span>
+          <span class="hero-chip"><strong>28</strong> Chapter Modules</span>
+          <span class="hero-chip"><strong>14</strong> Portal Study PDFs</span>
+          <span class="hero-chip"><strong>Verified</strong> Official Academic Portals</span>
+        </div>
       </div>
     </section>
 
-    <!-- Resource Library (Interactive Search & Filter) -->
-    <section class="section section--first" id="resources">
+    <!-- Sticky Subject Quick-Jump Bar -->
+    <nav class="subject-nav-bar" aria-label="Jump to academic section">
+      <div class="container subject-nav-bar__inner">
+        <span class="subject-nav-bar__label">Jump to:</span>
+        <a class="subject-pill-link is-active" href="#subject-mathematics" data-spy-link>Mathematics</a>
+        <a class="subject-pill-link" href="#subject-physics" data-spy-link>Physics</a>
+        <a class="subject-pill-link" href="#subject-chemistry" data-spy-link>Chemistry</a>
+        <a class="subject-pill-link" href="#subject-biology" data-spy-link>Biology</a>
+        <a class="subject-pill-link" href="#subject-english" data-spy-link>English</a>
+        <a class="subject-pill-link" href="#subject-computer-science" data-spy-link>Computer Science</a>
+        <a class="subject-pill-link" href="#subject-humanities" data-spy-link>Humanities</a>
+        <a class="subject-pill-link" href="#resources" data-spy-link>Resource Library</a>
+        <a class="subject-pill-link" href="#schedule" data-spy-link>Exam Schedule</a>
+      </div>
+    </nav>
+
+    <!-- Dedicated Subject Learning Hubs -->
+    <section class="section section--first section--tinted" id="subjects">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal is-visible">
+          <div>
+            <p class="eyebrow">Organized by Subject</p>
+            <h2 class="section-title">Complete Subject Learning Hubs</h2>
+            <p class="section-header__desc">
+              Switch between chapters, recommended books, video lectures, notes, practice papers, and official documentation inside every subject card.
+            </p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn--outline btn--sm" data-expand-all-chapters>Expand visible chapters</button>
+          </div>
+        </div>
+
+        <div class="hub-search-bar reveal is-visible">
+          <span class="hub-search-bar__info">
+            Showing <strong data-subject-hub-count>7 of 7</strong> academic subject hubs
+          </span>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <label class="sr-only" for="hub-search">Filter subjects or topics</label>
+            <input
+              id="hub-search"
+              type="search"
+              class="input search-input"
+              placeholder="Filter subject or topic (e.g. calculus, SQL)..."
+              data-hub-search
+            />
+          </div>
+        </div>
+
+        <div class="subject-hub-list" data-subject-hub-list>
+          <!-- ============================================================
+               SUBJECT 01: MATHEMATICS
+               ============================================================ -->
+          <article class="subject-hub accent-math reveal is-visible" id="subject-mathematics" data-subject-hub data-subject-keywords="mathematics math algebra polynomials geometry trigonometry vectors probability statistics calculus derivatives integrals differential equations matrices">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><path d="M6 6h12v12"></path><circle cx="6" cy="18" r="2"></circle></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 01</span>
+                    <span class="badge badge--blue">Grades 6&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">Mathematics</h3>
+                  <p class="subject-hub__intro">
+                    Build rigorous quantitative reasoning from algebraic foundations and Euclidean geometry through trigonometry, probability, linear algebra, and differential &amp; integral calculus.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">3 Books</span>
+                    <span class="mini-stat">3 Video Series</span>
+                    <span class="mini-stat">3 Official Portals</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="Mathematics">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Algebra &amp; Polynomials</span>
+              <span class="topic-chip">Trigonometry</span>
+              <span class="topic-chip">Coordinate Geometry</span>
+              <span class="topic-chip">Vectors &amp; 3D Geometry</span>
+              <span class="topic-chip">Probability &amp; Statistics</span>
+              <span class="topic-chip">Limits &amp; Derivatives</span>
+              <span class="topic-chip">Integral Calculus</span>
+              <span class="topic-chip">Differential Equations</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="Mathematics learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="math-chapters" id="tab-math-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="math-books" id="tab-math-books">Books <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="math-videos" id="tab-math-videos">Video Lectures <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="math-notes" id="tab-math-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="math-practice" id="tab-math-practice">Practice &amp; Papers <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="math-docs" id="tab-math-docs">Official Docs <span class="subject-tab__count">3</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="math-chapters" aria-labelledby="tab-math-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="math-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Number Systems, Real Numbers &amp; Polynomials</span><span class="chapter-grade">Grades 9&ndash;10</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="math-ch1">
+                      <ul>
+                        <li>Fundamental theorem of arithmetic &amp; irrationality proofs</li>
+                        <li>Zeroes of polynomials, factor &amp; remainder theorems</li>
+                        <li>Quadratic formula, discriminant &amp; nature of roots</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="math-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Geometry, Circles &amp; Trigonometric Ratios</span><span class="chapter-grade">Grades 9&ndash;10</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="math-ch2" hidden>
+                      <ul>
+                        <li>Similarity theorems &amp; circle tangent properties</li>
+                        <li>Trigonometric identities, complementary angles &amp; heights/distances</li>
+                        <li>Surface areas, volumes &amp; coordinate section formula</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="math-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Relations, Functions, Matrices &amp; Determinants</span><span class="chapter-grade">Grades 11&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="math-ch3" hidden>
+                      <ul>
+                        <li>Domain, range, inverse &amp; composite functions</li>
+                        <li>Matrix algebra, transpose &amp; inverse via adjoint</li>
+                        <li>Solving linear systems with determinants</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="math-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Calculus, Probability &amp; Linear Programming</span><span class="chapter-grade">Grades 11&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="math-ch4" hidden>
+                      <ul>
+                        <li>Limits, continuity, chain rule &amp; optimization</li>
+                        <li>Definite/indefinite integration &amp; area under curves</li>
+                        <li>Bayes' theorem, random variables &amp; differential equations</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="math-books" aria-labelledby="tab-math-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Textbook</span><span class="res-item__level">Core Curriculum</span></div>
+                    <h4 class="res-item__title">NCERT Mathematics (Classes 9&ndash;12)</h4>
+                    <p class="res-item__meta">NCERT Official</p>
+                    <p class="res-item__desc">Primary syllabus textbooks with worked derivations and graded conceptual exercises.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">Open NCERT Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open eBook</span><span class="res-item__level">Free Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">OpenStax Algebra, Precalculus &amp; Calculus</h4>
+                    <p class="res-item__meta">Rice University OpenStax</p>
+                    <p class="res-item__desc">Free peer-reviewed textbooks covering Algebra, Trigonometry, Statistics, and Calculus Vol. 1&ndash;3.</p>
+                    <a class="res-item__link" href="https://openstax.org/subjects/math" target="_blank" rel="noopener noreferrer">Browse OpenStax Math &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Reference</span><span class="res-item__level">Enrichment</span></div>
+                    <h4 class="res-item__title">Higher Algebra &amp; Problems in Calculus</h4>
+                    <p class="res-item__meta">Hall &amp; Knight &bull; I.A. Maron</p>
+                    <p class="res-item__desc">Classic problem collections ideal for math olympiads and engineering entrance rigor.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="math-videos" aria-labelledby="tab-math-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">Visual Intuition</span></div>
+                    <h4 class="res-item__title">3Blue1Brown &mdash; Essence of Calculus &amp; Linear Algebra</h4>
+                    <p class="res-item__desc">Geometric animations that make derivatives, integrals, matrices, and probability deeply intuitive.</p>
+                    <a class="res-item__link" href="https://www.3blue1brown.com/" target="_blank" rel="noopener noreferrer">Visit 3Blue1Brown &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Course</span><span class="res-item__level">Self-Paced</span></div>
+                    <h4 class="res-item__title">Khan Academy Mathematics</h4>
+                    <p class="res-item__desc">Mastery-based video lessons and practice quizzes from Algebra through AP Calculus BC.</p>
+                    <a class="res-item__link" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Open Khan Academy &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Lectures</span><span class="res-item__level">University Bridge</span></div>
+                    <h4 class="res-item__title">MIT OpenCourseWare &mdash; Calculus &amp; Linear Algebra</h4>
+                    <p class="res-item__desc">Full recorded MIT lecture sequences, recitations, and problem sets with solutions.</p>
+                    <a class="res-item__link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Explore MIT OCW &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="math-notes" aria-labelledby="tab-math-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Written Notes</span><span class="res-item__level">Algebra &ndash; Calculus III</span></div>
+                    <h4 class="res-item__title">Paul's Online Math Notes</h4>
+                    <p class="res-item__desc">Structured lecture notes, printable formula cheat sheets, and step-by-step worked examples.</p>
+                    <a class="res-item__link" href="https://tutorial.math.lamar.edu/" target="_blank" rel="noopener noreferrer">Read Paul's Notes &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal PDF</span><span class="res-item__level">Grade 10 &bull; 18 pages</span></div>
+                    <h4 class="res-item__title">Quadratic Equations &amp; Polynomials Handbook</h4>
+                    <p class="res-item__desc">Internal revision guide with derivations, discriminant rules, and 30 graded problems.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Mathematics">View in Resource Library &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="math-practice" aria-labelledby="tab-math-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE Sample Question Papers &amp; Marking Schemes</h4>
+                    <p class="res-item__desc">Timed board-format papers paired with official step-wise marking rubrics.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal Pack</span><span class="res-item__level">Grade 12 &bull; 28 pages</span></div>
+                    <h4 class="res-item__title">Calculus &amp; Differential Equations Mock Pack</h4>
+                    <p class="res-item__desc">Five curated board-style papers with marking schemes and time-allocation tips.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Mathematics">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Interactive Tool</span><span class="res-item__level">Graphing Lab</span></div>
+                    <h4 class="res-item__title">Desmos Graphing Calculator</h4>
+                    <p class="res-item__desc">Plot functions, derivatives, sliders, inequalities, and polar curves live.</p>
+                    <a class="res-item__link" href="https://www.desmos.com/" target="_blank" rel="noopener noreferrer">Launch Desmos &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="math-docs" aria-labelledby="tab-math-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Official Docs</span><span class="res-item__level">Textbooks</span></div>
+                    <h4 class="res-item__title">NCERT Official Textbook Repository</h4>
+                    <p class="res-item__desc">Download verified chapter-wise PDFs for Mathematics across grades.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">ncert.nic.in/textbook.php &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Interactive Docs</span><span class="res-item__level">Geometry &amp; 3D</span></div>
+                    <h4 class="res-item__title">GeoGebra Dynamic Mathematics</h4>
+                    <p class="res-item__desc">Free classroom constructions, 3D geometry plots, and CAS algebra tools.</p>
+                    <a class="res-item__link" href="https://www.geogebra.org/" target="_blank" rel="noopener noreferrer">geogebra.org &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Curriculum</span><span class="res-item__level">Blueprints</span></div>
+                    <h4 class="res-item__title">CBSE Academic Portal</h4>
+                    <p class="res-item__desc">Official syllabus updates, competency frameworks, and academic circulars.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/" target="_blank" rel="noopener noreferrer">cbseacademic.nic.in &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               SUBJECT 02: PHYSICS
+               ============================================================ -->
+          <article class="subject-hub accent-physics reveal" id="subject-physics" data-subject-hub data-subject-keywords="physics mechanics kinematics laws of motion work energy rotational thermodynamics waves optics electrostatics circuits magnetism modern physics quantum">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"></circle><ellipse cx="12" cy="12" rx="10" ry="4"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"></ellipse><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"></ellipse></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 02</span>
+                    <span class="badge badge--sky">Grades 9&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">Physics</h3>
+                  <p class="subject-hub__intro">
+                    Explore the mathematical laws governing motion, energy, waves, electromagnetism, optics, and quantum phenomena through conceptual clarity, simulations, and structured lab reporting.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">3 Books</span>
+                    <span class="mini-stat">3 Video Series</span>
+                    <span class="mini-stat">2 Official Portals</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="Physics">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Kinematics &amp; Vectors</span>
+              <span class="topic-chip">Laws of Motion</span>
+              <span class="topic-chip">Work, Energy &amp; Power</span>
+              <span class="topic-chip">Rotational Mechanics</span>
+              <span class="topic-chip">Thermodynamics</span>
+              <span class="topic-chip">Waves &amp; Optics</span>
+              <span class="topic-chip">Electrostatics &amp; Circuits</span>
+              <span class="topic-chip">Magnetism &amp; Modern Physics</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="Physics learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="phys-chapters" id="tab-phys-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="phys-books" id="tab-phys-books">Books <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="phys-videos" id="tab-phys-videos">Video Lectures <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="phys-notes" id="tab-phys-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="phys-practice" id="tab-phys-practice">Practice &amp; Papers <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="phys-docs" id="tab-phys-docs">Official Docs <span class="subject-tab__count">2</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="phys-chapters" aria-labelledby="tab-phys-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="phys-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Mechanics, Kinematics &amp; Laws of Motion</span><span class="chapter-grade">Grades 9 &amp; 11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="phys-ch1">
+                      <ul>
+                        <li>Vectors, projectile motion &amp; relative velocity</li>
+                        <li>Newton's three laws &amp; free-body diagram conventions</li>
+                        <li>Friction, circular motion &amp; conservation of momentum</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="phys-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Energy, Gravitation &amp; Rigid Body Dynamics</span><span class="chapter-grade">Grade 11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="phys-ch2" hidden>
+                      <ul>
+                        <li>Work-energy theorem &amp; potential energy curves</li>
+                        <li>Center of mass, torque &amp; moment of inertia</li>
+                        <li>Kepler's laws, escape velocity &amp; simple harmonic motion</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="phys-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Thermal Physics, Waves &amp; Optics</span><span class="chapter-grade">Grades 10&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="phys-ch3" hidden>
+                      <ul>
+                        <li>Laws of thermodynamics &amp; kinetic theory of gases</li>
+                        <li>Standing waves, Doppler effect &amp; sound intensity</li>
+                        <li>Ray optics, thin lenses, interference &amp; diffraction</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="phys-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Electromagnetism &amp; Modern Physics</span><span class="chapter-grade">Grades 10 &amp; 12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="phys-ch4" hidden>
+                      <ul>
+                        <li>Coulomb's law, Gauss's law &amp; electric potential</li>
+                        <li>Kirchhoff's rules, magnetic flux &amp; Faraday induction</li>
+                        <li>Photoelectric effect, atomic spectra &amp; nuclear physics</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="phys-books" aria-labelledby="tab-phys-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Reference</span><span class="res-item__level">Problem Mastery</span></div>
+                    <h4 class="res-item__title">Concepts of Physics (Vol. 1 &amp; 2)</h4>
+                    <p class="res-item__meta">H. C. Verma</p>
+                    <p class="res-item__desc">Classic text pairing intuitive conceptual clarity with carefully graded numericals.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Textbook</span><span class="res-item__level">Core Curriculum</span></div>
+                    <h4 class="res-item__title">NCERT Physics (Classes 11&ndash;12)</h4>
+                    <p class="res-item__meta">NCERT Official</p>
+                    <p class="res-item__desc">Essential derivations, diagrams, and exam-aligned conceptual exercises.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">Open NCERT Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open eBook</span><span class="res-item__level">Free Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">OpenStax College &amp; University Physics</h4>
+                    <p class="res-item__meta">Rice University OpenStax</p>
+                    <p class="res-item__desc">Comprehensive algebra- and calculus-based physics textbooks readable online free.</p>
+                    <a class="res-item__link" href="https://openstax.org/subjects/science" target="_blank" rel="noopener noreferrer">Browse OpenStax Science &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="phys-videos" aria-labelledby="tab-phys-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Lectures</span><span class="res-item__level">MIT OCW</span></div>
+                    <h4 class="res-item__title">MIT OpenCourseWare &mdash; Classical Mechanics &amp; E&amp;M</h4>
+                    <p class="res-item__desc">World-renowned live demonstrations and rigorous derivations covering core physics.</p>
+                    <a class="res-item__link" href="https://ocw.mit.edu/" target="_blank" rel="noopener noreferrer">Explore MIT OCW &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">Quick Review</span></div>
+                    <h4 class="res-item__title">CrashCourse Physics</h4>
+                    <p class="res-item__desc">Fast-paced, visual overviews ideal for pre-reading and rapid chapter revision.</p>
+                    <a class="res-item__link" href="https://thecrashcourse.com/" target="_blank" rel="noopener noreferrer">Visit CrashCourse &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">National Portal</span><span class="res-item__level">IIT &amp; IISc</span></div>
+                    <h4 class="res-item__title">SWAYAM / NPTEL Physics Courses</h4>
+                    <p class="res-item__desc">Free national academic lecture series aligned with senior secondary and college curricula.</p>
+                    <a class="res-item__link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">Open SWAYAM &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="phys-notes" aria-labelledby="tab-phys-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Concept Maps</span><span class="res-item__level">Georgia State Univ.</span></div>
+                    <h4 class="res-item__title">HyperPhysics Interactive Reference</h4>
+                    <p class="res-item__desc">Interlinked visual maps and built-in calculators across mechanics, optics, E&amp;M, and quantum.</p>
+                    <a class="res-item__link" href="http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html" target="_blank" rel="noopener noreferrer">Open HyperPhysics &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Classic Text</span><span class="res-item__level">Caltech Online</span></div>
+                    <h4 class="res-item__title">The Feynman Lectures on Physics</h4>
+                    <p class="res-item__desc">Timeless conceptual essays on mechanics, radiation, electromagnetism, and quantum behavior.</p>
+                    <a class="res-item__link" href="https://feynmanlectures.caltech.edu/" target="_blank" rel="noopener noreferrer">Read Online at Caltech &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="phys-practice" aria-labelledby="tab-phys-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Virtual Lab</span><span class="res-item__level">Interactive Sims</span></div>
+                    <h4 class="res-item__title">PhET Interactive Physics Simulations</h4>
+                    <p class="res-item__desc">Test circuits, pendulums, optics benches, and projectile motion in real time.</p>
+                    <a class="res-item__link" href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">Launch PhET Labs &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE Physics Sample Papers</h4>
+                    <p class="res-item__desc">Board-style theory, case-based, and assertion-reasoning questions with marking schemes.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal Pack</span><span class="res-item__level">Grade 12 &bull; 20 pages</span></div>
+                    <h4 class="res-item__title">Electrostatics, Current &amp; Magnetism Problem Set</h4>
+                    <p class="res-item__desc">Internal numerical walkthroughs on Gauss's law, Kirchhoff circuits, and Biot-Savart law.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Physics">Open in Resource Library &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="phys-docs" aria-labelledby="tab-phys-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Simulations</span><span class="res-item__level">Univ. of Colorado</span></div>
+                    <h4 class="res-item__title">PhET Repository</h4>
+                    <p class="res-item__desc">Free HTML5 physics simulations built for school laboratories and self-study.</p>
+                    <a class="res-item__link" href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">phet.colorado.edu &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Reference</span><span class="res-item__level">Formulas &amp; Derivations</span></div>
+                    <h4 class="res-item__title">HyperPhysics Index</h4>
+                    <p class="res-item__desc">Rapid formula lookup diagrams and verified physical constants.</p>
+                    <a class="res-item__link" href="http://hyperphysics.phy-astr.gsu.edu/hbase/hph.html" target="_blank" rel="noopener noreferrer">hyperphysics.phy-astr.gsu.edu &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               SUBJECT 03: CHEMISTRY
+               ============================================================ -->
+          <article class="subject-hub accent-chemistry reveal" id="subject-chemistry" data-subject-hub data-subject-keywords="chemistry atomic structure bonding vsepr periodic table stoichiometry thermodynamics equilibrium electrochemistry kinetics organic reaction mechanisms biomolecules">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"></path><path d="M10 3v6.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V3"></path><line x1="7" y1="15" x2="17" y2="15"></line></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 03</span>
+                    <span class="badge badge--teal">Grades 9&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">Chemistry</h3>
+                  <p class="subject-hub__intro">
+                    Connect atomic structure and chemical bonding to macroscopic reactivity, equilibrium, thermodynamics, and organic synthesis pathways supported by interactive molecular references.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">3 Books</span>
+                    <span class="mini-stat">3 Video Series</span>
+                    <span class="mini-stat">3 Official Databases</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="Chemistry">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Atomic Structure</span>
+              <span class="topic-chip">Chemical Bonding &amp; VSEPR</span>
+              <span class="topic-chip">Periodic Trends</span>
+              <span class="topic-chip">Stoichiometry</span>
+              <span class="topic-chip">Thermodynamics &amp; Equilibrium</span>
+              <span class="topic-chip">Electrochemistry</span>
+              <span class="topic-chip">Coordination Compounds</span>
+              <span class="topic-chip">Organic Mechanisms</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="Chemistry learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="chem-chapters" id="tab-chem-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="chem-books" id="tab-chem-books">Books <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="chem-videos" id="tab-chem-videos">Video Lectures <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="chem-notes" id="tab-chem-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="chem-practice" id="tab-chem-practice">Practice &amp; Papers <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="chem-docs" id="tab-chem-docs">Official Docs <span class="subject-tab__count">3</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="chem-chapters" aria-labelledby="tab-chem-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="chem-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Mole Concept &amp; Atomic Structure</span><span class="chapter-grade">Grades 9 &amp; 11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="chem-ch1">
+                      <ul>
+                        <li>Quantum numbers, orbitals &amp; electron configurations</li>
+                        <li>Stoichiometry, limiting reagents &amp; concentration terms</li>
+                        <li>Periodic properties: radius, ionization &amp; electronegativity</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="chem-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Chemical Bonding &amp; Thermodynamics</span><span class="chapter-grade">Grades 10&ndash;11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="chem-ch2" hidden>
+                      <ul>
+                        <li>Hybridization, VSEPR shapes &amp; molecular orbital theory</li>
+                        <li>Enthalpy, Hess's law, entropy &amp; Gibbs free energy</li>
+                        <li>Redox balancing &amp; acid-base theories</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="chem-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Equilibrium, Kinetics &amp; Electrochemistry</span><span class="chapter-grade">Grades 11&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="chem-ch3" hidden>
+                      <ul>
+                        <li>Kp/Kc, Le Chatelier's principle, pH &amp; buffer calculations</li>
+                        <li>Rate laws, Arrhenius equation &amp; reaction order</li>
+                        <li>Nernst equation, galvanic cells &amp; Faraday's laws</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="chem-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Organic Chemistry &amp; Biomolecules</span><span class="chapter-grade">Grade 12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="chem-ch4" hidden>
+                      <ul>
+                        <li>IUPAC nomenclature, isomerism &amp; electronic effects</li>
+                        <li>SN1/SN2, E1/E2, carbonyls, amines &amp; synthesis maps</li>
+                        <li>Carbohydrates, proteins, enzymes &amp; nucleic acids</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="chem-books" aria-labelledby="tab-chem-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Textbook</span><span class="res-item__level">Core Curriculum</span></div>
+                    <h4 class="res-item__title">NCERT Chemistry (Parts I &amp; II)</h4>
+                    <p class="res-item__meta">NCERT Official</p>
+                    <p class="res-item__desc">Gold-standard foundation for inorganic trends, named reactions, and exam definitions.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">Open NCERT Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open eBook</span><span class="res-item__level">Free Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">OpenStax Chemistry 2e</h4>
+                    <p class="res-item__meta">Rice University OpenStax</p>
+                    <p class="res-item__desc">Clear visual diagrams, worked stoichiometry examples, and end-of-chapter drills.</p>
+                    <a class="res-item__link" href="https://openstax.org/subjects/science" target="_blank" rel="noopener noreferrer">Browse OpenStax Science &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Reference</span><span class="res-item__level">Enrichment</span></div>
+                    <h4 class="res-item__title">Organic Chemistry</h4>
+                    <p class="res-item__meta">L. G. Wade / Morrison &amp; Boyd</p>
+                    <p class="res-item__desc">Deep mechanistic treatment of stereochemistry, carbonyls, and aromaticity.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="chem-videos" aria-labelledby="tab-chem-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">Visual Concepts</span></div>
+                    <h4 class="res-item__title">CrashCourse Chemistry</h4>
+                    <p class="res-item__desc">Engaging lessons connecting equations and stoichiometry to real-world lab reactions.</p>
+                    <a class="res-item__link" href="https://thecrashcourse.com/" target="_blank" rel="noopener noreferrer">Visit CrashCourse &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Course</span><span class="res-item__level">Self-Paced</span></div>
+                    <h4 class="res-item__title">Khan Academy Chemistry</h4>
+                    <p class="res-item__desc">Step-by-step practice on bonding, equilibrium, acids/bases, and organic naming.</p>
+                    <a class="res-item__link" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Open Khan Academy &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Lectures</span><span class="res-item__level">IIT NPTEL</span></div>
+                    <h4 class="res-item__title">NPTEL Chemistry Modules</h4>
+                    <p class="res-item__desc">University-bridging lectures across physical, inorganic, and organic chemistry.</p>
+                    <a class="res-item__link" href="https://nptel.ac.in/" target="_blank" rel="noopener noreferrer">Open NPTEL &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="chem-notes" aria-labelledby="tab-chem-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open Library</span><span class="res-item__level">Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">Chemistry LibreTexts</h4>
+                    <p class="res-item__desc">Comprehensive written modules covering physical, organic, and analytical chemistry.</p>
+                    <a class="res-item__link" href="https://chem.libretexts.org/" target="_blank" rel="noopener noreferrer">Open Chem LibreTexts &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal PDF</span><span class="res-item__level">Grade 12 &bull; 14 pages</span></div>
+                    <h4 class="res-item__title">Organic Reaction Mechanisms Map</h4>
+                    <p class="res-item__desc">Visual conversion pathways covering substitution, elimination, oxidation, and named reactions.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Chemistry">Open in Resource Library &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="chem-practice" aria-labelledby="tab-chem-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal Sheet</span><span class="res-item__level">Grade 11 &bull; 8 pages</span></div>
+                    <h4 class="res-item__title">Chemical Equilibrium &amp; Thermodynamics Sheet</h4>
+                    <p class="res-item__desc">Formula reference covering Gibbs energy, enthalpy, Kp/Kc, and Le Chatelier scenarios.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Chemistry">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE Chemistry Sample Papers</h4>
+                    <p class="res-item__desc">Official board-pattern case-based questions, numericals, and organic conversions.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Virtual Lab</span><span class="res-item__level">Interactive</span></div>
+                    <h4 class="res-item__title">PhET Chemistry Simulations</h4>
+                    <p class="res-item__desc">Balance equations, test pH scales, build molecules, and visualize gas behavior.</p>
+                    <a class="res-item__link" href="https://phet.colorado.edu/" target="_blank" rel="noopener noreferrer">Launch PhET &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="chem-docs" aria-labelledby="tab-chem-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Interactive Table</span><span class="res-item__level">Element Data</span></div>
+                    <h4 class="res-item__title">Ptable &mdash; Dynamic Periodic Table</h4>
+                    <p class="res-item__desc">Inspect trends, isotopes, electron orbitals, and oxidation states interactively.</p>
+                    <a class="res-item__link" href="https://ptable.com/" target="_blank" rel="noopener noreferrer">ptable.com &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Database</span><span class="res-item__level">NCBI Official</span></div>
+                    <h4 class="res-item__title">PubChem Compound Database</h4>
+                    <p class="res-item__desc">Search 3D structures, molecular properties, safety sheets, and formulas.</p>
+                    <a class="res-item__link" href="https://pubchem.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">pubchem.ncbi.nlm.nih.gov &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Standards</span><span class="res-item__level">Global Body</span></div>
+                    <h4 class="res-item__title">IUPAC Nomenclature Standards</h4>
+                    <p class="res-item__desc">Authoritative naming rules, chemical terminology, and standard atomic weights.</p>
+                    <a class="res-item__link" href="https://iupac.org/" target="_blank" rel="noopener noreferrer">iupac.org &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               SUBJECT 04: BIOLOGY
+               ============================================================ -->
+          <article class="subject-hub accent-biology reveal" id="subject-biology" data-subject-hub data-subject-keywords="biology cell division biomolecules plant human physiology genetics dna inheritance evolution biotechnology ecology conservation">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 04</span>
+                    <span class="badge" style="color:#047857;border-color:#a7f3d0;background:#ecfdf5;">Grades 9&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">Biology</h3>
+                  <p class="subject-hub__intro">
+                    Investigate life across scales&mdash;from cellular organelles and molecular genetics to human organ systems, biodiversity, ecology, and modern biotechnology.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">3 Books</span>
+                    <span class="mini-stat">3 Video Series</span>
+                    <span class="mini-stat">2 Official Portals</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="Biology">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Cell Biology &amp; Division</span>
+              <span class="topic-chip">Biomolecules</span>
+              <span class="topic-chip">Plant Physiology</span>
+              <span class="topic-chip">Human Physiology</span>
+              <span class="topic-chip">Mendelian Genetics</span>
+              <span class="topic-chip">Molecular Inheritance</span>
+              <span class="topic-chip">Biotechnology</span>
+              <span class="topic-chip">Ecology &amp; Conservation</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="Biology learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="bio-chapters" id="tab-bio-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="bio-books" id="tab-bio-books">Books <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="bio-videos" id="tab-bio-videos">Video Lectures <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="bio-notes" id="tab-bio-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="bio-practice" id="tab-bio-practice">Practice &amp; Papers <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="bio-docs" id="tab-bio-docs">Official Docs <span class="subject-tab__count">2</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="bio-chapters" aria-labelledby="tab-bio-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="bio-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Cell Structure, Biomolecules &amp; Division</span><span class="chapter-grade">Grades 9 &amp; 11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="bio-ch1">
+                      <ul>
+                        <li>Prokaryotic vs eukaryotic cells &amp; organelle roles</li>
+                        <li>Proteins, lipids, carbohydrates, enzymes &amp; ATP</li>
+                        <li>Cell cycle, mitosis vs meiosis comparison</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="bio-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Plant &amp; Human Physiology</span><span class="chapter-grade">Grades 10&ndash;11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="bio-ch2" hidden>
+                      <ul>
+                        <li>Photosynthesis, respiration &amp; plant transport</li>
+                        <li>Circulation, respiration, excretion &amp; neural control</li>
+                        <li>Endocrine regulation &amp; chemical signaling</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="bio-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Genetics, Inheritance &amp; Evolution</span><span class="chapter-grade">Grades 10 &amp; 12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="bio-ch3" hidden>
+                      <ul>
+                        <li>Mendel's laws, linkage &amp; pedigree charts</li>
+                        <li>DNA replication, transcription &amp; translation</li>
+                        <li>Natural selection, speciation &amp; Hardy-Weinberg equilibrium</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="bio-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Biotechnology &amp; Ecology</span><span class="chapter-grade">Grade 12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="bio-ch4" hidden>
+                      <ul>
+                        <li>Restriction enzymes, PCR, plasmids &amp; recombinant DNA</li>
+                        <li>Population interactions, energy pyramids &amp; nutrient cycles</li>
+                        <li>Biodiversity hotspots &amp; conservation strategies</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="bio-books" aria-labelledby="tab-bio-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Textbook</span><span class="res-item__level">Core Curriculum</span></div>
+                    <h4 class="res-item__title">NCERT Biology (Classes 11&ndash;12)</h4>
+                    <p class="res-item__meta">NCERT Official</p>
+                    <p class="res-item__desc">Line-by-line conceptual foundation essential for board and medical entrance exams.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">Open NCERT Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open eBook</span><span class="res-item__level">Free Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">OpenStax Biology 2e</h4>
+                    <p class="res-item__meta">Rice University OpenStax</p>
+                    <p class="res-item__desc">High-resolution labeled diagrams covering genetics, anatomy, and ecology.</p>
+                    <a class="res-item__link" href="https://openstax.org/subjects/science" target="_blank" rel="noopener noreferrer">Browse OpenStax Science &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Reference</span><span class="res-item__level">Enrichment</span></div>
+                    <h4 class="res-item__title">Campbell Biology</h4>
+                    <p class="res-item__meta">Urry, Cain, Wasserman et al.</p>
+                    <p class="res-item__desc">Renowned visual textbook for Olympiad and university biology preparation.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="bio-videos" aria-labelledby="tab-bio-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Animations</span><span class="res-item__level">Visual Explain</span></div>
+                    <h4 class="res-item__title">Amoeba Sisters Biology</h4>
+                    <p class="res-item__desc">Memorable illustrated tutorials for mitosis, DNA, enzymes, and ecological cycles.</p>
+                    <a class="res-item__link" href="https://www.amoebasisters.com/" target="_blank" rel="noopener noreferrer">Visit Amoeba Sisters &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">Overviews</span></div>
+                    <h4 class="res-item__title">CrashCourse Biology</h4>
+                    <p class="res-item__desc">Concise narrative walkthroughs linking cellular mechanics to evolution and anatomy.</p>
+                    <a class="res-item__link" href="https://thecrashcourse.com/" target="_blank" rel="noopener noreferrer">Visit CrashCourse &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Course</span><span class="res-item__level">Self-Paced</span></div>
+                    <h4 class="res-item__title">Khan Academy Biology</h4>
+                    <p class="res-item__desc">Structured lessons paired with concept checks from High School to AP Biology.</p>
+                    <a class="res-item__link" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Open Khan Academy &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="bio-notes" aria-labelledby="tab-bio-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open Library</span><span class="res-item__level">Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">Biology LibreTexts</h4>
+                    <p class="res-item__desc">Peer-reviewed reference chapters across genetics, microbiology, and ecology.</p>
+                    <a class="res-item__link" href="https://bio.libretexts.org/" target="_blank" rel="noopener noreferrer">Open Bio LibreTexts &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal PDF</span><span class="res-item__level">Grade 9 &bull; 12 pages</span></div>
+                    <h4 class="res-item__title">Cell Structure &amp; Genetics Revision Deck</h4>
+                    <p class="res-item__desc">Labeled organelle diagrams, mitosis vs meiosis tables, and key definitions.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Biology">Open in Resource Library &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="bio-practice" aria-labelledby="tab-bio-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal Pack</span><span class="res-item__level">Grade 12 &bull; 24 pages</span></div>
+                    <h4 class="res-item__title">Human Physiology &amp; Molecular Genetics Pack</h4>
+                    <p class="res-item__desc">Replication flowcharts and high-yield short-answer question banks with answer keys.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Biology">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE Biology Sample Papers</h4>
+                    <p class="res-item__desc">Diagram-labeling questions, assertion-reasoning items, and marking schemes.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="bio-docs" aria-labelledby="tab-bio-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Official Docs</span><span class="res-item__level">PDFs &amp; Labs</span></div>
+                    <h4 class="res-item__title">NCERT Official Textbooks</h4>
+                    <p class="res-item__desc">Syllabus chapters, lab manuals, and exemplar problem books.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">ncert.nic.in/textbook.php &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Handouts</span><span class="res-item__level">Printable Sheets</span></div>
+                    <h4 class="res-item__title">Amoeba Sisters Companion Handouts</h4>
+                    <p class="res-item__desc">Illustrated comic worksheets reinforcing key biological diagrams and vocabulary.</p>
+                    <a class="res-item__link" href="https://www.amoebasisters.com/" target="_blank" rel="noopener noreferrer">amoebasisters.com &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               SUBJECT 05: ENGLISH & COMMUNICATION
+               ============================================================ -->
+          <article class="subject-hub accent-english reveal" id="subject-english" data-subject-hub data-subject-keywords="english communication reading comprehension analytical essays unseen poetry literature grammar syntax rhetoric formal letters reports presentations">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 05</span>
+                    <span class="badge" style="color:#4338ca;border-color:#c7d2fe;background:#eef2ff;">Grades 6&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">English &amp; Communication</h3>
+                  <p class="subject-hub__intro">
+                    Develop sharp reading comprehension, persuasive analytical writing, literary appreciation, accurate grammar, and confident verbal communication for academic and university success.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">3 Books</span>
+                    <span class="mini-stat">2 Video Portals</span>
+                    <span class="mini-stat">2 Official Guides</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="English">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Reading Comprehension</span>
+              <span class="topic-chip">Analytical Essays</span>
+              <span class="topic-chip">Unseen Poetry</span>
+              <span class="topic-chip">Literary Devices</span>
+              <span class="topic-chip">Grammar &amp; Syntax</span>
+              <span class="topic-chip">Formal Letters &amp; Reports</span>
+              <span class="topic-chip">Rhetoric &amp; Persuasion</span>
+              <span class="topic-chip">Presentation Skills</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="English learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="eng-chapters" id="tab-eng-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="eng-books" id="tab-eng-books">Books <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="eng-videos" id="tab-eng-videos">Video Lectures <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="eng-notes" id="tab-eng-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="eng-practice" id="tab-eng-practice">Practice &amp; Papers <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="eng-docs" id="tab-eng-docs">Official Docs <span class="subject-tab__count">2</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="eng-chapters" aria-labelledby="tab-eng-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="eng-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Close Reading &amp; Comprehension Strategy</span><span class="chapter-grade">Grades 9&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="eng-ch1">
+                      <ul>
+                        <li>Identifying thesis, tone, bias &amp; implied arguments</li>
+                        <li>Annotation frameworks for unseen prose passages</li>
+                        <li>Vocabulary-in-context &amp; concise summary writing</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="eng-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Essay Structure, Rhetoric &amp; Argumentation</span><span class="chapter-grade">Grades 9&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="eng-ch2" hidden>
+                      <ul>
+                        <li>Crafting arguable thesis statements &amp; topic sentences</li>
+                        <li>Integrating quotes cleanly with evidence analysis</li>
+                        <li>Ethos, pathos, logos &amp; counter-argument framing</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="eng-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Poetry Analysis &amp; Literary Classics</span><span class="chapter-grade">Grades 10&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="eng-ch3" hidden>
+                      <ul>
+                        <li>Meter, imagery, metaphor, irony &amp; dramatic monologue</li>
+                        <li>Comparative theme essays across prose and drama</li>
+                        <li>Historical and cultural context in classic literature</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="eng-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Grammar Mastery &amp; Professional Writing</span><span class="chapter-grade">Grades 6&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="eng-ch4" hidden>
+                      <ul>
+                        <li>Active/passive voice, clauses, tenses &amp; modifiers</li>
+                        <li>Formal letters, reports, notices &amp; editorial drafts</li>
+                        <li>MLA/APA citation basics &amp; proofreading checklists</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="eng-books" aria-labelledby="tab-eng-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Grammar</span><span class="res-item__level">Classic Text</span></div>
+                    <h4 class="res-item__title">High School English Grammar &amp; Composition</h4>
+                    <p class="res-item__meta">Wren &amp; Martin</p>
+                    <p class="res-item__desc">Structured exercises covering syntax, clauses, idioms, and precision usage.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Writing Craft</span><span class="res-item__level">Style Guide</span></div>
+                    <h4 class="res-item__title">The Elements of Style</h4>
+                    <p class="res-item__meta">Strunk &amp; White</p>
+                    <p class="res-item__desc">Timeless concise rules for crisp, persuasive academic and essay writing.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Free Library</span><span class="res-item__level">Public Domain</span></div>
+                    <h4 class="res-item__title">Project Gutenberg Classics</h4>
+                    <p class="res-item__meta">70,000+ Free eBooks</p>
+                    <p class="res-item__desc">Read classic novels, plays, speeches, and literary essays freely online.</p>
+                    <a class="res-item__link" href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer">Browse Project Gutenberg &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="eng-videos" aria-labelledby="tab-eng-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">Literature</span></div>
+                    <h4 class="res-item__title">CrashCourse Literature</h4>
+                    <p class="res-item__desc">Thoughtful thematic breakdowns of classic novels, drama, symbolism, and rhetoric.</p>
+                    <a class="res-item__link" href="https://thecrashcourse.com/" target="_blank" rel="noopener noreferrer">Visit CrashCourse &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Skills Hub</span><span class="res-item__level">Global Standard</span></div>
+                    <h4 class="res-item__title">British Council LearnEnglish</h4>
+                    <p class="res-item__desc">Interactive listening, speaking, reading, and grammar fluency modules.</p>
+                    <a class="res-item__link" href="https://learnenglish.britishcouncil.org/" target="_blank" rel="noopener noreferrer">Open LearnEnglish &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="eng-notes" aria-labelledby="tab-eng-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Writing Lab</span><span class="res-item__level">Purdue University</span></div>
+                    <h4 class="res-item__title">Purdue Online Writing Lab (OWL)</h4>
+                    <p class="res-item__desc">Gold-standard guides for academic writing, grammar, research essays, and citations.</p>
+                    <a class="res-item__link" href="https://owl.purdue.edu/" target="_blank" rel="noopener noreferrer">Open Purdue OWL &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal PDF</span><span class="res-item__level">Grade 12 &bull; 13 pages</span></div>
+                    <h4 class="res-item__title">Literature Unseen Poetry &amp; Rhetoric Guide</h4>
+                    <p class="res-item__desc">Tone checklists, poetic devices glossary, and graded comparative essay models.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="English">Open in Resource Library &rarr;</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="eng-practice" aria-labelledby="tab-eng-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Worksheet</span><span class="res-item__level">Grade 10 &bull; 9 pages</span></div>
+                    <h4 class="res-item__title">Analytical Essay &amp; Comprehension Framework</h4>
+                    <p class="res-item__desc">Structured thesis templates, evidence integration guides, and model answers.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="English">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE English Sample Question Papers</h4>
+                    <p class="res-item__desc">Unseen comprehension passages, writing tasks, and extract-based literature practice.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="eng-docs" aria-labelledby="tab-eng-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Style Reference</span><span class="res-item__level">MLA / APA</span></div>
+                    <h4 class="res-item__title">Purdue OWL Citation &amp; Grammar Hub</h4>
+                    <p class="res-item__desc">Authoritative documentation for research papers and academic formatting.</p>
+                    <a class="res-item__link" href="https://owl.purdue.edu/" target="_blank" rel="noopener noreferrer">owl.purdue.edu &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Literary Archive</span><span class="res-item__level">Annotated</span></div>
+                    <h4 class="res-item__title">Poetry Foundation</h4>
+                    <p class="res-item__desc">Searchable collection of classic and modern poems paired with literary analysis guides.</p>
+                    <a class="res-item__link" href="https://www.poetryfoundation.org/" target="_blank" rel="noopener noreferrer">poetryfoundation.org &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               SUBJECT 06: COMPUTER SCIENCE
+               ============================================================ -->
+          <article class="subject-hub accent-cs reveal" id="subject-computer-science" data-subject-hub data-subject-keywords="computer science cs coding python programming algorithms data structures stacks queues sorting searching sql databases networks cybersecurity html css javascript web">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 06</span>
+                    <span class="badge badge--navy">Grades 6&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">Computer Science</h3>
+                  <p class="subject-hub__intro">
+                    Master logical problem solving, Python programming, core data structures, relational SQL databases, computer networks, and clean web development fundamentals.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">3 Books</span>
+                    <span class="mini-stat">3 Video Courses</span>
+                    <span class="mini-stat">3 Official Docs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="Computer Science">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Python Fundamentals</span>
+              <span class="topic-chip">Functions &amp; Recursion</span>
+              <span class="topic-chip">File Handling</span>
+              <span class="topic-chip">Stacks &amp; Queues</span>
+              <span class="topic-chip">Sorting &amp; Searching</span>
+              <span class="topic-chip">SQL &amp; Databases</span>
+              <span class="topic-chip">Computer Networks</span>
+              <span class="topic-chip">HTML5, CSS3 &amp; JS</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="Computer Science learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="cs-chapters" id="tab-cs-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="cs-books" id="tab-cs-books">Books <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="cs-videos" id="tab-cs-videos">Video Lectures <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="cs-notes" id="tab-cs-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="cs-practice" id="tab-cs-practice">Practice &amp; Papers <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="cs-docs" id="tab-cs-docs">Official Docs <span class="subject-tab__count">3</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="cs-chapters" aria-labelledby="tab-cs-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="cs-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Python Programming &amp; Computational Thinking</span><span class="chapter-grade">Grades 9&ndash;11</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="cs-ch1">
+                      <ul>
+                        <li>Variables, control flow, loops &amp; exception handling</li>
+                        <li>Lists, tuples, dictionaries, strings &amp; comprehensions</li>
+                        <li>Modular functions, variable scope &amp; recursion</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="cs-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Data Structures &amp; Algorithms</span><span class="chapter-grade">Grades 11&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="cs-ch2" hidden>
+                      <ul>
+                        <li>Time/space complexity intuition (Big-O notation)</li>
+                        <li>Stacks, queues, linear &amp; binary search</li>
+                        <li>Bubble, insertion, merge sort &amp; dry-run trace tables</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="cs-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Database Management &amp; SQL</span><span class="chapter-grade">Grade 12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="cs-ch3" hidden>
+                      <ul>
+                        <li>Relational schema design, primary &amp; foreign keys</li>
+                        <li>SELECT, WHERE, GROUP BY, HAVING &amp; JOIN queries</li>
+                        <li>Connecting Python programs to SQL databases</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="cs-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Networks, Cybersecurity &amp; Web Basics</span><span class="chapter-grade">Grades 10&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="cs-ch4" hidden>
+                      <ul>
+                        <li>OSI/TCP-IP basics, DNS, HTTP/HTTPS &amp; topologies</li>
+                        <li>Encryption concepts, privacy &amp; digital safety</li>
+                        <li>Semantic HTML5, responsive CSS3 &amp; DOM JavaScript</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="cs-books" aria-labelledby="tab-cs-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Book</span><span class="res-item__level">Practical Beginner</span></div>
+                    <h4 class="res-item__title">Automate the Boring Stuff with Python</h4>
+                    <p class="res-item__meta">Al Sweigart</p>
+                    <p class="res-item__desc">Hands-on projects covering scripting, files, regex, and practical automation.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Author edition</span>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Textbook</span><span class="res-item__level">Core Curriculum</span></div>
+                    <h4 class="res-item__title">NCERT Computer Science (Classes 11&ndash;12)</h4>
+                    <p class="res-item__meta">NCERT Official</p>
+                    <p class="res-item__desc">Aligned theory and exercises covering Python, SQL, file handling, and networking.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">Open NCERT Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Reference</span><span class="res-item__level">Concept Mastery</span></div>
+                    <h4 class="res-item__title">Think Python &amp; Grokking Algorithms</h4>
+                    <p class="res-item__meta">Allen Downey &bull; Aditya Bhargava</p>
+                    <p class="res-item__desc">Clear, illustrated introductions to computational thinking and classic algorithms.</p>
+                    <span class="res-item__meta" style="margin-top:auto;padding-top:8px;">Print / Library edition</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="cs-videos" aria-labelledby="tab-cs-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Flagship Course</span><span class="res-item__level">Harvard Univ.</span></div>
+                    <h4 class="res-item__title">CS50x: Introduction to Computer Science</h4>
+                    <p class="res-item__desc">World-class lectures on algorithms, C, Python, SQL, HTML/CSS, and JavaScript.</p>
+                    <a class="res-item__link" href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer">Start CS50x &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">CS History &amp; Core</span></div>
+                    <h4 class="res-item__title">CrashCourse Computer Science</h4>
+                    <p class="res-item__desc">From binary logic gates and CPUs to operating systems, AI, and the modern internet.</p>
+                    <a class="res-item__link" href="https://thecrashcourse.com/" target="_blank" rel="noopener noreferrer">Visit CrashCourse &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Interactive</span><span class="res-item__level">Self-Paced</span></div>
+                    <h4 class="res-item__title">Khan Academy Computing</h4>
+                    <p class="res-item__desc">Visual primers on how the internet works, cryptography, SQL, and programming.</p>
+                    <a class="res-item__link" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Open Khan Academy &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="cs-notes" aria-labelledby="tab-cs-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal PDF</span><span class="res-item__level">Grade 11 &bull; 22 pages</span></div>
+                    <h4 class="res-item__title">Python &amp; Algorithmic Thinking Primer</h4>
+                    <p class="res-item__desc">Loops, functions, recursion basics, sorting algorithms, and dry-run tracing exercises.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Computer Science">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Web Tutorials</span><span class="res-item__level">MDN</span></div>
+                    <h4 class="res-item__title">MDN Web Docs &mdash; Learning Guides</h4>
+                    <p class="res-item__desc">Clear, modern tutorials for semantic HTML5, responsive CSS3, and JavaScript.</p>
+                    <a class="res-item__link" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">Open MDN &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="cs-practice" aria-labelledby="tab-cs-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Lab Workbook</span><span class="res-item__level">Grade 12 &bull; 19 pages</span></div>
+                    <h4 class="res-item__title">SQL, Data Structures &amp; Web Basics Workbook</h4>
+                    <p class="res-item__desc">Stacks, queues, JOIN patterns, HTML5 semantics, and practical viva preparation.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Computer Science">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE Computer Science Sample Papers</h4>
+                    <p class="res-item__desc">Output prediction, Python file handling, SQL query writing, and networking questions.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="cs-docs" aria-labelledby="tab-cs-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Official Docs</span><span class="res-item__level">Python 3</span></div>
+                    <h4 class="res-item__title">Python Official Documentation</h4>
+                    <p class="res-item__desc">Authoritative standard library reference, official tutorial, and language specs.</p>
+                    <a class="res-item__link" href="https://docs.python.org/" target="_blank" rel="noopener noreferrer">docs.python.org &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Official Docs</span><span class="res-item__level">Web Platform</span></div>
+                    <h4 class="res-item__title">MDN Web Docs</h4>
+                    <p class="res-item__desc">Definitive industry documentation for HTML, CSS, JavaScript, and web APIs.</p>
+                    <a class="res-item__link" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">developer.mozilla.org &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Course Portal</span><span class="res-item__level">Harvard Univ.</span></div>
+                    <h4 class="res-item__title">Harvard CS50 All Courses</h4>
+                    <p class="res-item__desc">Explore CS50P (Python), CS50W (Web), and CS50 SQL open syllabi and problem sets.</p>
+                    <a class="res-item__link" href="https://cs50.harvard.edu/" target="_blank" rel="noopener noreferrer">cs50.harvard.edu &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ============================================================
+               SUBJECT 07: HUMANITIES & SOCIAL SCIENCES
+               ============================================================ -->
+          <article class="subject-hub accent-humanities reveal" id="subject-humanities" data-subject-hub data-subject-keywords="humanities social sciences history geography civics political science economics macroeconomics microeconomics primary sources maps">
+            <div class="subject-hub__header">
+              <div class="subject-hub__identity">
+                <div class="subject-hub__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                </div>
+                <div>
+                  <div class="subject-hub__kicker">
+                    <span class="subject-hub__num">Subject 07</span>
+                    <span class="badge badge--blue">Grades 6&ndash;12</span>
+                  </div>
+                  <h3 class="subject-hub__title">Humanities &amp; Social Sciences</h3>
+                  <p class="subject-hub__intro">
+                    Examine human societies through History, Geography, Civics / Political Science, and Economics&mdash;grounded in primary sources, timelines, data interpretation, and critical context.
+                  </p>
+                  <div class="subject-stats-row">
+                    <span class="mini-stat">4 Chapter Modules</span>
+                    <span class="mini-stat">2 Books</span>
+                    <span class="mini-stat">3 Video Series</span>
+                    <span class="mini-stat">2 Official Archives</span>
+                  </div>
+                </div>
+              </div>
+              <div class="subject-hub__actions">
+                <button type="button" class="btn btn--outline btn--sm" data-filter-library="Humanities">Filter library &rarr;</button>
+              </div>
+            </div>
+
+            <div class="topics-strip">
+              <span class="topics-strip__label">Core Topics:</span>
+              <span class="topic-chip">Modern World History</span>
+              <span class="topic-chip">National Movements</span>
+              <span class="topic-chip">Physical &amp; Human Geography</span>
+              <span class="topic-chip">Constitutional Civics</span>
+              <span class="topic-chip">International Relations</span>
+              <span class="topic-chip">Microeconomics</span>
+              <span class="topic-chip">Macroeconomics</span>
+              <span class="topic-chip">Primary Sources</span>
+            </div>
+
+            <div class="subject-tabs" role="tablist" aria-label="Humanities learning resources">
+              <button type="button" class="subject-tab" role="tab" aria-selected="true" aria-controls="hum-chapters" id="tab-hum-chapters">Chapters <span class="subject-tab__count">4</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="hum-books" id="tab-hum-books">Books <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="hum-videos" id="tab-hum-videos">Video Lectures <span class="subject-tab__count">3</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="hum-notes" id="tab-hum-notes">Notes &amp; Guides <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="hum-practice" id="tab-hum-practice">Practice &amp; Papers <span class="subject-tab__count">2</span></button>
+              <button type="button" class="subject-tab" role="tab" aria-selected="false" aria-controls="hum-docs" id="tab-hum-docs">Official Docs <span class="subject-tab__count">2</span></button>
+            </div>
+
+            <div class="subject-panels">
+              <div class="subject-panel" role="tabpanel" id="hum-chapters" aria-labelledby="tab-hum-chapters">
+                <div class="chapter-grid">
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="true" aria-controls="hum-ch1">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 01</span>
+                        <span><span class="chapter-title">Modern World &amp; Contemporary History</span><span class="chapter-grade">Grades 9&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="hum-ch1">
+                      <ul>
+                        <li>Industrial Revolution, Enlightenment &amp; nationalism</li>
+                        <li>World Wars, decolonization &amp; Cold War geopolitics</li>
+                        <li>Analyzing primary documents, speeches &amp; archival maps</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="hum-ch2">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 02</span>
+                        <span><span class="chapter-title">Physical &amp; Human Geography</span><span class="chapter-grade">Grades 9&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="hum-ch2" hidden>
+                      <ul>
+                        <li>Climate zones, plate tectonics, river systems &amp; biomes</li>
+                        <li>Demographics, urbanization &amp; sustainability</li>
+                        <li>Map interpretation, spatial patterns &amp; GIS basics</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="hum-ch3">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 03</span>
+                        <span><span class="chapter-title">Political Science &amp; Democratic Governance</span><span class="chapter-grade">Grades 9&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="hum-ch3" hidden>
+                      <ul>
+                        <li>Constitutional principles, rights &amp; federalism</li>
+                        <li>Legislature, executive, judiciary &amp; checks and balances</li>
+                        <li>Global institutions, diplomacy &amp; civic participation</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="chapter-card">
+                    <button type="button" class="chapter-trigger" aria-expanded="false" aria-controls="hum-ch4">
+                      <span class="chapter-trigger__left">
+                        <span class="chapter-num">CH 04</span>
+                        <span><span class="chapter-title">Micro &amp; Macro Economics</span><span class="chapter-grade">Grades 11&ndash;12</span></span>
+                      </span>
+                      <span class="chapter-chevron" aria-hidden="true">&#9662;</span>
+                    </button>
+                    <div class="chapter-body" id="hum-ch4" hidden>
+                      <ul>
+                        <li>Supply, demand, elasticity &amp; market structures</li>
+                        <li>GDP, national income accounting &amp; inflation</li>
+                        <li>Monetary/fiscal policy, budgets &amp; trade balance</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="hum-books" aria-labelledby="tab-hum-books" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Textbook</span><span class="res-item__level">Core Curriculum</span></div>
+                    <h4 class="res-item__title">NCERT Humanities Textbooks (Classes 9&ndash;12)</h4>
+                    <p class="res-item__meta">NCERT Official</p>
+                    <p class="res-item__desc">Authoritative texts across History, Geography, Political Science, and Economics.</p>
+                    <a class="res-item__link" href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">Open NCERT Portal &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Open eBook</span><span class="res-item__level">Free Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">OpenStax Humanities &amp; World History</h4>
+                    <p class="res-item__meta">Rice University OpenStax</p>
+                    <p class="res-item__desc">Free peer-reviewed World History, Economics, and Government textbooks online.</p>
+                    <a class="res-item__link" href="https://openstax.org/subjects/humanities" target="_blank" rel="noopener noreferrer">Browse OpenStax Humanities &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="hum-videos" aria-labelledby="tab-hum-videos" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Video Series</span><span class="res-item__level">World History &amp; Econ</span></div>
+                    <h4 class="res-item__title">CrashCourse World History &amp; Economics</h4>
+                    <p class="res-item__desc">Engaging storytelling connecting historical turning points to modern policy.</p>
+                    <a class="res-item__link" href="https://thecrashcourse.com/" target="_blank" rel="noopener noreferrer">Visit CrashCourse &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Course</span><span class="res-item__level">Self-Paced</span></div>
+                    <h4 class="res-item__title">Khan Academy Humanities &amp; Economics</h4>
+                    <p class="res-item__desc">Structured lessons spanning macroeconomics, microeconomics, and world history.</p>
+                    <a class="res-item__link" href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">Open Khan Academy &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">National Portal</span><span class="res-item__level">University Courses</span></div>
+                    <h4 class="res-item__title">SWAYAM / NPTEL Social Sciences</h4>
+                    <p class="res-item__desc">Free academic lectures covering economics, history, and public policy.</p>
+                    <a class="res-item__link" href="https://swayam.gov.in/" target="_blank" rel="noopener noreferrer">Open SWAYAM &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="hum-notes" aria-labelledby="tab-hum-notes" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal PDF</span><span class="res-item__level">Grade 9 &bull; 15 pages</span></div>
+                    <h4 class="res-item__title">Modern World History Timeline Compendium</h4>
+                    <p class="res-item__desc">Chronological milestones, cause-effect matrices, and primary source excerpts.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Humanities">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Encyclopedia</span><span class="res-item__level">Peer-Reviewed</span></div>
+                    <h4 class="res-item__title">World History Encyclopedia</h4>
+                    <p class="res-item__desc">Richly illustrated timelines, maps, treaties, and verified historical essays.</p>
+                    <a class="res-item__link" href="https://www.worldhistory.org/" target="_blank" rel="noopener noreferrer">Open Encyclopedia &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="hum-practice" aria-labelledby="tab-hum-practice" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Portal Pack</span><span class="res-item__level">Grade 12 &bull; 21 pages</span></div>
+                    <h4 class="res-item__title">Macroeconomics &amp; Democratic Politics Pack</h4>
+                    <p class="res-item__desc">National income numericals, fiscal policy essays, and constitutional case studies.</p>
+                    <button type="button" class="res-item__link" style="background:none;border:0;padding:8px 0 0;cursor:pointer;" data-filter-library="Humanities">Open in Resource Library &rarr;</button>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Past Papers</span><span class="res-item__level">Official Archive</span></div>
+                    <h4 class="res-item__title">CBSE Humanities Sample Papers</h4>
+                    <p class="res-item__desc">Source-based questions, map work, and structured long-answer marking schemes.</p>
+                    <a class="res-item__link" href="https://cbseacademic.nic.in/sqp.html" target="_blank" rel="noopener noreferrer">Open CBSE SQP &#8599;</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subject-panel" role="tabpanel" id="hum-docs" aria-labelledby="tab-hum-docs" hidden>
+                <div class="res-item-grid">
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Maps &amp; Atlas</span><span class="res-item__level">NatGeo</span></div>
+                    <h4 class="res-item__title">National Geographic Education</h4>
+                    <p class="res-item__desc">Interactive atlases, climate resources, and human geography encyclopedias.</p>
+                    <a class="res-item__link" href="https://education.nationalgeographic.org/" target="_blank" rel="noopener noreferrer">education.nationalgeographic.org &#8599;</a>
+                  </div>
+                  <div class="res-item">
+                    <div class="res-item__top"><span class="res-item__type">Archive</span><span class="res-item__level">Primary Sources</span></div>
+                    <h4 class="res-item__title">World History Encyclopedia</h4>
+                    <p class="res-item__desc">Verified academic archive of civilizations, cultural movements, and timelines.</p>
+                    <a class="res-item__link" href="https://www.worldhistory.org/" target="_blank" rel="noopener noreferrer">worldhistory.org &#8599;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-state" data-hub-empty hidden style="margin-top:24px;">
+          <p style="margin:0 0 8px;color:var(--navy-900);font-weight:700;">No matching subject hubs found</p>
+          <p style="margin:0;font-size:14px;">Try clearing your keyword filter or searching another topic such as &ldquo;calculus&rdquo;, &ldquo;optics&rdquo;, &ldquo;SQL&rdquo;, or &ldquo;poetry&rdquo;.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Resource Library (Interactive Search & Filter) -->
+    <section class="section" id="resources">
+      <div class="container">
+        <div class="section-header reveal">
           <div>
             <p class="eyebrow">Live Library</p>
             <h2 class="section-title">Notes, formula sheets &amp; past papers</h2>
@@ -86,7 +1747,7 @@
           </div>
         </div>
 
-        <div class="toolbar" role="region" aria-label="Filter study resources">
+        <div class="toolbar reveal" role="region" aria-label="Filter study resources">
           <div class="filter-pills" role="group" aria-label="Filter by grade">
             <button type="button" class="pill-btn is-active" data-grade-filter="all">All Grades</button>
             <button type="button" class="pill-btn" data-grade-filter="Grade 9">Grade 9</button>
@@ -130,46 +1791,64 @@
       </div>
     </section>
 
-    <!-- Curriculum Tracks -->
+    <!-- Curriculum Departments (Preserved + College Guidance) -->
     <section class="section section--subtle" id="programs">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <div>
             <p class="eyebrow">Departments</p>
-            <h2 class="section-title">Core academic departments</h2>
+            <h2 class="section-title">Core academic departments &amp; guidance</h2>
           </div>
         </div>
 
-        <div class="grid-3">
+        <div class="grid-3 reveal">
           <article class="card">
             <span class="card__index">DEPT 01</span>
             <h3 class="card__title">Mathematics</h3>
             <p class="card__body">Algebra, geometry, trigonometry, probability, and calculus built through graded problem sets.</p>
+            <div class="card__footer">
+              <a class="arrow-link" href="#subject-mathematics">Go to hub <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
           <article class="card">
             <span class="card__index">DEPT 02</span>
             <h3 class="card__title">Sciences</h3>
             <p class="card__body">Physics, Chemistry, and Biology pairing conceptual clarity with practical lab reporting.</p>
+            <div class="card__footer">
+              <a class="arrow-link" href="#subject-physics">Go to Physics <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
           <article class="card">
             <span class="card__index">DEPT 03</span>
             <h3 class="card__title">Computer Science</h3>
-            <p class="card__body">Logical problem solving, Python fundamentals, data structures, and web basics.</p>
+            <p class="card__body">Logical problem solving, Python fundamentals, data structures, SQL, and web basics.</p>
+            <div class="card__footer">
+              <a class="arrow-link" href="#subject-computer-science">Go to hub <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
           <article class="card">
             <span class="card__index">DEPT 04</span>
             <h3 class="card__title">English &amp; Communication</h3>
             <p class="card__body">Reading comprehension, analytical essays, literary studies, and structured presentation skills.</p>
+            <div class="card__footer">
+              <a class="arrow-link" href="#subject-english">Go to hub <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
           <article class="card">
             <span class="card__index">DEPT 05</span>
             <h3 class="card__title">Humanities</h3>
             <p class="card__body">History, geography, civics, and economics framed around primary sources and critical context.</p>
+            <div class="card__footer">
+              <a class="arrow-link" href="#subject-humanities">Go to hub <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
-          <article class="card">
+          <article class="card card--accent-top">
             <span class="card__index">DEPT 06</span>
             <h3 class="card__title">College Guidance</h3>
             <p class="card__body">Stream selection workshops, portfolio reviews, entrance exam calendars, and mentor hours.</p>
+            <div class="card__footer">
+              <a class="arrow-link" href="/about#contact">Book mentoring <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
         </div>
       </div>
@@ -178,7 +1857,7 @@
     <!-- Exam Schedule Table -->
     <section class="section" id="schedule">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <div>
             <p class="eyebrow">Assessment Calendar</p>
             <h2 class="section-title">Term 2 mock examination schedule</h2>
@@ -189,7 +1868,7 @@
           <button type="button" class="btn btn--outline btn--sm" onclick="window.print()">Print timetable</button>
         </div>
 
-        <div class="table-wrap">
+        <div class="table-wrap reveal">
           <table class="data-table">
             <thead>
               <tr>
@@ -206,7 +1885,7 @@
                 <td>Mathematics</td>
                 <td>Grades 9&ndash;12</td>
                 <td>09:00 &ndash; 12:00</td>
-                <td><span class="badge badge--red">Written</span></td>
+                <td><span class="badge badge--blue">Written</span></td>
               </tr>
               <tr>
                 <td><strong>Jan 20, 2027</strong></td>
@@ -227,14 +1906,14 @@
                 <td>Chemistry / Biology</td>
                 <td>Grades 10&ndash;12</td>
                 <td>09:00 &ndash; 12:00</td>
-                <td><span class="badge badge--black">Theory + Lab</span></td>
+                <td><span class="badge badge--navy">Theory + Lab</span></td>
               </tr>
               <tr>
                 <td><strong>Jan 28, 2027</strong></td>
                 <td>Computer Science</td>
                 <td>Grades 9&ndash;12</td>
                 <td>09:00 &ndash; 11:30</td>
-                <td><span class="badge badge--black">Practical</span></td>
+                <td><span class="badge badge--navy">Practical</span></td>
               </tr>
             </tbody>
           </table>
@@ -248,16 +1927,16 @@
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <div class="modal__header">
         <div>
-          <p class="eyebrow" style="margin-bottom:6px;">Resource Preview</p>
-          <h2 class="card__title" id="modal-title" style="font-size:1.3rem;" data-modal-title>Resource Title</h2>
+          <p class="eyebrow" style="margin-bottom:8px;">Resource Preview</p>
+          <h2 class="card__title" id="modal-title" style="font-size:1.35rem;" data-modal-title>Resource Title</h2>
         </div>
         <button type="button" class="modal__close" aria-label="Close preview" data-modal-close>&times;</button>
       </div>
-      <p class="text-muted" style="margin:0 0 14px;font-size:13px;" data-modal-meta></p>
-      <p style="margin:0 0 24px;font-size:14.5px;line-height:1.65;color:#262626;" data-modal-summary></p>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;border-top:1px solid #e5e5e5;padding-top:18px;">
+      <p class="text-muted" style="margin:0 0 14px;font-size:13.5px;font-weight:500;" data-modal-meta></p>
+      <p style="margin:0 0 24px;font-size:14.8px;line-height:1.68;color:var(--ink);" data-modal-summary></p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;border-top:1px solid var(--border);padding-top:18px;">
         <a class="btn btn--primary btn--sm" href="/about#contact">Request full PDF</a>
-        <button type="button" class="btn btn--outline btn--sm" onclick="document.querySelector('[data-modal-close]').click()">Close</button>
+        <button type="button" class="btn btn--outline btn--sm" data-modal-close-btn>Close</button>
       </div>
     </div>
   </div>
@@ -267,11 +1946,16 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="/">
-            <span class="brand__mark" aria-hidden="true"></span>
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path>
+              </svg>
+            </span>
             <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
           </a>
           <p class="footer-desc">
-            A minimalistic school portal and academic resource foundation built with Node.js, HTML5, and CSS3.
+            A modern academic learning portal and resource platform built with Node.js, HTML5, and CSS3.
           </p>
         </div>
 
@@ -280,6 +1964,7 @@
           <ul class="footer-links">
             <li><a href="/">Home</a></li>
             <li><a href="/academics">Academics &amp; Resources</a></li>
+            <li><a href="/academics#subjects">Subject Learning Hubs</a></li>
             <li><a href="/about">About &amp; Contact</a></li>
           </ul>
         </div>
@@ -297,6 +1982,7 @@
           <h3 class="footer-heading">API Endpoints</h3>
           <ul class="footer-links">
             <li><a href="/api/health">/api/health</a></li>
+            <li><a href="/api/subjects">/api/subjects</a></li>
             <li><a href="/api/announcements">/api/announcements</a></li>
             <li><a href="/api/resources">/api/resources</a></li>
           </ul>
@@ -305,12 +1991,15 @@
 
       <div class="footer-bottom">
         <span>&copy; <span data-current-year>2026</span> school.collegesimplified. Built with Node.js, HTML &amp; CSS.</span>
-        <span>Minimalistic &bull; Accessible &bull; Responsive</span>
+        <span>Modern &bull; Accessible &bull; Responsive</span>
       </div>
     </div>
   </footer>
 
+  <button class="back-to-top" type="button" aria-label="Back to top" data-back-to-top>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+  </button>
+
   <script src="/js/main.js" defer></script>
 </body>
 </html>
-

@@ -7,10 +7,15 @@
   <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" data-site-header>
     <div class="container site-header__inner">
       <a class="brand" href="/">
-        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"></path>
+          </svg>
+        </span>
         <span class="brand__text">school<span class="brand__dot">.</span>collegesimplified</span>
       </a>
       <a class="btn btn--outline btn--sm" href="/">Back to Home</a>
@@ -27,7 +32,8 @@
       </p>
       <div class="hero__actions">
         <a class="btn btn--primary" href="/">Return Home</a>
-        <a class="btn btn--outline" href="/academics#resources">Browse Resources</a>
+        <a class="btn btn--outline" href="/academics#subjects">Browse Subject Hubs</a>
+        <a class="btn btn--outline" href="/academics#resources">Resource Library</a>
       </div>
     </div>
   </main>
@@ -35,11 +41,10 @@
   <footer class="site-footer">
     <div class="container footer-bottom" style="padding-top:0;">
       <span>&copy; <span data-current-year>2026</span> school.collegesimplified</span>
-      <a href="/about#contact" style="color:#ffffff;">Report a broken link &rarr;</a>
+      <a href="/about#contact" style="color:#93c5fd;">Report a broken link &rarr;</a>
     </div>
   </footer>
 
   <script src="/js/main.js" defer></script>
 </body>
 </html>
-
