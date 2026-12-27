@@ -33,6 +33,11 @@
       "pinned": false
     }
   ],
+  "resourcesByBoard": {
+    "SSC": [],
+    "CBSE": [],
+    "ICSE": []
+  },
   "resources": [
     {
       "id": "res-01",

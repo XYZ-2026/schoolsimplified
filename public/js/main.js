@@ -95,13 +95,18 @@
   }
 
   /* ------------------------------------------------------------------------
-     Academics Page: Live Resource Search & Grade/Subject Filter
+     Academics Page: Live Resource Search & Grade/Board/Subject Filter
      ------------------------------------------------------------------------ */
   const resourceGrid = document.querySelector("[data-resource-grid]");
   const resourceCount = document.querySelector("[data-resource-count]");
   const searchInput = document.querySelector("[data-resource-search]");
   const subjectSelect = document.querySelector("[data-resource-subject]");
+  const boardSelect = document.querySelector("[data-resource-board]");
   const gradeButtons = document.querySelectorAll("[data-grade-filter]");
+  const selectionBanner = document.querySelector("[data-selection-banner]");
+  const activeSelectionLabel = document.querySelector("[data-active-selection-label]");
+  const changeSelectionLink = document.querySelector("[data-change-selection-link]");
+  const clearSelectionBtn = document.querySelector("[data-clear-selection]");
 
   const modalBackdrop = document.querySelector("[data-modal-backdrop]");
   const modalTitle = document.querySelector("[data-modal-title]");
@@ -109,13 +114,104 @@
   const modalSummary = document.querySelector("[data-modal-summary]");
   const modalClose = document.querySelector("[data-modal-close]");
 
-  let activeGrade = "all";
+  const STORAGE_GRADE = "ss_selected_grade";
+  const STORAGE_BOARD = "ss_selected_board";
+  const VALID_GRADES = ["Grade 9", "Grade 10", "Grade 11", "Grade 12"];
+  const VALID_BOARDS = ["SSC", "CBSE", "ICSE"];
+
+  function readStored(key) {
+    try { return sessionStorage.getItem(key) || ""; } catch { return ""; }
+  }
+
+  function writeStored(key, value) {
+    try {
+      if (value && value !== "all") sessionStorage.setItem(key, value);
+      else sessionStorage.removeItem(key);
+    } catch { /* ignore storage errors */ }
+  }
+
+  function normalizeGrade(value) {
+    const raw = String(value || "").trim().toLowerCase();
+    if (!raw || raw === "all") return "all";
+    const found = VALID_GRADES.find((g) => g.toLowerCase() === raw);
+    return found || "all";
+  }
+
+  function normalizeBoard(value) {
+    const raw = String(value || "").trim().toLowerCase();
+    if (!raw || raw === "all") return "all";
+    const found = VALID_BOARDS.find((b) => b.toLowerCase() === raw);
+    return found || "all";
+  }
+
+  function getItemBoards(item) {
+    const list = [];
+    if (!item) return list;
+    if (typeof item.board === "string" && item.board.trim()) list.push(item.board.trim());
+    if (Array.isArray(item.boards)) {
+      item.boards.forEach((b) => {
+        if (typeof b === "string" && b.trim()) list.push(b.trim());
+      });
+    }
+    return list;
+  }
+
+  const initialParams = new URLSearchParams(window.location.search);
+  let activeGrade = initialParams.has("grade")
+    ? normalizeGrade(initialParams.get("grade"))
+    : normalizeGrade(readStored(STORAGE_GRADE));
+  let activeBoard = initialParams.has("board")
+    ? normalizeBoard(initialParams.get("board"))
+    : normalizeBoard(readStored(STORAGE_BOARD));
   let lastResources = [];
+
+  function syncSelectionUI() {
+    gradeButtons.forEach((b) => {
+      const val = b.getAttribute("data-grade-filter") || "all";
+      b.classList.toggle("is-active", val.toLowerCase() === activeGrade.toLowerCase());
+    });
+
+    if (boardSelect) {
+      boardSelect.value = activeBoard;
+    }
+
+    writeStored(STORAGE_GRADE, activeGrade);
+    writeStored(STORAGE_BOARD, activeBoard);
+
+    const nextParams = new URLSearchParams(window.location.search);
+    if (activeGrade && activeGrade !== "all") nextParams.set("grade", activeGrade);
+    else nextParams.delete("grade");
+    if (activeBoard && activeBoard !== "all") nextParams.set("board", activeBoard);
+    else nextParams.delete("board");
+    const qs = nextParams.toString();
+    const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ""}${window.location.hash}`;
+    if (window.history && typeof window.history.replaceState === "function") {
+      window.history.replaceState(null, "", nextUrl);
+    }
+
+    if (selectionBanner) {
+      const hasSelection = activeGrade !== "all" || activeBoard !== "all";
+      selectionBanner.hidden = !hasSelection;
+      if (hasSelection && activeSelectionLabel) {
+        const gradeText = activeGrade === "all" ? "All Grades" : activeGrade;
+        const boardText = activeBoard === "all" ? "All Boards" : activeBoard;
+        activeSelectionLabel.textContent = `${gradeText} • ${boardText}`;
+      }
+      if (changeSelectionLink) {
+        const selParams = new URLSearchParams();
+        if (activeGrade !== "all") selParams.set("grade", activeGrade);
+        if (activeBoard !== "all") selParams.set("board", activeBoard);
+        const selQs = selParams.toString();
+        changeSelectionLink.setAttribute("href", `/select-class${selQs ? `?${selQs}` : ""}`);
+      }
+    }
+  }
 
   function openResourceModal(resource) {
     if (!modalBackdrop || !resource) return;
+    const boardText = getItemBoards(resource).length ? ` · ${getItemBoards(resource).join(", ")}` : "";
     modalTitle.textContent = resource.title;
-    modalMeta.textContent = `${resource.grade} · ${resource.subject} · ${resource.type} (${resource.format})`;
+    modalMeta.textContent = `${resource.grade}${boardText} · ${resource.subject} · ${resource.type} (${resource.format})`;
     modalSummary.textContent = resource.summary;
     modalBackdrop.hidden = false;
     if (modalClose) modalClose.focus();
@@ -142,41 +238,80 @@
     lastResources = items;
 
     if (resourceCount) {
-      resourceCount.textContent = `Showing ${items.length} ${items.length === 1 ? "resource" : "resources"}`;
+      const scopeParts = [];
+      if (activeGrade !== "all") scopeParts.push(activeGrade);
+      if (activeBoard !== "all") scopeParts.push(activeBoard);
+      const scope = scopeParts.length ? ` (${scopeParts.join(" · ")})` : "";
+      resourceCount.textContent = `Showing ${items.length} ${items.length === 1 ? "resource" : "resources"}${scope}`;
     }
 
     if (items.length === 0) {
+      const boardMsg = activeBoard !== "all"
+        ? `No resources are tagged for ${escapeHtml(activeBoard)}${activeGrade !== "all" ? ` (${escapeHtml(activeGrade)})` : ""} yet.`
+        : "Try clearing your search term or selecting a different grade, board, or subject.";
+      const boardAction = activeBoard !== "all"
+        ? `<button type="button" class="btn btn--primary btn--sm" data-empty-show-all-boards style="margin-right:8px;">Show All Boards</button>`
+        : "";
       resourceGrid.innerHTML = `
         <div class="empty-state">
           <p style="margin:0 0 8px;color:#0a0a0a;font-weight:600;">No matching resources found</p>
-          <p style="margin:0;font-size:14px;">Try clearing your search term or selecting a different grade or subject.</p>
+          <p style="margin:0 0 16px;font-size:14px;">${boardMsg}</p>
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
+            ${boardAction}
+            <a class="btn btn--outline btn--sm" href="/select-board${activeGrade !== "all" ? `?grade=${encodeURIComponent(activeGrade)}` : ""}">Change Board</a>
+          </div>
         </div>`;
       return;
     }
 
     resourceGrid.innerHTML = items
-      .map(
-        (item) => `
+      .map((item) => {
+        const boardBadges = getItemBoards(item)
+          .map((b) => `<span class="badge badge--board">${escapeHtml(b)}</span>`)
+          .join("");
+        return `
         <article class="card">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px;">
-            <span class="badge badge--red">${escapeHtml(item.grade)}</span>
-            <span class="text-muted" style="font-size:12px;">${escapeHtml(item.updated)}</span>
+          <div class="res-card__top">
+            <div class="res-card__badges">
+              <span class="badge badge--red">${escapeHtml(item.grade)}</span>
+              ${boardBadges}
+            </div>
+            <span class="res-card__date">${escapeHtml(item.updated)}</span>
           </div>
           <h3 class="card__title">${escapeHtml(item.title)}</h3>
           <p class="card__body">${escapeHtml(item.summary)}</p>
           <div class="card__footer">
-            <span class="text-muted" style="font-size:12.5px;">${escapeHtml(item.subject)} · ${escapeHtml(item.format)}</span>
-            <button type="button" class="btn btn--outline btn--sm" data-preview-id="${escapeHtml(item.id)}">Preview</button>
+            <span class="res-card__meta">
+              <span class="res-card__subject">${escapeHtml(item.subject)}</span>
+              <span aria-hidden="true">&bull;</span>
+              <span>${escapeHtml(item.format)}</span>
+            </span>
+            <button type="button" class="res-card__preview-btn" data-preview-id="${escapeHtml(item.id)}">
+              <span>Preview</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
           </div>
-        </article>`
-      )
+        </article>`;
+      })
       .join("");
+  }
+
+  function updateBoardDropdownCounts(counts) {
+    if (!boardSelect || !counts || !counts.byBoard) return;
+    Array.from(boardSelect.options).forEach((opt) => {
+      if (opt.value === "all") {
+        opt.textContent = `All Boards (${counts.all})`;
+      } else if (Object.prototype.hasOwnProperty.call(counts.byBoard, opt.value)) {
+        opt.textContent = `${opt.value} (${counts.byBoard[opt.value]})`;
+      }
+    });
   }
 
   async function fetchResources() {
     if (!resourceGrid) return;
     const params = new URLSearchParams();
     if (activeGrade && activeGrade !== "all") params.set("grade", activeGrade);
+    if (activeBoard && activeBoard !== "all") params.set("board", activeBoard);
     if (subjectSelect && subjectSelect.value !== "all") params.set("subject", subjectSelect.value);
     if (searchInput && searchInput.value.trim()) params.set("q", searchInput.value.trim());
 
@@ -184,6 +319,7 @@
       const res = await fetch(`/api/resources?${params.toString()}`);
       if (!res.ok) throw new Error("Failed to load resources");
       const data = await res.json();
+      updateBoardDropdownCounts(data.counts);
       renderResources(data.items || []);
     } catch {
       resourceGrid.innerHTML = `<div class="empty-state">Unable to load resources right now. Ensure the Node.js server is running.</div>`;
@@ -191,16 +327,35 @@
   }
 
   if (resourceGrid) {
+    syncSelectionUI();
     fetchResources();
 
     gradeButtons.forEach((btn) => {
       btn.addEventListener("click", () => {
-        activeGrade = btn.getAttribute("data-grade-filter") || "all";
-        gradeButtons.forEach((b) => b.classList.remove("is-active"));
-        btn.classList.add("is-active");
+        activeGrade = normalizeGrade(btn.getAttribute("data-grade-filter") || "all");
+        syncSelectionUI();
         fetchResources();
       });
     });
+
+    if (boardSelect) {
+      boardSelect.addEventListener("change", () => {
+        activeBoard = normalizeBoard(boardSelect.value);
+        syncSelectionUI();
+        fetchResources();
+      });
+    }
+
+    if (clearSelectionBtn) {
+      clearSelectionBtn.addEventListener("click", () => {
+        activeGrade = "all";
+        activeBoard = "all";
+        if (subjectSelect) subjectSelect.value = "all";
+        if (searchInput) searchInput.value = "";
+        syncSelectionUI();
+        fetchResources();
+      });
+    }
 
     if (subjectSelect) {
       subjectSelect.addEventListener("change", fetchResources);
@@ -215,11 +370,27 @@
     }
 
     resourceGrid.addEventListener("click", (e) => {
+      if (e.target.closest("[data-empty-show-all-boards]")) {
+        activeBoard = "all";
+        syncSelectionUI();
+        fetchResources();
+        return;
+      }
       const trigger = e.target.closest("[data-preview-id]");
       if (!trigger) return;
       const id = trigger.getAttribute("data-preview-id");
       const found = lastResources.find((r) => r.id === id);
       openResourceModal(found);
+    });
+
+    document.querySelectorAll("[data-dept-filter]").forEach((link) => {
+      link.addEventListener("click", () => {
+        const subject = link.getAttribute("data-dept-filter");
+        if (subjectSelect && subject) {
+          subjectSelect.value = subject;
+          fetchResources();
+        }
+      });
     });
   }
 

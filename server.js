@@ -32,6 +32,8 @@ const MIME_TYPES = {
 const ROUTE_MAP = {
   "/": "index.html",
   "/home": "index.html",
+  "/select-class": "select-class.html",
+  "/select-board": "select-board.html",
   "/academics": "academics.html",
   "/resources": "academics.html",
   "/about": "about.html",
@@ -51,8 +53,68 @@ function readSiteData() {
     return JSON.parse(raw);
   } catch (err) {
     console.error("Failed to read site-data.json:", err.message);
-    return { announcements: [], resources: [], events: [] };
+    return { announcements: [], resourcesByBoard: { SSC: [], CBSE: [], ICSE: [] }, resources: [], events: [] };
   }
+}
+
+const SUPPORTED_BOARDS = ["SSC", "CBSE", "ICSE"];
+
+function extractItemBoards(item) {
+  const boards = [];
+  if (!item) return boards;
+  if (typeof item.board === "string" && item.board.trim()) {
+    boards.push(item.board.trim().toUpperCase());
+  }
+  if (Array.isArray(item.boards)) {
+    item.boards.forEach((b) => {
+      if (typeof b === "string" && b.trim()) {
+        const upper = b.trim().toUpperCase();
+        if (!boards.includes(upper)) boards.push(upper);
+      }
+    });
+  }
+  return boards;
+}
+
+function getAllNormalizedResources(data) {
+  const merged = [];
+  const seenIds = new Set();
+
+  // 1. Load separate board-wise collections (SSC, CBSE, ICSE, or future boards)
+  if (data.resourcesByBoard && typeof data.resourcesByBoard === "object") {
+    Object.keys(data.resourcesByBoard).forEach((boardKey) => {
+      const collection = data.resourcesByBoard[boardKey];
+      if (!Array.isArray(collection)) return;
+      const canonicalBoard = boardKey.trim().toUpperCase();
+
+      collection.forEach((item) => {
+        if (!item || typeof item !== "object") return;
+        const normalized = {
+          ...item,
+          board: item.board ? String(item.board).trim().toUpperCase() : canonicalBoard,
+        };
+        if (normalized.id && seenIds.has(normalized.id)) return;
+        if (normalized.id) seenIds.add(normalized.id);
+        merged.push(normalized);
+      });
+    });
+  }
+
+  // 2. Include existing resources without randomly assigning them a board
+  if (Array.isArray(data.resources)) {
+    data.resources.forEach((item) => {
+      if (!item || typeof item !== "object") return;
+      if (item.id && seenIds.has(item.id)) return;
+      if (item.id) seenIds.add(item.id);
+      const boards = extractItemBoards(item);
+      merged.push({
+        ...item,
+        board: boards.length > 0 ? boards[0] : null,
+      });
+    });
+  }
+
+  return merged;
 }
 
 function sendJson(res, statusCode, payload) {
@@ -174,23 +236,69 @@ async function handleApi(req, res, urlObj) {
 
   if (req.method === "GET" && pathname === "/api/resources") {
     const data = readSiteData();
+    const allResources = getAllNormalizedResources(data);
+    const boardKeys = new Set(SUPPORTED_BOARDS);
+    if (data.resourcesByBoard && typeof data.resourcesByBoard === "object") {
+      Object.keys(data.resourcesByBoard).forEach((k) => boardKeys.add(k.trim().toUpperCase()));
+    }
+    const availableBoards = Array.from(boardKeys);
+
     const grade = (searchParams.get("grade") || "").trim().toLowerCase();
+    const board = (searchParams.get("board") || "").trim().toLowerCase();
     const subject = (searchParams.get("subject") || "").trim().toLowerCase();
     const query = (searchParams.get("q") || "").trim().toLowerCase();
 
-    const items = data.resources.filter((item) => {
-      const matchGrade = !grade || grade === "all" || item.grade.toLowerCase() === grade;
-      const matchSubject = !subject || subject === "all" || item.subject.toLowerCase() === subject;
-      const matchQuery =
-        !query ||
-        item.title.toLowerCase().includes(query) ||
-        item.subject.toLowerCase().includes(query) ||
-        item.type.toLowerCase().includes(query) ||
-        item.summary.toLowerCase().includes(query);
-      return matchGrade && matchSubject && matchQuery;
+    const matchesGrade = (item) =>
+      !grade || grade === "all" || String(item.grade || "").trim().toLowerCase() === grade;
+    const matchesSubject = (item) =>
+      !subject || subject === "all" || String(item.subject || "").trim().toLowerCase() === subject;
+    const matchesQuery = (item) =>
+      !query ||
+      String(item.title || "").toLowerCase().includes(query) ||
+      String(item.subject || "").toLowerCase().includes(query) ||
+      String(item.type || "").toLowerCase().includes(query) ||
+      String(item.summary || "").toLowerCase().includes(query);
+
+    // Grade-scoped pool powers accurate per-board counts
+    const gradeScoped = allResources.filter(matchesGrade);
+    const byBoard = {};
+    availableBoards.forEach((b) => { byBoard[b] = 0; });
+    let unassignedCount = 0;
+
+    gradeScoped.forEach((item) => {
+      const itemBoards = extractItemBoards(item);
+      if (itemBoards.length === 0) {
+        unassignedCount += 1;
+      } else {
+        itemBoards.forEach((b) => {
+          byBoard[b] = (byBoard[b] || 0) + 1;
+        });
+      }
     });
 
-    return sendJson(res, 200, { items, total: items.length });
+    const byGrade = {};
+    allResources.forEach((item) => {
+      if (!item.grade) return;
+      byGrade[item.grade] = (byGrade[item.grade] || 0) + 1;
+    });
+
+    const items = gradeScoped.filter((item) => {
+      const itemBoardsLower = extractItemBoards(item).map((b) => b.toLowerCase());
+      const matchBoard = !board || board === "all" || itemBoardsLower.includes(board);
+      return matchBoard && matchesSubject(item) && matchesQuery(item);
+    });
+
+    return sendJson(res, 200, {
+      items,
+      total: items.length,
+      boards: availableBoards,
+      counts: {
+        all: gradeScoped.length,
+        byBoard,
+        unassigned: unassignedCount,
+        byGrade,
+      },
+    });
   }
 
   if (req.method === "POST" && pathname === "/api/contact") {

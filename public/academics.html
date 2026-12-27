@@ -9,8 +9,9 @@
     content="Browse grade-wise study guides, formula sheets, curriculum tracks, and the Term 2 assessment timetable."
   />
   <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/academics.css" />
 </head>
-<body>
+<body class="academics-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <div class="top-strip">
@@ -68,7 +69,7 @@
         <p class="eyebrow">Curriculum &amp; Library</p>
         <h1 class="page-title">Academics &amp; Study Resources</h1>
         <p class="lead">
-          Structured learning pathways, searchable study material served from our Node.js backend, and a clear Term 2 assessment timetable.
+          Structured learning pathways, organized study material across core subjects, and a clear Term 2 assessment timetable.
         </p>
       </div>
     </section>
@@ -78,11 +79,22 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="eyebrow">Live Library</p>
+            <p class="eyebrow">Study Library</p>
             <h2 class="section-title">Notes, formula sheets &amp; past papers</h2>
             <p class="section-header__desc">
-              Powered dynamically by <code>GET /api/resources</code> with instant grade, subject, and text filtering.
+              Filter revision guides, worksheets, and exam packs by grade, board, subject, or topic.
             </p>
+          </div>
+        </div>
+
+        <div class="selection-banner" data-selection-banner hidden>
+          <div class="selection-banner__info">
+            <span class="selection-banner__kicker">Selected</span>
+            <span data-active-selection-label style="font-weight:600;">All Grades &bull; All Boards</span>
+          </div>
+          <div class="selection-banner__actions">
+            <a class="btn btn--outline btn--sm" href="/select-class" data-change-selection-link>Change Class &amp; Board</a>
+            <button type="button" class="btn btn--dark btn--sm" data-clear-selection>Reset Filters</button>
           </div>
         </div>
 
@@ -96,6 +108,29 @@
           </div>
 
           <div class="search-controls">
+            <div class="search-field">
+              <svg class="search-field__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label class="sr-only" for="resource-search">Search resources</label>
+              <input
+                id="resource-search"
+                type="search"
+                class="input search-input"
+                placeholder="Search title, chapter, or topic..."
+                data-resource-search
+              />
+            </div>
+
+            <label class="sr-only" for="board-filter">Filter by board</label>
+            <select id="board-filter" class="select select-compact" data-resource-board>
+              <option value="all">All Boards</option>
+              <option value="SSC">SSC</option>
+              <option value="CBSE">CBSE</option>
+              <option value="ICSE">ICSE</option>
+            </select>
+
             <label class="sr-only" for="subject-filter">Filter by subject</label>
             <select id="subject-filter" class="select select-compact" data-resource-subject>
               <option value="all">All Subjects</option>
@@ -107,25 +142,16 @@
               <option value="Computer Science">Computer Science</option>
               <option value="Humanities">Humanities</option>
             </select>
-
-            <label class="sr-only" for="resource-search">Search resources</label>
-            <input
-              id="resource-search"
-              type="search"
-              class="input search-input"
-              placeholder="Search title or topic..."
-              data-resource-search
-            />
           </div>
         </div>
 
         <div class="resource-meta">
           <span data-resource-count>Loading resources...</span>
-          <span>Click <strong>Preview</strong> on any card to inspect details</span>
+          <span>Select <strong>Preview</strong> on any card for details</span>
         </div>
 
         <div class="grid-2" data-resource-grid>
-          <div class="empty-state">Loading academic resources from the server...</div>
+          <div class="empty-state">Loading academic resources...</div>
         </div>
       </div>
     </section>
@@ -137,39 +163,133 @@
           <div>
             <p class="eyebrow">Departments</p>
             <h2 class="section-title">Core academic departments</h2>
+            <p class="section-header__desc">
+              Six focused subject pillars supporting conceptual mastery and board examination readiness.
+            </p>
           </div>
         </div>
 
-        <div class="grid-3">
-          <article class="card">
-            <span class="card__index">DEPT 01</span>
-            <h3 class="card__title">Mathematics</h3>
-            <p class="card__body">Algebra, geometry, trigonometry, probability, and calculus built through graded problem sets.</p>
+        <div class="dept-layout">
+          <!-- Featured 01: Mathematics -->
+          <article class="dept-card dept-card--featured-light">
+            <div class="dept-card__top">
+              <div class="dept-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 20h16"></path>
+                  <path d="M4 20V4"></path>
+                  <path d="M7 17c2-7 5-10 10-12"></path>
+                  <circle cx="17" cy="5" r="1.5" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </div>
+              <span class="dept-card__num">01</span>
+            </div>
+            <h3 class="dept-card__title">Mathematics</h3>
+            <p class="dept-card__body">Algebra, geometry, trigonometry, probability, and calculus built through graded problem sets and step-by-step derivations.</p>
+            <div class="dept-card__topics" aria-label="Key areas">
+              <span class="dept-topic">Algebra</span>
+              <span class="dept-topic">Geometry</span>
+              <span class="dept-topic">Trigonometry</span>
+              <span class="dept-topic">Calculus</span>
+            </div>
+            <div class="dept-card__footer">
+              <a class="dept-card__link" href="#resources" data-dept-filter="Mathematics">View Mathematics notes <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
-          <article class="card">
-            <span class="card__index">DEPT 02</span>
-            <h3 class="card__title">Sciences</h3>
-            <p class="card__body">Physics, Chemistry, and Biology pairing conceptual clarity with practical lab reporting.</p>
+
+          <!-- Featured 02: Sciences -->
+          <article class="dept-card dept-card--featured-dark">
+            <div class="dept-card__top">
+              <div class="dept-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"></circle>
+                  <ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(-30 12 12)"></ellipse>
+                  <ellipse cx="12" cy="12" rx="9.5" ry="4" transform="rotate(30 12 12)"></ellipse>
+                </svg>
+              </div>
+              <span class="dept-card__num">02</span>
+            </div>
+            <h3 class="dept-card__title">Sciences</h3>
+            <p class="dept-card__body">Physics, Chemistry, and Biology pairing conceptual clarity, reaction pathways, and formula sheets with practical lab reporting.</p>
+            <div class="dept-card__topics" aria-label="Key areas">
+              <span class="dept-topic">Physics</span>
+              <span class="dept-topic">Chemistry</span>
+              <span class="dept-topic">Biology</span>
+            </div>
+            <div class="dept-card__footer">
+              <a class="dept-card__link" href="#resources" data-dept-filter="Physics">Explore Science guides <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
-          <article class="card">
-            <span class="card__index">DEPT 03</span>
-            <h3 class="card__title">Computer Science</h3>
-            <p class="card__body">Logical problem solving, Python fundamentals, data structures, and web basics.</p>
+
+          <!-- Compact 03: Computer Science -->
+          <article class="dept-card dept-card--compact">
+            <div class="dept-card__top">
+              <div class="dept-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="dept-card__num">03</span>
+            </div>
+            <h3 class="dept-card__title">Computer Science</h3>
+            <p class="dept-card__body">Logical problem solving, Python fundamentals, data structures, and web basics.</p>
+            <div class="dept-card__footer">
+              <a class="dept-card__link" href="#resources" data-dept-filter="Computer Science">View guides <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
-          <article class="card">
-            <span class="card__index">DEPT 04</span>
-            <h3 class="card__title">English &amp; Communication</h3>
-            <p class="card__body">Reading comprehension, analytical essays, literary studies, and structured presentation skills.</p>
+
+          <!-- Compact 04: English & Communication -->
+          <article class="dept-card dept-card--compact">
+            <div class="dept-card__top">
+              <div class="dept-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 5h6a4 4 0 0 1 4 4v11a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 5h-6a4 4 0 0 0-4 4v11a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <span class="dept-card__num">04</span>
+            </div>
+            <h3 class="dept-card__title">English &amp; Communication</h3>
+            <p class="dept-card__body">Reading comprehension, analytical essays, literary studies, and presentation skills.</p>
+            <div class="dept-card__footer">
+              <a class="dept-card__link" href="#resources" data-dept-filter="English">View worksheets <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
-          <article class="card">
-            <span class="card__index">DEPT 05</span>
-            <h3 class="card__title">Humanities</h3>
-            <p class="card__body">History, geography, civics, and economics framed around primary sources and critical context.</p>
+
+          <!-- Compact 05: Humanities -->
+          <article class="dept-card dept-card--compact">
+            <div class="dept-card__top">
+              <div class="dept-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+              </div>
+              <span class="dept-card__num">05</span>
+            </div>
+            <h3 class="dept-card__title">Humanities</h3>
+            <p class="dept-card__body">History, geography, civics, and economics framed around primary sources and context.</p>
+            <div class="dept-card__footer">
+              <a class="dept-card__link" href="#resources" data-dept-filter="Humanities">View timelines <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
-          <article class="card">
-            <span class="card__index">DEPT 06</span>
-            <h3 class="card__title">College Guidance</h3>
-            <p class="card__body">Stream selection workshops, portfolio reviews, entrance exam calendars, and mentor hours.</p>
+
+          <!-- Compact 06: College Guidance -->
+          <article class="dept-card dept-card--compact">
+            <div class="dept-card__top">
+              <div class="dept-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+                  <path d="M6 12.5V17c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4.5"></path>
+                </svg>
+              </div>
+              <span class="dept-card__num">06</span>
+            </div>
+            <h3 class="dept-card__title">College Guidance</h3>
+            <p class="dept-card__body">Stream selection workshops, portfolio reviews, entrance calendars, and mentor hours.</p>
+            <div class="dept-card__footer">
+              <a class="dept-card__link" href="/about#contact">Ask a mentor <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </article>
         </div>
       </div>

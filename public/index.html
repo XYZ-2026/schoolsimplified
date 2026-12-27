@@ -103,8 +103,8 @@
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <a class="btn btn--outline" href="#boards">Select Class &amp; Board</a>
-            <a class="btn btn--outline" href="#classes">Choose Class &amp; Board</a>
+            <a class="btn btn--outline" href="/select-class">Select Class &amp; Board</a>
+            <a class="btn btn--outline" href="/select-class">Choose Class &amp; Board</a>
           </div>
 
           <dl class="hero-facts" aria-label="Portal highlights">
@@ -202,7 +202,6 @@
               </svg>
               Upcoming Dates
             </h3>
-            <span class="status-pill" data-events-pill>Verified Feed</span>
             <span class="status-pill" data-events-pill>Term 2</span>
           </div>
 
@@ -609,10 +608,9 @@
             <h2 class="home-section-title" id="classes-heading">Choose your class level</h2>
             <p class="home-section-desc">
               Select a grade to focus revision notes, formula sheets, and past papers. Pair your selection with an
-              education board below.
+              education board on the next step.
             </p>
           </div>
-          <a class="arrow-link" href="#boards">Select board <span aria-hidden="true">&darr;</span></a>
         </div>
 
         <div class="class-cards-grid" role="group" aria-label="Select class or grade" data-grade-selector data-reveal>
@@ -657,116 +655,13 @@
             <span class="class-card__meta">Chemistry &bull; Mathematics</span>
           </button>
         </div>
-      </div>
-    </section>
 
-    <!-- 6c. Dedicated Education Board Selection (3 Horizontal Cards) -->
-    <section class="home-boards" id="boards" aria-labelledby="boards-heading">
-      <div class="container">
-        <div class="home-section-header" data-reveal>
-          <div>
-            <p class="home-eyebrow">Board Selection</p>
-            <h2 class="home-section-title" id="boards-heading">Choose your education board</h2>
-            <p class="home-section-desc">
-              Select SSC, CBSE, or ICSE alongside your chosen class level to filter matching study resources from the live portal library.
-            </p>
-          </div>
-          <div class="boards-header-actions">
-            <span class="selector-badge" data-board-status>3 boards</span>
-            <button type="button" class="selector-reset" data-show-all-boards hidden>All Boards</button>
-          </div>
-        </div>
-
-        <div class="board-cards-grid" role="group" aria-label="Select education board" data-board-selector data-reveal>
-          <!-- 01 – SSC -->
-          <button type="button" class="board-select-card" data-select-board="ssc" aria-pressed="false">
-            <div class="board-select-card__visual board-select-card__visual--light">
-              <span class="board-select-card__num" aria-hidden="true">01</span>
-              <svg class="board-select-card__art" viewBox="0 0 120 100" fill="none" aria-hidden="true">
-                <rect x="20" y="16" width="58" height="68" rx="9" fill="#ffffff" stroke="#0a0a0a" stroke-width="2.6"></rect>
-                <line x1="32" y1="34" x2="64" y2="34" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"></line>
-                <line x1="32" y1="46" x2="60" y2="46" stroke="#c8102e" stroke-width="4" stroke-linecap="round"></line>
-                <line x1="32" y1="58" x2="54" y2="58" stroke="#e4e4e7" stroke-width="4" stroke-linecap="round"></line>
-                <path d="M84 18h14a4 4 0 0 1 4 4v50l-11-7-11 7V22a4 4 0 0 1 4-4z" fill="#c8102e"></path>
-              </svg>
-              <span class="board-select-card__state" data-board-pill="ssc">Select</span>
-            </div>
-            <div class="board-select-card__body">
-              <span class="board-select-card__kicker">01 &bull; Academic Board</span>
-              <h3 class="board-select-card__title">SSC</h3>
-              <p class="board-select-card__desc">
-                Secondary School Certificate track designed for core concept clarity, structured chapter notes, and guided exam preparation.
-              </p>
-              <div class="board-select-card__footer">
-                <span class="board-select-card__count" data-board-count="ssc">00 resources tagged</span>
-                <span class="board-select-card__action" data-board-action="ssc">Select SSC <span aria-hidden="true">&rarr;</span></span>
-              </div>
-            </div>
-          </button>
-
-          <!-- 02 – CBSE -->
-          <button type="button" class="board-select-card" data-select-board="cbse" aria-pressed="false">
-            <div class="board-select-card__visual board-select-card__visual--red">
-              <span class="board-select-card__num" aria-hidden="true">02</span>
-              <svg class="board-select-card__art" viewBox="0 0 120 100" fill="none" aria-hidden="true">
-                <circle cx="62" cy="50" r="34" fill="#ffffff" stroke="#f2c6ce" stroke-width="2"></circle>
-                <circle cx="62" cy="50" r="22" fill="#fdf2f4" stroke="#c8102e" stroke-width="2.6"></circle>
-                <path d="M62 28L76 68H48L62 28Z" fill="#0a0a0a"></path>
-                <circle cx="62" cy="48" r="4" fill="#ffffff"></circle>
-                <line x1="28" y1="74" x2="96" y2="74" stroke="#0a0a0a" stroke-width="2.6" stroke-linecap="round"></line>
-              </svg>
-              <span class="board-select-card__state" data-board-pill="cbse">Select</span>
-            </div>
-            <div class="board-select-card__body">
-              <span class="board-select-card__kicker">02 &bull; Academic Board</span>
-              <h3 class="board-select-card__title">CBSE</h3>
-              <p class="board-select-card__desc">
-                Central Board of Secondary Education track aligned with progressive syllabus pacing, formula sheets, and board-style practice.
-              </p>
-              <div class="board-select-card__footer">
-                <span class="board-select-card__count" data-board-count="cbse">00 resources tagged</span>
-                <span class="board-select-card__action" data-board-action="cbse">Select CBSE <span aria-hidden="true">&rarr;</span></span>
-              </div>
-            </div>
-          </button>
-
-          <!-- 03 – ICSE -->
-          <button type="button" class="board-select-card board-select-card--dark" data-select-board="icse" aria-pressed="false">
-            <div class="board-select-card__visual board-select-card__visual--dark">
-              <span class="board-select-card__num" aria-hidden="true">03</span>
-              <svg class="board-select-card__art" viewBox="0 0 120 100" fill="none" aria-hidden="true">
-                <path d="M62 14L92 26V50C92 67 78 79 62 86C46 79 32 67 32 50V26L62 14Z" fill="#18181b" stroke="#ffffff" stroke-width="2.4"></path>
-                <path d="M62 24L82 32V50C82 62 72 71 62 76C52 71 42 62 42 50V32L62 24Z" fill="#c8102e"></path>
-                <polyline points="53,50 59,56 72,43" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></polyline>
-              </svg>
-              <span class="board-select-card__state" data-board-pill="icse">Select</span>
-            </div>
-            <div class="board-select-card__body">
-              <span class="board-select-card__kicker">03 &bull; Academic Board</span>
-              <h3 class="board-select-card__title">ICSE</h3>
-              <p class="board-select-card__desc">
-                Indian Certificate of Secondary Education track supporting analytical mastery, detailed subject coverage, and written depth.
-              </p>
-              <div class="board-select-card__footer">
-                <span class="board-select-card__count" data-board-count="icse">00 resources tagged</span>
-                <span class="board-select-card__action" data-board-action="icse">Select ICSE <span aria-hidden="true">&rarr;</span></span>
-              </div>
-            </div>
-          </button>
-        </div>
-
-        <div class="selection-bar" data-reveal>
-          <p class="selector-summary" role="status" aria-live="polite" data-selection-summary>
-            Showing <strong>8</strong> of <strong>8</strong> resources &bull; All Classes &bull; All Boards
-          </p>
-          <div class="selection-bar__actions">
-            <a class="arrow-link" href="/academics#resources">Open full library <span aria-hidden="true">&rarr;</span></a>
-            <button type="button" class="selector-reset" data-selection-reset hidden>Reset selection</button>
-          </div>
-        </div>
-
-        <div class="selector-results-grid" data-selection-results data-reveal>
-          <div class="selector-loading">Loading study resources from the library&hellip;</div>
+        <div class="selection-page-actions" data-home-class-continue-bar hidden>
+          <p class="selection-status" role="status" aria-live="polite" data-home-class-selected-label></p>
+          <a class="btn btn--primary" href="/select-board" data-home-class-continue-link>
+            <span>Continue</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1050,9 +945,8 @@
             <li><a href="/academics#resources">Resource Library</a></li>
             <li><a href="/academics#schedule">Exam Schedule</a></li>
             <li><a href="#pathways">Academic Pathways</a></li>
-            <li><a href="#boards">Education Boards</a></li>
             <li><a href="#classes">Class &amp; Grade Selection</a></li>
-            <li><a href="#boards">Board Selection</a></li>
+            <li><a href="/select-board">Board Selection</a></li>
             <li><a href="#announcements">Notice Board</a></li>
             <li><a href="/about#faq">FAQs</a></li>
           </ul>
@@ -1296,6 +1190,25 @@
           selectionReset.hidden = selectedGrade === "all" && selectedBoard === "all";
         }
 
+        /* Show inline Continue → button below homepage grade cards only for Grade 9–12 */
+        var homeContinueBar = document.querySelector("[data-home-class-continue-bar]");
+        var homeContinueLabel = document.querySelector("[data-home-class-selected-label]");
+        var homeContinueLink = document.querySelector("[data-home-class-continue-link]");
+        var hasSpecificGrade = selectedGrade !== "all" && /^grade\s+(9|10|11|12)$/.test(selectedGrade);
+        if (homeContinueBar) {
+          homeContinueBar.hidden = !hasSpecificGrade;
+        }
+        if (hasSpecificGrade) {
+          var nextBoardParams = new URLSearchParams();
+          nextBoardParams.set("grade", activeGradeLabel);
+          if (homeContinueLabel) {
+            homeContinueLabel.innerHTML = "Selected: <strong>" + escapeHtml(activeGradeLabel) + "</strong>";
+          }
+          if (homeContinueLink) {
+            homeContinueLink.setAttribute("href", "/select-board?" + nextBoardParams.toString());
+          }
+        }
+
         if (selectionResults) {
           if (!allResources.length) {
             selectionResults.innerHTML =
@@ -1359,6 +1272,16 @@
           if (!btn) return;
           selectedGrade = btn.getAttribute("data-select-grade") || "all";
           renderSelectorState();
+        });
+      }
+
+      var homeContinueLinkEl = document.querySelector("[data-home-class-continue-link]");
+      if (homeContinueLinkEl) {
+        homeContinueLinkEl.addEventListener("click", function () {
+          if (selectedGrade !== "all") {
+            var gLabel = selectedGrade.replace(/\b\w/g, function (c) { return c.toUpperCase(); });
+            try { sessionStorage.setItem("ss_selected_grade", gLabel); } catch { /* ignore */ }
+          }
         });
       }
 
