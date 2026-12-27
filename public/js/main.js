@@ -103,6 +103,8 @@
   const subjectSelect = document.querySelector("[data-resource-subject]");
   const boardSelect = document.querySelector("[data-resource-board]");
   const gradeButtons = document.querySelectorAll("[data-grade-filter]");
+  const subjectTileButtons = document.querySelectorAll("[data-subject-tile]");
+  const categoryButtons = document.querySelectorAll("[data-category-filter]");
   const selectionBanner = document.querySelector("[data-selection-banner]");
   const activeSelectionLabel = document.querySelector("[data-active-selection-label]");
   const changeSelectionLink = document.querySelector("[data-change-selection-link]");
@@ -163,7 +165,78 @@
   let activeBoard = initialParams.has("board")
     ? normalizeBoard(initialParams.get("board"))
     : normalizeBoard(readStored(STORAGE_BOARD));
+  let activeCategory = "all";
+  let fetchedResources = [];
   let lastResources = [];
+
+  function classifyResourceCategory(typeStr) {
+    const t = String(typeStr || "").trim().toLowerCase();
+    if (t.includes("past paper") || t.includes("pyq") || t.includes("previous year")) return "pyqs";
+    if (t.includes("sample paper")) return "sample";
+    if (t.includes("worksheet") || t.includes("practice")) return "practice";
+    return "notes";
+  }
+
+  function getSubjectCode(subject) {
+    const map = {
+      Mathematics: "M",
+      Physics: "P",
+      Chemistry: "C",
+      Biology: "B",
+      English: "E",
+      "Computer Science": "CS",
+      Humanities: "H",
+    };
+    return map[subject] || String(subject || "S").slice(0, 2).toUpperCase();
+  }
+
+  function buildDocThumbnailSvg(item) {
+    const code = escapeHtml(getSubjectCode(item.subject));
+    const cat = classifyResourceCategory(item.type);
+    const barFill = cat === "pyqs" ? "#0a0a0a" : "#c8102e";
+    const accentBg = cat === "pyqs" ? "#f4f4f5" : "#fdf2f4";
+    return `
+      <svg viewBox="0 0 56 70" fill="none" aria-hidden="true">
+        <rect width="56" height="70" fill="#ffffff" />
+        <rect width="56" height="16" fill="${barFill}" />
+        <text x="8" y="11.5" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="8.5" font-weight="800" fill="#ffffff">${code}</text>
+        <circle cx="46" cy="8" r="2.2" fill="rgba(255,255,255,0.65)" />
+        <rect x="8" y="24" width="32" height="3.5" rx="1.75" fill="#0a0a0a" />
+        <rect x="8" y="32" width="40" height="2.6" rx="1.3" fill="#e4e4e7" />
+        <rect x="8" y="38.5" width="36" height="2.6" rx="1.3" fill="#e4e4e7" />
+        <rect x="8" y="45" width="28" height="2.6" rx="1.3" fill="#e4e4e7" />
+        <rect x="8" y="54" width="22" height="8" rx="3" fill="${accentBg}" />
+        <text x="19" y="59.8" text-anchor="middle" font-family="Inter, sans-serif" font-size="5.5" font-weight="700" fill="${barFill}">PDF</text>
+      </svg>`;
+  }
+
+  function syncSubjectTilesUI() {
+    const current = subjectSelect ? subjectSelect.value : "all";
+    subjectTileButtons.forEach((btn) => {
+      const val = btn.getAttribute("data-subject-tile") || "all";
+      const active = val === current;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+  }
+
+  function updateCategoryTabsUI(items) {
+    const counts = { all: items.length, notes: 0, pyqs: 0, sample: 0, practice: 0 };
+    items.forEach((item) => {
+      const key = classifyResourceCategory(item.type);
+      counts[key] = (counts[key] || 0) + 1;
+    });
+    Object.keys(counts).forEach((key) => {
+      const el = document.querySelector(`[data-cat-count="${key}"]`);
+      if (el) el.textContent = String(counts[key]);
+    });
+    categoryButtons.forEach((btn) => {
+      const key = btn.getAttribute("data-category-filter") || "all";
+      const active = key === activeCategory;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+  }
 
   function syncSelectionUI() {
     gradeButtons.forEach((b) => {
@@ -241,59 +314,84 @@
       const scopeParts = [];
       if (activeGrade !== "all") scopeParts.push(activeGrade);
       if (activeBoard !== "all") scopeParts.push(activeBoard);
+      if (activeCategory !== "all") {
+        const catNames = {
+          notes: "Notes",
+          pyqs: "Previous Year Questions",
+          sample: "Sample Papers",
+          practice: "Practice Questions",
+        };
+        scopeParts.push(catNames[activeCategory] || activeCategory);
+      }
       const scope = scopeParts.length ? ` (${scopeParts.join(" · ")})` : "";
       resourceCount.textContent = `Showing ${items.length} ${items.length === 1 ? "resource" : "resources"}${scope}`;
     }
 
     if (items.length === 0) {
-      const boardMsg = activeBoard !== "all"
-        ? `No resources are tagged for ${escapeHtml(activeBoard)}${activeGrade !== "all" ? ` (${escapeHtml(activeGrade)})` : ""} yet.`
-        : "Try clearing your search term or selecting a different grade, board, or subject.";
+      let emptyMsg = "Try clearing your search term or selecting a different grade, board, subject, or category.";
+      if (activeBoard !== "all") {
+        emptyMsg = `No resources are tagged for ${escapeHtml(activeBoard)}${activeGrade !== "all" ? ` (${escapeHtml(activeGrade)})` : ""} yet.`;
+      } else if (activeCategory !== "all") {
+        emptyMsg = "No resources are currently published in this category for the selected filters.";
+      }
       const boardAction = activeBoard !== "all"
         ? `<button type="button" class="btn btn--primary btn--sm" data-empty-show-all-boards style="margin-right:8px;">Show All Boards</button>`
+        : "";
+      const categoryAction = activeCategory !== "all" && activeBoard === "all"
+        ? `<button type="button" class="btn btn--primary btn--sm" data-empty-show-all-cats style="margin-right:8px;">Show All Materials</button>`
         : "";
       resourceGrid.innerHTML = `
         <div class="empty-state">
           <p style="margin:0 0 8px;color:#0a0a0a;font-weight:600;">No matching resources found</p>
-          <p style="margin:0 0 16px;font-size:14px;">${boardMsg}</p>
+          <p style="margin:0 0 16px;font-size:14px;">${emptyMsg}</p>
           <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;">
             ${boardAction}
+            ${categoryAction}
             <a class="btn btn--outline btn--sm" href="/select-board${activeGrade !== "all" ? `?grade=${encodeURIComponent(activeGrade)}` : ""}">Change Board</a>
           </div>
         </div>`;
       return;
     }
 
-    resourceGrid.innerHTML = items
+    resourceGrid.innerHTML = `<ul class="res-doc-list">${items
       .map((item) => {
         const boardBadges = getItemBoards(item)
-          .map((b) => `<span class="badge badge--board">${escapeHtml(b)}</span>`)
+          .map((b) => `<span class="res-row__tag res-row__tag--board">${escapeHtml(b)}</span>`)
           .join("");
         return `
-        <article class="card">
-          <div class="res-card__top">
-            <div class="res-card__badges">
-              <span class="badge badge--red">${escapeHtml(item.grade)}</span>
+        <li class="res-doc-row">
+          <div class="res-doc-thumb">${buildDocThumbnailSvg(item)}</div>
+          <div class="res-doc-body">
+            <div class="res-doc-head">
+              <span class="res-row__tag">${escapeHtml(item.grade)}</span>
               ${boardBadges}
+              <span class="res-row__tag res-row__tag--type">${escapeHtml(item.type)}</span>
             </div>
-            <span class="res-card__date">${escapeHtml(item.updated)}</span>
-          </div>
-          <h3 class="card__title">${escapeHtml(item.title)}</h3>
-          <p class="card__body">${escapeHtml(item.summary)}</p>
-          <div class="card__footer">
-            <span class="res-card__meta">
-              <span class="res-card__subject">${escapeHtml(item.subject)}</span>
+            <h3 class="res-doc-title">${escapeHtml(item.title)}</h3>
+            <p class="res-row__summary">${escapeHtml(item.summary)}</p>
+            <div class="res-row__meta">
+              <span class="res-row__subject">${escapeHtml(item.subject)}</span>
               <span aria-hidden="true">&bull;</span>
               <span>${escapeHtml(item.format)}</span>
-            </span>
-            <button type="button" class="res-card__preview-btn" data-preview-id="${escapeHtml(item.id)}">
-              <span>Preview</span>
-              <span aria-hidden="true">&rarr;</span>
-            </button>
+              <span aria-hidden="true">&bull;</span>
+              <span>Updated ${escapeHtml(item.updated)}</span>
+            </div>
           </div>
-        </article>`;
+          <button type="button" class="res-row__action" data-preview-id="${escapeHtml(item.id)}">
+            <span>Preview</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </li>`;
       })
-      .join("");
+      .join("")}</ul>`;
+  }
+
+  function applyCategoryFilterAndRender() {
+    updateCategoryTabsUI(fetchedResources);
+    const visible = activeCategory === "all"
+      ? fetchedResources
+      : fetchedResources.filter((item) => classifyResourceCategory(item.type) === activeCategory);
+    renderResources(visible);
   }
 
   function updateBoardDropdownCounts(counts) {
@@ -320,7 +418,8 @@
       if (!res.ok) throw new Error("Failed to load resources");
       const data = await res.json();
       updateBoardDropdownCounts(data.counts);
-      renderResources(data.items || []);
+      fetchedResources = data.items || [];
+      applyCategoryFilterAndRender();
     } catch {
       resourceGrid.innerHTML = `<div class="empty-state">Unable to load resources right now. Ensure the Node.js server is running.</div>`;
     }
@@ -350,16 +449,37 @@
       clearSelectionBtn.addEventListener("click", () => {
         activeGrade = "all";
         activeBoard = "all";
+        activeCategory = "all";
         if (subjectSelect) subjectSelect.value = "all";
         if (searchInput) searchInput.value = "";
         syncSelectionUI();
+        syncSubjectTilesUI();
         fetchResources();
       });
     }
 
     if (subjectSelect) {
-      subjectSelect.addEventListener("change", fetchResources);
+      subjectSelect.addEventListener("change", () => {
+        syncSubjectTilesUI();
+        fetchResources();
+      });
     }
+
+    subjectTileButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const subject = btn.getAttribute("data-subject-tile") || "all";
+        if (subjectSelect) subjectSelect.value = subject;
+        syncSubjectTilesUI();
+        fetchResources();
+      });
+    });
+
+    categoryButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCategory = btn.getAttribute("data-category-filter") || "all";
+        applyCategoryFilterAndRender();
+      });
+    });
 
     if (searchInput) {
       let timer;
@@ -376,6 +496,11 @@
         fetchResources();
         return;
       }
+      if (e.target.closest("[data-empty-show-all-cats]")) {
+        activeCategory = "all";
+        applyCategoryFilterAndRender();
+        return;
+      }
       const trigger = e.target.closest("[data-preview-id]");
       if (!trigger) return;
       const id = trigger.getAttribute("data-preview-id");
@@ -388,6 +513,7 @@
         const subject = link.getAttribute("data-dept-filter");
         if (subjectSelect && subject) {
           subjectSelect.value = subject;
+          syncSubjectTilesUI();
           fetchResources();
         }
       });
