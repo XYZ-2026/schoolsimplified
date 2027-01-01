@@ -1,0 +1,11 @@
+.auth-state {
+  padding: 16px;
+  background: var(--soft);
+  border-left: 3px solid var(--color-primary);
+  font-size: .9375rem;
+  text-align: left;
+}
+.auth-state.success { border-color: var(--color-text); font-weight: 600; }
+.auth-state.success::before { content: "✓ "; }
+.auth-state.loading { display: flex; align-items: center; color: var(--color-text); }
+.auth-state.loading::before { flex: none; }

@@ -10,6 +10,7 @@ node_modules/
 data/submissions/
 
 # Logs
+logs/
 *.log
 npm-debug.log*
 
@@ -19,3 +20,28 @@ Thumbs.db
 .vscode/
 .idea/
 
+
+# Local settings and Firebase Admin keys
+.env.*
+!.env.example
+Firebase Creds
+*firebase-adminsdk*.json
+*firebase-admin*.json
+*serviceAccount*.json
+*service-account*.json
+*service_account*.json
+*.pem
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*~
+/data/development/
+/public/vendor/firebase-auth.mjs*
+.firebase/
+*-debug.log*
+application_default_credentials.json
+/build/firebase-auth-emulator.mjs*

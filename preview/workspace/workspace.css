@@ -1,0 +1,162 @@
+@import url("/css/student.css");
+/* Resource management */
+.admin #sidebar { background: var(--color-text); color: white; border: 0; }
+.admin #sidebar .brand span, .admin .compact #sidebar .brand::before { color: #ff526a; }
+.admin #sidebar nav > :hover { background: #282828; }
+.admin #sidebar nav [aria-current] { background: var(--color-primary); color: white; }
+.admin #sidebar nav + nav { border-color: #444; }
+.admin .student-site { margin-left: auto; font-size: .875rem; font-weight: 600; }
+.admin .bottom > * { font-size: .75rem; text-align: center; }
+.admin .bottom > * span { line-height: 1.15; }
+.admin main { max-width: 1440px; }
+.admin .feedback:empty { display: none; }
+.admin .feedback { border-left: 3px solid var(--color-primary); background: var(--soft); padding: 8px 16px; }
+#workspace { gap: 24px; grid-template-columns: minmax(0, 1fr); }
+#workspace:focus { outline: none; }
+.filter-bar { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.toggle-filters { display: none; }
+#filter-options { display: contents; }
+@container (max-width: 559px) {
+  .filter-bar { grid-template-columns: 1fr auto; align-items: end; }
+  .toggle-filters { display: flex; }
+  #filter-options { display: grid; grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; }
+  .toggle-filters[aria-expanded=false] + #filter-options { display: none; }
+}
+.filter-bar .field { font-size: .875rem; }
+.filter-bar input, .filter-bar select { font-size: .9375rem; min-height: 40px; }
+#data { font-size: .9375rem; display: grid; gap: 16px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.reset { font-weight: 600; color: var(--color-primary); }
+table { display: block; border-spacing: 0; text-align: left; width: 100%; font-size: .875rem; }
+thead { display: none; }
+tbody { display: grid; gap: 16px; }
+tr { display: grid; gap: 8px; padding: 16px; border: 1px solid; border-radius: var(--radius-default); }
+td a { color: var(--color-text); }
+td:first-child { font-size: 1rem; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+td[data-label] { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+td[data-label]::before { content: attr(data-label); margin-right: auto; color: var(--color-text-muted); }
+td small { font-size: .8125rem; }
+td:first-child small { display: block; }
+td .row { flex-wrap: nowrap; gap: 0; }
+td .icon-button { min-width: 36px; padding: 8px; }
+td .icon-button:hover { background: var(--soft); }
+td .icon { width: 18px; }
+.badge { display: inline-flex; align-items: center; gap: 8px; font-size: .8125rem; font-weight: 600; white-space: nowrap; }
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #999; }
+.status-1 { color: var(--color-primary); }
+.status-1::before { background: currentColor; }
+.status-2::before { background: var(--color-text); }
+.status-3 { color: var(--color-text-muted); }
+.status-3::before { background: white; border: 1px solid; }
+.editor textarea {
+  font: inherit;
+  font-weight: 400;
+  font-size: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-default);
+  resize: vertical;
+  min-width: 0;
+  padding: 8px 16px;
+}
+.editor .card { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+#review { width: min(640px, 92%); overflow-wrap: anywhere; }
+#review h2:focus { outline: none; }
+#review .fields, .admin dl.fields { grid-template-columns: repeat(auto-fit, minmax(min(100%, 128px), 1fr)); }
+#review .row { position: sticky; bottom: 0; background: white; padding-top: 8px; }
+#review .row { justify-content: flex-end; }
+#charts .panels { align-items: stretch; }
+#charts .card { align-content: start; gap: 24px; }
+#charts .card:nth-child(2) progress { accent-color: var(--color-text); }
+#charts .card:nth-child(2) progress::-webkit-progress-value { background: var(--color-text); }
+@container (min-width: 560px) {
+  .filter-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  tbody { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@container (min-width: 880px) {
+  .editor { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .editor > :is(small, .feedback, .row, section:last-of-type) { grid-column: 1 / -1; }
+  .editor .card { align-content: start; }
+  .editor .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  table { display: table; table-layout: fixed; border-block: 1px solid var(--color-border); }
+  thead { display: table-header-group; background: var(--soft); }
+  tbody { display: table-row-group; }
+  tr { display: table-row; }
+  th, td, td[data-label], td:first-child { display: table-cell; padding: 8px; font-size: .875rem; border-bottom: 1px solid var(--line); }
+  th { padding-block: 8px; }
+  tbody tr:last-child td { border-bottom: 0; }
+  td small { display: block; margin-top: 4px; }
+  td[data-label]::before { display: none; }
+  th:first-child { width: 24%; }
+  th:nth-child(2) { width: 15%; }
+  th:nth-child(3) { width: 20%; }
+  th:last-child { width: 128px; }
+  td:last-child .row { justify-content: flex-end; }
+  th:last-child { text-align: right; padding-right: 16px; }
+}
+@container (min-width: 1000px) {
+  .filter-bar { grid-template-columns: 1.6fr repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+  .admin main { padding-block: 24px; gap: 16px; }
+  #workspace { gap: 16px; }
+}
+@media (max-width: 599px) {
+  .admin main { padding-top: 24px; }
+  .editor .card { padding: 16px; }
+  .admin h1 { font-size: 1.625rem; }
+  .filter-bar { gap: 8px 16px; }
+  .filter-bar input { padding-inline: 8px; }
+}
+
+/* Management workspace */
+.admin #sidebar nav > * { border-radius: var(--radius-default); }
+.admin #sidebar nav [aria-current]::before { background: white; }
+.filter-bar :is(input, select), .badge, .toggle-filters { border-radius: var(--radius-pill); }
+.filter-bar input { background: var(--soft); }
+.filter-bar input:focus { background: white; }
+.badge { padding: 4px 8px; background: #f2f2f2; gap: 6px; font-size: .75rem; }
+.status-1 { background: var(--tint); }
+.status-2 { background: var(--color-text); color: white; }
+.status-2::before { background: white; }
+.status-3 { background: white; box-shadow: inset 0 0 0 1px var(--line); }
+tbody tr { transition: background-color var(--quick); }
+tbody tr:is(:hover, :focus-within) { background: #fff8f9; }
+.admin .editor .card, #charts .card, .admin .panels .card { border-radius: var(--radius-card); }
+#review .row { border-top: 1px solid var(--line); }
+#charts .meter { gap: 10px; }
+#charts progress { height: 10px; }
+@container (max-width: 879px) {
+  tbody tr { border-radius: var(--radius-card); box-shadow: var(--shadow-low); }
+}
+@container (min-width: 880px) {
+  table { border: 1px solid var(--color-border); border-radius: var(--radius-card); box-shadow: var(--shadow-low); }
+  thead { background: transparent; }
+  th { background: var(--soft); padding-block: 12px; }
+  th:first-child { border-top-left-radius: var(--radius-card); }
+  th:last-child { border-top-right-radius: var(--radius-card); }
+  th:first-child, td:first-child { padding-left: 16px; }
+  th:nth-child(4) { width: 112px; }
+}
+.admin { --choice-radius: 12px; --panel: #fff5f6; }
+.admin .field, .admin #filter-options { min-width: 0; }
+.admin .filter-bar .choice { border-radius: var(--radius-pill); min-height: 40px; }
+.admin :is(td, dd, h2, p) { overflow-wrap: anywhere; }
+.admin .editor [name=documentUrl] { width: 20px; min-height: 20px; accent-color: var(--color-primary); }
+.admin .toast { top: calc(8px + env(safe-area-inset-top)); bottom: auto; }
+.admin .filter-bar .choice > .icon:first-child { display: none; }
+.admin .dropzone {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--soft);
+}
+.admin .dropzone input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.admin .dropzone .icon { width: 48px; height: 48px; padding: 12px; border-radius: 50%; color: var(--color-primary); background: var(--tint); }
+.admin .dropzone:is(:hover, :focus-within, .dragging) { background: var(--tint); border-color: var(--color-primary); }
+.admin #document [hidden] { display: none; }
+.admin #document .filename { overflow-wrap: anywhere; }
+.admin #document a { color: var(--color-primary); }

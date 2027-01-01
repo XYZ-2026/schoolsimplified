@@ -1,0 +1,88 @@
+.access { background: var(--color-background); }
+.access-header, .between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.access-header {
+  min-height: 72px;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.access a, .edit { font-weight: 600; text-decoration: none; }
+.access .brand { font-weight: 750; font-size: clamp(1.15rem, 4vw, 1.5rem); }
+.access-header > a:last-child { font-size: .875rem; color: var(--color-text); }
+.access a:hover, .edit:hover { text-decoration: underline; }
+.access-main {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  grid-template-columns: minmax(0, 456px);
+  gap: 48px;
+  max-width: 1168px;
+  padding: 24px 16px;
+}
+.books { display: none; }
+.access-card { gap: 24px; padding: 24px 16px; }
+.access-card fieldset { padding: 0; margin: 0; border: none; }
+.access-card h1 { font-size: clamp(1.625rem, 3vw, 2rem); }
+.access-card h1:focus { outline: none; }
+.intro p { margin-top: 8px; font-size: .9375rem; color: var(--color-text-muted); }
+.access-card .field { font-size: .9375rem; }
+.access-card input, .access-card select { font-size: 1rem; }
+.access-card small { font-weight: 400; }
+.access-card .button { min-height: 48px; font-size: 1rem; }
+.access-card a.button { color: white; }
+.access-card button.secondary:disabled { opacity: 1; color: var(--color-text-muted); border-color: #bbb; }
+.entry { position: relative; }
+.entry:has(.reveal) input { padding-right: 48px; }
+.reveal { position: absolute; inset: 4px 4px 4px auto; }
+.check { display: flex; align-items: flex-start; gap: 8px; font-size: .875rem; }
+.check input { width: 18px; height: 18px; min-height: 0; margin: 2px 0 0; accent-color: var(--color-primary); flex: none; }
+.between, .center { font-size: .875rem; }
+.center { text-align: center; }
+.separator { display: flex; align-items: center; gap: 16px; color: var(--color-text-muted); font-size: .875rem; }
+.separator::before, .separator::after { content: ""; height: 1px; flex: 1; background: var(--line); }
+.response { display: grid; gap: 16px; }
+.step-label, .edit { color: var(--color-primary); font-weight: 600; }
+.step-label { font-size: .875rem; }
+progress { display: block; width: 100%; height: 4px; margin: 8px 0 24px; border: none; accent-color: var(--color-primary); }
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--color-primary); }
+.navigation { margin-top: 8px; }
+.navigation .button { flex: 1; }
+.review { margin: 0; }
+.review div { padding: 16px 0; display: grid; grid-template-columns: 40% 1fr; gap: 8px; border-bottom: 1px solid var(--line); }
+.review dt { color: var(--color-text-muted); }
+.review dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+@media (min-width: 520px) {
+  .access-header { padding-inline: 5vw; }
+  .access-card { padding: 32px; }
+  .access-main { min-height: calc(100svh - 72px); padding: 40px 24px; }
+}
+@media (min-width: 920px) {
+  .access-main { grid-template-columns: minmax(0, 488px) minmax(408px, 472px); gap: 8%; }
+  .books { display: block; width: 100%; }
+  .access-header > a:last-child { font-size: 1rem; }
+}
+
+.access-card { box-shadow: var(--shadow-overlay); border-radius: var(--radius-feature); }
+.access-header { box-shadow: 0 3px 12px #11111105; }
+.access-card .intro { line-height: 1.6; }
+.access-card input:not([type=checkbox]), .access-card select { background: #fafafa; }
+.access-card :is(input, select):focus { background: white; }
+.access-card .reveal { color: #555; background: transparent; }
+.access-card .reveal:is(:hover, :focus-visible), .entry input[type=text] + .reveal { background: var(--tint); color: var(--color-primary); }
+.access-card .step-label { display: inline-block; border-radius: var(--radius-pill); padding: 4px 12px; background: var(--tint); }
+.access-card progress { height: 6px; margin-top: 12px; }
+.access-card .auth-state { border-radius: 0 var(--radius-default) var(--radius-default) 0; }
+.books {
+  padding: 5%;
+  background: radial-gradient(circle, var(--tint) 0 56%, transparent 56.3% 61%, #c8102e20 61.2% 61.5%, transparent 61.7%);
+  filter: drop-shadow(0 12px 12px #1111110a);
+}
+@media (max-width: 519px) {
+  .access-card { border-radius: var(--radius-card); gap: 20px; }
+}
