@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" fill="#fff" stroke="#111" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+  <title>Open notebook on a stack of textbooks</title>
+  <path fill="#f5f5f5" stroke="none" d="M14 298l228-81 241 77-176 121z"/>
+  <g transform="translate(15 4)">
+    <path d="M40 278l136-95 265 70v42l-134 96-266-73q-18-8-1-40"/>
+    <path d="M310 352l131-95v34l-131 94z"/>
+    <path stroke-width="1.3" d="M314 363l105-75m-73 64 89-64"/>
+    <path d="M40 278l266 73q-13 20 1 40l-266-73q-20-12-1-40z"/>
+    <path d="M68 286q-14 18-2 38m9-36q-14 18-2 38m194 15q-13 18-2 38"/>
+    <path d="M109 313l111 31" stroke-width="5"/>
+  </g>
+  <path fill="#c8102e" d="M91 237l141-86 219 66v37L312 348 87 280q-18-15 4-43z"/>
+  <path d="M315 309l136-88v29l-136 91z"/>
+  <path stroke-width="1.2" d="M325 317l121-80m-79 60 59-39"/>
+  <path fill="#c8102e" d="M91 237l221 68q-15 21 0 43L87 280q-17-17 4-43z"/>
+  <path stroke="white" d="M110 255l65 20m-67-12 40 12m127 26q-8 14-1 27"/>
+  <path d="M28 214l129-89 288 64v24l-132 86-284-66q-9-7-1-19"/>
+  <path d="M29 214l284 65 132-90m-132 90q-8 9 0 20"/>
+  <path d="M46 228l174 40m121 4 90-58" stroke-width="1.2"/>
+  <path fill="#111" d="M22 181l79-94 198 46 169 1-82 114q-92-22-173 17Q121 200 22 191z"/>
+  <path d="M30 185l83-106 184 55 164-5-79 112q-89-18-168 16-84-59-184-72z"/>
+  <path d="M31 174l88-105q101-5 178 64l-83 117q-80-61-183-76z"/>
+  <path d="M214 250l83-117q77-43 162-17l-80 116q-83-20-165 18z"/>
+  <path d="M34 166l91-111q106-4 172 78l-83 117q-68-78-180-84z"/>
+  <path d="M214 250l83-117q69-57 162-26l-83 116q-87-23-162 27z"/>
+  <g fill="none" stroke-width="1.8">
+    <path d="M130 85q63 4 106 46m-118-31q65 4 106 46m-116-33q65 5 106 47m-117-33q42 4 67 18"/>
+    <path d="M284 195q41-19 84-9m-91 23q42-18 69-13"/>
+    <path d="M314 170l45-49 30 36zM354 127l6 6 4-4"/>
+  </g>
+  <path fill="#c8102e" d="M297 133q20-16 35-21l-82 119-6 70-13-15-17 7 8-54z"/>
+  <path d="M297 133l-83 117" fill="none"/>
+  <g transform="translate(151 130) rotate(-36)">
+    <path fill="#c8102e" d="M0 0l24-9h156q7 9 0 18H24z"/>
+    <path d="M0 0l24-9q-4 8 0 18z"/>
+    <path fill="#111" d="M0 0l8-3v6z"/>
+    <path d="M157-9h11V9h-11z"/>
+    <path d="M24 0h132" stroke-width="1.8"/>
+  </g>
+</svg>

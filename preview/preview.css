@@ -1,0 +1,8 @@
+main { display: grid; gap: 32px; }
+.choice { font-weight: 600; }
+.choice:hover { background: var(--soft); }
+.choice[aria-pressed=true] { color: var(--color-primary); }
+.resource-list { align-self: start; }
+.resource .size { display: none; }
+.resource .save { margin-left: auto; }
+.resource { padding: 16px; gap: 8px; }
